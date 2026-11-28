@@ -1,0 +1,49 @@
+name: Import verified source archive
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [tamgioichienki-source.zip]
+permissions:
+  contents: write
+concurrency:
+  group: source-import-main
+  cancel-in-progress: false
+jobs:
+  import:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify and extract exact prepared source archive
+        run: |
+          set -euo pipefail
+          echo "5401305dbb3a8127a07d22bf0bdb0987d6afb65d15e4b782ac5bd6d229ee23a5  tamgioichienki-source.zip" | sha256sum -c -
+          python3 - <<'PY'
+          import pathlib, zipfile, subprocess
+          archive = pathlib.Path("tamgioichienki-source.zip")
+          tracked = set(subprocess.check_output(["git","ls-files","-z"]).decode().split("\0"))
+          allowed = {"README.md", ".github/workflows/import-source.yml", archive.name, ""}
+          if tracked - allowed:
+              raise SystemExit("Repository is no longer an empty bootstrap; refusing to overwrite.")
+          with zipfile.ZipFile(archive) as z:
+              assert len(z.infolist()) == 1008
+              assert z.testzip() is None
+              for info in z.infolist():
+                  p = pathlib.PurePosixPath(info.filename)
+                  if p.is_absolute() or ".." in p.parts or ".git" in p.parts or info.filename == ".github/workflows/import-source.yml":
+                      raise SystemExit("Unexpected archive path")
+              z.extractall(".")
+          for name in ("client/project.godot","server/src/Main.java","README.md","compose.yaml"):
+              assert pathlib.Path(name).is_file(), name
+          archive.unlink()
+          PY
+      - name: Commit imported source without force push
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Import Tam Giới Chiến Kỉ playtest source"
+          git push origin HEAD:main
