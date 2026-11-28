@@ -1,0 +1,4 @@
+# Developer-only dependencies for deterministic offline asset acceptance.
+Pillow==12.3.0
+numpy==2.3.5
+CairoSVG==2.8.2

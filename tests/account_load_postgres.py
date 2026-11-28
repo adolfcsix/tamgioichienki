@@ -203,6 +203,7 @@ def run(args,jar):
             if p.poll() is None: p.kill();p.wait()
         summary=summarize(first.read_text(),'')
         (args.logs/'account-summary.json').write_text(json.dumps(summary,indent=2)+'\n')
+        print('ACCOUNT_LOOP_METRICS '+json.dumps(summary,sort_keys=True),flush=True)
         assert summary['observed_window_seconds']>=args.seconds, 'incomplete timing coverage'
         for loop,budget in (('tick',50),('broadcast',100)):
             assert summary[loop]['count']>0 and summary[loop]['over_budget']==0 and summary[loop]['max_ms']<=budget, f'{loop} exceeds {budget} ms'

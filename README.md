@@ -52,7 +52,7 @@ flowchart LR
 | [PostgreSQL](https://www.postgresql.org/download/) | 16, tùy chọn | Lưu tài khoản và nhân vật |
 | [PostgreSQL JDBC](https://jdbc.postgresql.org/download/) | JAR, tùy chọn | Kết nối Java với DB |
 | [Docker](https://docs.docker.com/get-docker/) | Tùy chọn | Chạy PostgreSQL cục bộ |
-| Pillow và Node.js | Chỉ khi tái tạo/kiểm thử asset | Pipeline hình ảnh và hiệu ứng |
+| Pillow, NumPy, CairoSVG và Node.js 22 | Chỉ khi tái tạo/kiểm thử asset | Pipeline hình ảnh và hiệu ứng |
 
 Không cần Docker, PostgreSQL, Node.js hoặc JDBC để chơi thử Guest bằng tài nguyên đã đóng gói. Không cần Godot bản .NET.
 
@@ -253,7 +253,7 @@ python scripts/verify_runtime.py --godot "C:\Godot\Godot_v4.4.1-stable_win64.exe
 Kiểm thử tài nguyên (Python/Pillow và Node.js cho pipeline cần renderer):
 
 ```sh
-python -m pip install Pillow
+python -m pip install -r requirements-art.txt
 node --version
 python scripts/verify_art_release.py --logs runtime-evidence/art-01
 ```

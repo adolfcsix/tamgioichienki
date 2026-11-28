@@ -22,9 +22,14 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
       - name: Complete offline art acceptance
         run: |
-          python -m pip install Pillow
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends libcairo2
+          python -m pip install -r requirements-art.txt
           python scripts/verify_art_release.py --logs runtime-evidence/art-offline
       - name: Existing world contract preflight
         run: python3 scripts/verify_world_baseline.py

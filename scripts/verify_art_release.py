@@ -58,6 +58,9 @@ def main(argv=None):
             pass_lines = sum(line.startswith('PASS ') for line in content.splitlines())
             results[name] = {'status': 'PASS' if code == 0 and pass_lines else 'FAIL', 'pass_lines': pass_lines, 'log': path.name}
             print(f'{name}: {results[name]["status"]} ({pass_lines} PASS lines)', flush=True)
+            if results[name]['status']=='FAIL':
+                print(f'--- {name} failure log (tail) ---', flush=True)
+                print('\n'.join(content.splitlines()[-35:]), flush=True)
         regenerated = hashes(work/'client/assets') == source_assets
     unchanged = hashes(ROOT/'client/assets') == source_assets
     passed = all(x['status']=='PASS' for x in results.values()) and regenerated and unchanged
