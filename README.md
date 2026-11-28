@@ -6,7 +6,7 @@ Tam Giới Chiến Kỉ là dự án trò chơi nhập vai hành động trực 
 
 Dự án tổ chức mã nguồn thành các module riêng để thuận tiện nghiên cứu, cài đặt cục bộ, kiểm thử, thay đổi nội dung và phát triển những hướng gameplay mới.
 
-> **Trạng thái:** ứng viên chơi thử local. Mã nguồn chuẩn bị nhập vào repository bằng gói `tamgioichienki-source.zip`. Nếu chưa thấy các thư mục `client/`, `server/` và `database/`, quá trình nhập mã nguồn chưa hoàn tất. Các lệnh bên dưới áp dụng khi đã có đầy đủ mã nguồn. Chưa có bản phát hành production, bản web hoặc ứng dụng mobile cài đặt sẵn.
+> **Trạng thái:** ứng viên chơi thử local. Mã nguồn đã được nhập vào nhánh `main`. Chưa có bản phát hành production, bản web hoặc ứng dụng mobile cài đặt sẵn; các cổng nghiệm thu Godot, PostgreSQL và tải kéo dài cần được xác nhận.
 
 ## 1. Các hệ thống chính
 
