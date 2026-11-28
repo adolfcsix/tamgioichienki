@@ -34,7 +34,7 @@ jobs:
                   p = pathlib.PurePosixPath(info.filename)
                   if p.is_absolute() or ".." in p.parts or ".git" in p.parts or info.filename == ".github/workflows/import-source.yml":
                       raise SystemExit("Unexpected archive path")
-              z.extractall(".")
+              z.extractall(".", members=[info for info in z.infolist() if info.filename != "README.md"])
           for name in ("client/project.godot","server/src/Main.java","README.md","compose.yaml"):
               assert pathlib.Path(name).is_file(), name
           archive.unlink()
