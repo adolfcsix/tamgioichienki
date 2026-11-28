@@ -1,0 +1,1 @@
+ALTER TABLE characters ADD COLUMN IF NOT EXISTS achievement_ledger TEXT NOT NULL DEFAULT '0,0,0,0,0,0,0,0';

@@ -1,0 +1,15 @@
+# CONTENT-07A — Deep-region world bosses
+
+Gameplay-first expansion, original trial balance; not official NRO stats. One existing expedition boss and three new bosses. Stable map IDs, mob ID 6 in each zone 2; zone 1 remains without a boss. Deep region travel still requires the race route, frontier chapters, and 160 power. All three new encounters spawn at x=1380, away from the entrance/outpost. They start alive when the server boots and respawn after their own death timer. No new schema, art, or external code.
+
+| Map | Boss | HP | Respawn | Minimum effective damage | Power/TN/gold pool |
+|---|---|---:|---:|---:|---|
+| 16 | Phong Bạo Long | 420 | 120s | 42 | 90/48/40 |
+| 17 | Cổ Mộc Thần | 500 | 150s | 50 | 100/55/45 |
+| 18 | Tinh Uyên Ma Giáp | 400 | 135s | 40 | 95/50/45 |
+
+Three phases: >65%, >30% to 65%, <=30%. Existing boss retains its 50% transition. Each new profile defines reach, damage, windup, interval and whether the strike is committed radial or single target. Phase 2 of Tinh Uyên Ma Giáp is a stronger single-target attack, unlike the other two. Phase 3 is radial for all. Both range and damage are locked at cast start; phase changes cannot alter a committed attack. Radial damage uses the locked center, line of sight, living same-room targets and one impact. All bosses remain immune to stun. Payout uses existing effective-damage contribution, same zone and 240px eligibility, fixed pools split by largest remainder, top eligible contributor receives owned drops. Old expedition quest only credits the original encounter. New boss drops: one stone, one existing race-specific elite material and a 50% roll for eligible tier III exceptional gear. No exclusive boss-only item IDs yet. No summon, schedules, instance/party system or new boss-specific debuffs yet.
+
+Source-derived `docs/reference/live_inventory/boss_dossier.tsv` and `boss_phases.tsv` detail all four encounters and 11 phases. World inventory now lists 118 spawn rows (115 existing + 3 bosses). Existing two-row boss art is reused for phase 1 and phases 2/3; minimal client name and timing projection only, not visual acceptance. `tests/DeepBossTest.java` covers boundaries, committed damage/radial room scope, exact shared pools, quest isolation, core ownership and deterministic respawn; `tests/deep_boss.py` runs three concurrent actual TCP combat scenarios using a fixture that seeds progression only, no synthetic kill, payout or drops. Guest resume is in-memory; PostgreSQL atomic saveBatch path remains the existing one, not verified against a database in this iteration. Godot not installed, no runtime client acceptance. 66 Java classes/195 PASS lines, 3 TCP scenarios, 44 asset and 15 contract PASS lines. See `docs/evidence/content07a/`.
+
+Next CONTENT-07B: party membership, invitation/leave lifecycle, instance isolation, entry requirements, completion and reward rules; retain fixed contribution pools. Then unique boss rewards, encounter abilities, schedules and further boss diversity before visual polish.

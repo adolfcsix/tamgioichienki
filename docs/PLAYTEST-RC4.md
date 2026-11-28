@@ -1,0 +1,9 @@
+# Playtest RC4 — extended Guest acceptance
+
+Evidence-only candidate based on Playtest RC3. No executable, client, database, test source, scripts or third-party file changes; no issue reproduced in the selected cases. Gameplay and art remain frozen.
+
+Actual Java 21 compilation succeeded. A 64-client Guest combat run lasted 120.10 s with 27,456/27,456 PONG, 76,864 snapshots, 2,112 hits, 528 kills, all 64 fighters active, and exact reward ledger. Strict gate PASS: P99 14.302 ms, maximum tick 21.298 ms, broadcast 23.517 ms, snapshot gap 156.146 ms, no over-budget ticks/broadcasts, no server exception and clean shutdown. The nine subsequent TCP cases passed (24 PASS lines): party, private_home, recovery_tree, warehouse, shop, inventory, terrain, combat_los, combat_combo. The cases reused one compilation and separate server instances, up to three in parallel, after the load test. Evidence: docs/evidence/playtest-rc4/. These are selected tests, not a full new Java regression or a Godot test.
+
+Reproduce the load from root: `javac -encoding UTF-8 -d build server/src/*.java tests/*.java`; `python tests/sustained_combat.py --players 64 --seconds 120 --build build --server-log combat-server.log > combat-client.log`; `python tests/operation_gate.py combat-server.log combat-client.log --players 64 --seconds 120 --workload sustained_combat`. Individual TCP cases can be run with `python tests/<case>.py`.
+
+Next meaningful acceptance is real Godot 4, isolated PostgreSQL 16, the existing 30-minute gates, two-client/device review and target-hardware checks; public TLS remains absent. Default 64, experimental 128. Do not use repeated short Guest tests as a substitute for those gates. Preflight in this environment was inspection only, with no explicit disposable DB configuration; Godot and PostgreSQL executables are unavailable.

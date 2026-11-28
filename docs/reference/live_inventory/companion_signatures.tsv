@@ -1,0 +1,4 @@
+race	name	unlock_level	bonus_damage	damage_at_unlock	range_px	ki	cooldown_ms	self_heal
+0	Li?n V?	6	14	32	75	10	2200	0
+1	Sinh M?c	6	6	24	100	10	2400	8
+2	Tinh Ti?n	6	10	28	190	12	2600	0

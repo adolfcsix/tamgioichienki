@@ -1,0 +1,12 @@
+# ART-10E — Equipment and item masterwork (icon layer)
+Extends ART-10D. Original 32×32 pixel-art icons for all 39 existing stable item IDs: 25 equipment (five slots × training, warrior and three racial lines), bean and forge stone, twelve deep-region materials. Rare and exceptional equipment use distinct gem/detail silhouettes; non-equipment always uses common art. 89 populated cells in a single 416×288 RGBA atlas, with 28 reserved transparent cells. No new items, recipes, stats, loot chances, migration, dependencies or protocol fields.
+
+The client caches AtlasTexture subregions once; shop, inventory, warehouse, equipped slot and world drop lookup use the actual item ID and supported quality. Unknown IDs or a missing new atlas fall back to the original seven icons. Existing counts, quality colors, rank labels, ownership tint and tooltips are preserved. Material icons are visible on world drops; crafting NPC material list remains text-based. Wearable overlays and cosmetics remain the existing art: tier-specific body layers, refinement-specific effects and wearable cosmetics are explicitly deferred to ART-10E2 (before world art). No server-side or balance changes. The new texture's raw RGBA8 allocation is 479232 bytes (468 KiB), not measured GPU usage. No new third-party assets.
+
+## Reproduction and verification
+- `python scripts/item_masterwork_assets.py` (also integrated into full generator).
+- `python scripts/preview_item_masterwork.py preview.png` (actual atlas contact sheet, not Godot screenshot).
+- `python tests/item_masterwork_art.py`: all 39 common alpha silhouettes distinct, all 25 gear IDs have three distinct quality silhouettes, 89 nonempty cells and reserved cells checked, static ID/slot/tier mapping, reproducibility and client call sites.
+- Eight offline suites passed: item_masterwork_art, assets (full regeneration), hero_form_silhouettes, companion_growth_art, deep_monster_art, boss_masterwork_art, visual_consistency, regional_animation_art. Logs: docs/evidence/art10e/.
+- Runtime smoke extended to check 117 ID/quality combinations; NOT RUN (Godot absent). CI updated, not run remotely. Actual visual quality at 22–24px UI size and field rendering still require Godot playtest. Java/TCP not rerun because all server production files unchanged. Existing PostgreSQL and production endurance gates remain open.
+- Byte comparison against ART-10D: 67 server source, 42 database, 23 third-party and 178 existing asset files unchanged.

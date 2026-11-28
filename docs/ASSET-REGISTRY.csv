@@ -1,0 +1,137 @@
+path,origin,license_or_rights,credit,verification
+client/assets/hero0.png,original procedural,project original,project,12 distinct poses and standing foot anchor verified; Godot NOT RUN
+client/assets/hero1.png,original procedural,project original,project,12 distinct poses and standing foot anchor verified; Godot NOT RUN
+client/assets/hero2.png,original procedural,project original,project,12 distinct poses and standing foot anchor verified; Godot NOT RUN
+client/assets/hit.png,original procedural,project original,project,atlas validated
+client/assets/bolt.png,original procedural,project original,project,atlas validated
+client/assets/terrain0.png,original procedural,project original,project,atlas validated
+client/assets/terrain1.png,original procedural,project original,project,atlas validated
+client/assets/terrain2.png,original procedural,project original,project,atlas validated
+client/assets/bg0.png,original procedural ridge art,project original,project,deterministic regeneration; composition inspected
+client/assets/bg1.png,original procedural ridge art,project original,project,deterministic regeneration; composition inspected
+client/assets/bg2.png,original procedural ridge art,project original,project,deterministic regeneration; composition inspected
+client/assets/near0.png,original procedural,project original,project,alpha and deterministic validated
+client/assets/near1.png,original procedural,project original,project,alpha and deterministic validated
+client/assets/near2.png,original procedural,project original,project,alpha and deterministic validated
+client/assets/mentor.png,original procedural,project original,project,atlas validated
+client/assets/gate.png,original procedural,project original,project,atlas validated
+client/assets/mob0.png,original procedural,project original,project,12 pose cells 48x32; original squash stretch; anchor and regeneration PASS; Godot NOT RUN
+client/assets/signature0.png,original procedural,project original,project,atlas validated and preview inspected
+client/assets/mob1.png,original procedural,project original,project,12 pose cells 48x32; original squash stretch; anchor and regeneration PASS; Godot NOT RUN
+client/assets/signature1.png,original procedural,project original,project,atlas validated and preview inspected
+client/assets/mob2.png,original procedural,project original,project,12 pose cells 48x32; original squash stretch; anchor and regeneration PASS; Godot NOT RUN
+client/assets/signature2.png,original procedural,project original,project,atlas validated and preview inspected
+client/assets/decor0.png,original procedural,project original,project,3 distinct cells and ground anchor; composition inspected
+client/assets/decor1.png,original procedural,project original,project,3 distinct cells and ground anchor; composition inspected
+client/assets/decor2.png,original procedural,project original,project,3 distinct cells and ground anchor; composition inspected
+client/assets/field0.png,original procedural,project original,project,3 distinct 64x48 cells; ground anchor and regeneration PASS; runtime NOT RUN
+client/assets/field1.png,original procedural,project original,project,3 distinct 64x48 cells; ground anchor and regeneration PASS; runtime NOT RUN
+client/assets/field2.png,original procedural,project original,project,3 distinct 64x48 cells; ground anchor and regeneration PASS; runtime NOT RUN
+client/assets/items.png,original procedural,project original,project,7 RGBA 24x24 distinct cells deterministic regeneration; visual asset inspected; Godot NOT RUN
+client/assets/homes.png,original procedural,project original,project,3 regional 64x56 facades; alpha/anchor/regeneration PASS; runtime NOT RUN
+client/assets/recovery_trees.png,original procedural,project original,project,6 48x56 level/fruit cells; alpha/anchor/regeneration PASS; runtime NOT RUN
+client/assets/merchant.png,original procedural,project original,project,2 32x32 distinct cells; alpha/anchor/regeneration PASS; asset preview inspected; runtime NOT RUN
+client/assets/advanced_bg0.png,original procedural by advanced_assets.py,project original,project,dimensions and deterministic regeneration PASS; preview inspected; Godot NOT RUN
+client/assets/advanced_near0.png,original procedural by advanced_assets.py,project original,project,dimensions and deterministic regeneration PASS; preview inspected; Godot NOT RUN
+client/assets/advanced_terrain0.png,original procedural by advanced_assets.py,project original,project,dimensions and deterministic regeneration PASS; preview inspected; Godot NOT RUN
+client/assets/advanced_props0.png,original procedural by advanced_assets.py,project original,project,dimensions and deterministic regeneration PASS; preview inspected; Godot NOT RUN
+client/assets/advanced_mob0.png,original procedural by advanced_assets.py,project original,project,dimensions and deterministic regeneration PASS; preview inspected; Godot NOT RUN
+client/assets/advanced_bg1.png,original procedural by advanced_assets.py,project original,project,dimensions and deterministic regeneration PASS; preview inspected; Godot NOT RUN
+client/assets/advanced_near1.png,original procedural by advanced_assets.py,project original,project,dimensions and deterministic regeneration PASS; preview inspected; Godot NOT RUN
+client/assets/advanced_terrain1.png,original procedural by advanced_assets.py,project original,project,dimensions and deterministic regeneration PASS; preview inspected; Godot NOT RUN
+client/assets/advanced_props1.png,original procedural by advanced_assets.py,project original,project,dimensions and deterministic regeneration PASS; preview inspected; Godot NOT RUN
+client/assets/advanced_mob1.png,original procedural by advanced_assets.py,project original,project,dimensions and deterministic regeneration PASS; preview inspected; Godot NOT RUN
+client/assets/advanced_bg2.png,original procedural by advanced_assets.py,project original,project,dimensions and deterministic regeneration PASS; preview inspected; Godot NOT RUN
+client/assets/advanced_near2.png,original procedural by advanced_assets.py,project original,project,dimensions and deterministic regeneration PASS; preview inspected; Godot NOT RUN
+client/assets/advanced_terrain2.png,original procedural by advanced_assets.py,project original,project,dimensions and deterministic regeneration PASS; preview inspected; Godot NOT RUN
+client/assets/advanced_props2.png,original procedural by advanced_assets.py,project original,project,dimensions and deterministic regeneration PASS; preview inspected; Godot NOT RUN
+client/assets/advanced_mob2.png,original procedural by advanced_assets.py,project original,project,dimensions and deterministic regeneration PASS; preview inspected; Godot NOT RUN
+client/assets/forge.png,original procedural by create_assets.py,project original,project,2 distinct frames and bottom anchor; deterministic regeneration PASS; preview inspected; Godot NOT RUN
+client/assets/specialists.png,original procedural,project original,project,deterministic atlas checks PASS; offline preview inspected; Godot NOT RUN
+client/assets/equipment0.png,original procedural,project original,project,deterministic atlas checks PASS; offline preview inspected; Godot NOT RUN
+client/assets/equipment1.png,original procedural,project original,project,deterministic atlas checks PASS; offline preview inspected; Godot NOT RUN
+client/assets/equipment2.png,original procedural,project original,project,deterministic atlas checks PASS; offline preview inspected; Godot NOT RUN
+client/assets/elite_mob0.png,original procedural elite art,project original,project,12 poses distinct silhouette and foot anchor verified; source preview inspected; Godot NOT RUN
+client/assets/elite_mob1.png,original procedural elite art,project original,project,12 poses distinct silhouette and foot anchor verified; source preview inspected; Godot NOT RUN
+client/assets/elite_mob2.png,original procedural elite art,project original,project,12 poses distinct silhouette and foot anchor verified; source preview inspected; Godot NOT RUN
+client/assets/combo_hero.png,original procedural,project original,project,6 unique pose cells and foot anchor; Godot NOT RUN
+client/assets/combo_equipment.png,original procedural,project original,project,30 aligned gear cells and alpha; Godot NOT RUN
+client/assets/combo_impacts.png,original procedural,project original,project,15 bounded unique impact frames; Godot NOT RUN
+client/assets/combat_projectiles.png,original procedural,project original,project,18 bounded unique projectile frames; Godot NOT RUN
+client/assets/boss_sentinel.png,original procedural stone sentinel,project original,project,12 unique anchored poses; preview inspected; Godot NOT RUN
+client/assets/companion0.png,original procedural,project original,project,12 distinct poses; Godot NOT RUN
+client/assets/companion1.png,original procedural,project original,project,12 distinct poses; Godot NOT RUN
+client/assets/companion2.png,original procedural,project original,project,12 distinct poses; Godot NOT RUN
+client/assets/pixelfx_butterfly.png,https://github.com/patch-gg/pixelfx/blob/main/src/fx/critters/butterfly.js,MIT,Patch and Hugo Duprez,adapted model 24 frames; blob ebb916c077997a34d948548b7680676e69a38530; Godot NOT RUN
+client/assets/pixelfx_heal.png,https://github.com/patch-gg/pixelfx/blob/main/src/fx/holy/heal.js,MIT,Patch and Hugo Duprez,adapted overlay 8 frames; blob b6640aeffdc0d855bb6afe9ac2724f67646e3349; Godot NOT RUN
+client/assets/forge_slime.png,https://github.com/0x0funky/agent-sprite-forge/blob/25203d03900b46b444bdd72a75768c33d1895ad6/skills/codeart2d/examples/slime.pixelspec.json,MIT,0x0funky,12 cells with three palettes and regional accessories; adapted source data; blob 9897e7b0be11ded1358f3d8ae1402009694cb8fa; Godot NOT RUN
+client/assets/forge_walker.png,https://github.com/0x0funky/agent-sprite-forge/blob/25203d03900b46b444bdd72a75768c33d1895ad6/skills/codeart2d/examples/walker16x24.pixelspec.json,MIT,0x0funky,12 cells with three palettes and regional accessories; adapted source data; blob 428124e9a61f1519212bb395dfbab8f31ad46a99; Godot NOT RUN
+client/assets/pixelfx_arcane_orb.png,https://github.com/patch-gg/pixelfx/blob/5294518ce7c72e48b6100a744596e0acf57f2826/src/fx/arcane/arcane-orb.js,MIT,Patch and Hugo Duprez,24 bounded frames; reused for portal and companion orb skill; direct reduced orbital algorithm port; blob ed84392d5cda7e6eb8bdabf24c8b63b98a721570; Godot NOT RUN
+client/assets/transform_hero0.png,original palette adaptation,project original,project,alpha anchors and deterministic output verified; Godot NOT RUN
+client/assets/transform_hero1.png,original palette adaptation,project original,project,alpha anchors and deterministic output verified; Godot NOT RUN
+client/assets/transform_hero2.png,original palette adaptation,project original,project,alpha anchors and deterministic output verified; Godot NOT RUN
+client/assets/transform_combo.png,original palette adaptation,project original,project,alpha anchors and deterministic output verified; Godot NOT RUN
+client/assets/pixelfx_transform_aura.png,PixelFX charge-up.js adapted,MIT,Patch and Hugo Duprez,36 bounded unique frames and provenance verified; Godot NOT RUN
+client/assets/fusion_hero0.png,original palette adaptation,project original,project,alpha anchors and deterministic output verified; Godot NOT RUN
+client/assets/fusion_hero1.png,original palette adaptation,project original,project,alpha anchors and deterministic output verified; Godot NOT RUN
+client/assets/fusion_hero2.png,original palette adaptation,project original,project,alpha anchors and deterministic output verified; Godot NOT RUN
+client/assets/fusion_combo.png,original palette adaptation,project original,project,alpha anchors and deterministic output verified; Godot NOT RUN
+client/assets/companion_gear.png,original procedural,project original,project,24 populated pose cells and preview inspected; Godot NOT RUN
+client/assets/combat_forest_frog.png,PixelFX frog.js 5c116ce43223212e7dc4f6f5ccff3313435106c9,MIT,Patch and Hugo Duprez,12 frames and fixed anchor PASS; adapted source geometry; Godot NOT RUN
+client/assets/combat_crystal_slime.png,Agent Sprite Forge slime PixelSpec 9897e7b0be11ded1358f3d8ae1402009694cb8fa,MIT,0x0funky,12 frames and fixed anchor PASS; adapted model layers; Godot NOT RUN
+client/assets/rig_heroes.png,Agent Sprite Forge hero rig and anim reference geometry plus original art,MIT-derived and project original,0x0funky and project,162 frames across 9 rows; anchor and alpha checked; Godot NOT RUN
+client/assets/rig_equipment.png,original tagged rig overlay geometry derived from licensed reference,MIT-derived and project original,0x0funky and project,810 cells including intentional badge occlusion; mask subset and anchor checked; Godot NOT RUN
+client/assets/native_laser_bolt.png,https://github.com/patch-gg/pixelfx/blob/5294518ce7c72e48b6100a744596e0acf57f2826/src/fx/projectiles/laser-bolt.js,MIT,Patch and Hugo Duprez,exact effect blob a503d9efc797355af967151e4edf957b3d00f280; 45 native frames with three project palettes; offline bridge; Godot NOT RUN
+client/assets/native_character.png,Agent Sprite Forge pinned hero.rig.svg and hero.anim.json native sources,MIT,0x0funky; project palette and atlas adapter,36 cells; exact source blob hashes; ground anchor and deterministic regeneration checked; Godot NOT RUN
+client/assets/native_hit.png,https://github.com/patch-gg/pixelfx/blob/5294518ce7c72e48b6100a744596e0acf57f2826/src/fx/impacts/hit-spark.js,MIT,Patch and Hugo Duprez,exact effect module; 45 cells across 3 palettes; offline adapter; Godot NOT RUN
+client/assets/native_uppercut.png,https://github.com/patch-gg/pixelfx/blob/5294518ce7c72e48b6100a744596e0acf57f2826/src/fx/melee/uppercut.js,MIT,Patch and Hugo Duprez,26 cells including transparent start/end; native source palette; Godot NOT RUN
+client/assets/native_uppercut_hero.png,PixelFX uppercut act and Agent Sprite Forge IK,MIT,Patch and Hugo Duprez; 0x0funky; project geometry,6 adapted source contact/recovery pose cells across human forms; Godot NOT RUN
+client/assets/native_uppercut_gear.png,PixelFX uppercut act and Agent Sprite Forge IK,MIT,Patch and Hugo Duprez; 0x0funky; project gear masks,30 corresponding gear cells; silhouette masks checked; Godot NOT RUN
+client/assets/native_player.png,Agent Sprite Forge native hero rig and clips plus existing game pose mapping and PixelFX uppercut targets,MIT-derived and project adapter,0x0funky; Patch and Hugo Duprez; project,216 cells including source symmetric idle; exact locomotion render and anchor PASS; Godot NOT RUN
+client/assets/native_player_gear.png,Same native SVG slots and z-order with project semantic masks and radar tint,MIT-derived and project adapter,0x0funky and project,1080 populated cells; alpha subset and disjoint masks PASS; Godot NOT RUN
+client/assets/native_animation_uppercut.png,PixelFX act.js and uppercut.js at 5294518ce7c72e48b6100a744596e0acf57f2826 + Agent Sprite Forge hero SVG,MIT,Patch / Hugo Duprez / rehan-remade / Agent Sprite Forge,51 sampled body cells; 3 forms; retargeted; Godot NOT RUN
+client/assets/native_animation_uppercut_gear.png,same native pose timeline and semantic SVG masks,MIT + project original gear colors,Patch / Hugo Duprez / rehan-remade / Agent Sprite Forge,255 alpha-subset gear cells; Godot NOT RUN
+client/assets/native_cast.png,PixelFX holy/heal.js and arcane/arcane-beam.js pinned act excerpts + Agent Sprite Forge hero rig,MIT,Patch / Hugo Duprez / rehan-remade / Agent Sprite Forge,90 retargeted cells across six race-form rows; source timing and anchor checked; Godot NOT RUN
+client/assets/native_cast_gear.png,same source casting poses and semantic SVG slot masks,MIT + project original tint,Patch / Hugo Duprez / rehan-remade / Agent Sprite Forge,450 gear cells; alpha subset and nonoverlap checked; Godot NOT RUN
+client/assets/native_motion.png,PixelFX charge-up.js and heavy-landing.js pinned act excerpts + Agent Sprite Forge hero rig,MIT,Patch / Hugo Duprez / rehan-remade / Agent Sprite Forge,216 retargeted cells; ground anchor and source samples checked; Godot NOT RUN
+client/assets/native_motion_gear.png,same source poses and semantic SVG masks,MIT + project original tint,Patch / Hugo Duprez / rehan-remade / Agent Sprite Forge,1080 gear cells; alpha subset and nonoverlap checked; Godot NOT RUN
+client/assets/boss_phases.png,existing boss_sentinel.png with phase palette overrides,project original,project,24 cells and alpha-identical silhouettes; Godot NOT RUN
+client/assets/boss_ground_slam.png,PixelFX ground-slam.js and impacts/_lib.js and core/sim.js selected wave code,MIT,Patch / Hugo Duprez,12 source-derived wave cells and deterministic generation; Godot NOT RUN
+client/assets/boss_slam_debris.png,existing PixelFX GRIT/DUST simulation with project spawn recipe,MIT,Patch / Hugo Duprez,10 populated frames and 2 transparent fade-out; Godot NOT RUN
+client/assets/frontier_far0.png,derived from existing project advanced_bg0,project original,project,periodic edges and deterministic regeneration; Godot NOT RUN
+client/assets/frontier_mid0.png,derived from existing project prop atlases,project original,project,alpha bounds and deterministic regeneration; Godot NOT RUN
+client/assets/frontier_far1.png,derived from existing project advanced_bg1,project original,project,periodic edges and deterministic regeneration; Godot NOT RUN
+client/assets/frontier_mid1.png,derived from existing project prop atlases,project original,project,alpha bounds and deterministic regeneration; Godot NOT RUN
+client/assets/frontier_far2.png,derived from existing project advanced_bg2,project original,project,periodic edges and deterministic regeneration; Godot NOT RUN
+client/assets/frontier_mid2.png,derived from existing project prop atlases,project original,project,alpha bounds and deterministic regeneration; Godot NOT RUN
+client/assets/hub_mid.png,original procedural city skyline,project original,project,periodic parallax layer and clear edge validation; Godot NOT RUN
+client/assets/hub_city.png,original procedural buildings and existing regional_homes roof insets,project original,project,world anchored decorative panorama; Godot NOT RUN
+client/assets/hub_terrain.png,original procedural masonry atlas,project original,project,32px surface and body cell contract; Godot NOT RUN
+client/assets/environment_glow.png,original procedural radial light mask,project original,project,bounded alpha 58 and transparent border; no external dependencies
+client/assets/regional_heroes.png,existing MIT-derived articulated rig plus project regional geometry,MIT-derived and project original,0x0funky and project,162 cells; fixed anchor and deterministic regeneration checked; Godot NOT RUN
+client/assets/regional_hero_equipment.png,regional rig shared semantic masks,MIT-derived and project original,0x0funky and project,810 cells; mask subsets and nonoverlap checked; Godot NOT RUN
+client/assets/regional_uppercut_hero.png,pinned PixelFX uppercut samples retargeted to regional rig,MIT-derived and project original,Patch / Hugo Duprez / 0x0funky and project,6 cells; original contact and recovery poses; Godot NOT RUN
+client/assets/regional_uppercut_equipment.png,regional uppercut shared semantic masks,MIT-derived and project original,Patch / Hugo Duprez / 0x0funky and project,30 cells; mask subsets checked; Godot NOT RUN
+client/assets/regional_locomotion.png,existing regional poses and pinned Agent Sprite Forge hip cycle,MIT-derived and project original,0x0funky / Patch / Hugo Duprez / project,body/gear aligned and deterministic; Godot NOT RUN
+client/assets/regional_locomotion_gear.png,existing regional poses and pinned Agent Sprite Forge hip cycle,MIT-derived and project original,0x0funky / Patch / Hugo Duprez / project,body/gear aligned and deterministic; Godot NOT RUN
+client/assets/regional_motion.png,bundled PixelFX charge-up and heavy-landing pose samples and regional rig,MIT-derived and project original,0x0funky / Patch / Hugo Duprez / project,body/gear aligned and deterministic; Godot NOT RUN
+client/assets/regional_motion_gear.png,bundled PixelFX charge-up and heavy-landing pose samples and regional rig,MIT-derived and project original,0x0funky / Patch / Hugo Duprez / project,body/gear aligned and deterministic; Godot NOT RUN
+client/assets/regional_cast.png,bundled PixelFX heal and arcane-beam pose samples and regional rig,MIT-derived and project original,0x0funky / Patch / Hugo Duprez / project,body/gear aligned and deterministic; Godot NOT RUN
+client/assets/regional_cast_gear.png,bundled PixelFX heal and arcane-beam pose samples and regional rig,MIT-derived and project original,0x0funky / Patch / Hugo Duprez / project,body/gear aligned and deterministic; Godot NOT RUN
+client/assets/regional_finisher.png,bundled PixelFX uppercut pose samples and regional rig,MIT-derived and project original,0x0funky / Patch / Hugo Duprez / project,body/gear aligned and deterministic; Godot NOT RUN
+client/assets/regional_finisher_gear.png,bundled PixelFX uppercut pose samples and regional rig,MIT-derived and project original,0x0funky / Patch / Hugo Duprez / project,body/gear aligned and deterministic; Godot NOT RUN
+client/assets/regional_monsters.png,existing regional atlases including MIT-derived frog/slime and original role details,MIT-derived and project original,Patch / Hugo Duprez / 0x0funky / project,252 cells; anchors retained; Godot NOT RUN
+client/assets/regional_boss.png,existing original stone sentinel phase atlas with facet details and awakened horns,project original,project,24 cells; original pose contract; Godot NOT RUN
+client/assets/skill_native_laser_bolt.png,existing native PixelFX laser bolt with cell-local halo,MIT-derived,Patch / Hugo Duprez / project,45 cells; original visible pixels preserved
+client/assets/skill_native_hit.png,existing native PixelFX hit spark with cell-local halo,MIT-derived,Patch / Hugo Duprez / project,45 cells; Boss original unchanged
+client/assets/skill_native_uppercut.png,existing native PixelFX uppercut with cell-local halo,MIT-derived,Patch / Hugo Duprez / project,26 cells; original contact anchor preserved
+client/assets/skill_pixelfx_arcane_orb.png,existing PixelFX arcane orb with cell-local halo,MIT-derived,Patch / Hugo Duprez / project,24 cells; fusion original unchanged
+client/assets/skill_combat_projectiles.png,existing project projectile atlas with cell-local halo,project original,project,18 cells
+client/assets/skill_signature0.png,existing project signature atlas with cell-local halo,project original,project,6 cells
+client/assets/skill_signature1.png,existing project signature atlas with cell-local halo,project original,project,6 cells
+client/assets/skill_signature2.png,existing project signature atlas with cell-local halo,project original,project,6 cells
+client/assets/skill_pixelfx_heal.png,existing PixelFX healing overlay with cell-local halo,MIT-derived,Patch / Hugo Duprez / project,8 cells
+client/assets/regional_form_aura.png,existing PixelFX transformation aura and arcane orb derivative,MIT-derived,Patch / Hugo Duprez / project,72 cells; six form-race loops
+client/assets/regional_form_release.png,adapted charge-up ring geometry and project release particles,MIT-derived,Patch / Hugo Duprez / project,48 cells; six finite sequences
+client/assets/ui/movement_pad.png,original directional control using existing classic skill frame palette,project original,project,9 cells; Godot NOT RUN
+client/assets/ui/movement_jump.png,original jump glyph using existing classic skill frames,project original,project,2 cells; Godot NOT RUN

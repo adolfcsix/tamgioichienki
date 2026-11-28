@@ -1,0 +1,5 @@
+map	zone	mob_id	name	lore	spawn_x	hp	respawn_ms	aggro	leash	min_damage	power_pool	potential_pool	gold_pool
+9	2	6	Hộ Vệ Cổ Thạch	Hộ vệ viễn chinh	180	240	60000	80	96	24	40	20	20
+16	2	6	Phong Bạo Long	Cổ thú giữ cửa gió tại cuối Hẻm Bão	1380	420	120000	110	100	42	90	48	40
+17	2	6	Cổ Mộc Thần	Linh thể bảo vệ mạch rễ cuối đầm	1380	500	150000	100	80	50	100	55	45
+18	2	6	Tinh Uyên Ma Giáp	Giáp thể trỗi dậy từ lõi mỏ tinh thể	1380	400	135000	115	96	40	95	50	45

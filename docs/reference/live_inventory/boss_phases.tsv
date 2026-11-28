@@ -1,0 +1,12 @@
+map	zone	mob_id	phase	hp_sample	damage	range	windup_ms	interval_ms	area	name
+9	2	6	1	240	16	52	700	1800	false	Hộ Vệ Cổ Thạch
+9	2	6	2	120	22	76	550	1400	true	Hộ Vệ Cổ Thạch
+16	2	6	1	420	22	66	650	1600	false	Phong Bạo Long
+16	2	6	2	210	27	90	800	1750	true	Phong Bạo Long
+16	2	6	3	126	32	100	650	1450	true	Phong Bạo Long
+17	2	6	1	500	21	58	750	1800	false	Cổ Mộc Thần
+17	2	6	2	250	29	76	900	2000	true	Cổ Mộc Thần
+17	2	6	3	150	34	94	800	1700	true	Cổ Mộc Thần
+18	2	6	1	400	25	72	700	1650	false	Tinh Uyên Ma Giáp
+18	2	6	2	200	34	85	600	1500	false	Tinh Uyên Ma Giáp
+18	2	6	3	120	40	98	850	1800	true	Tinh Uyên Ma Giáp

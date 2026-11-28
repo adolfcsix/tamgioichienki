@@ -1,0 +1,9 @@
+# ART-09F.3 — Local hit-stop and combat audio (development candidate)
+Base: MMORPG_Foundation_Combat_Reactions.zip.
+
+- Local confirmed third combo impact holds only the displayed attack pose for up to 45 ms. The original pose timer still decays, and a new attack, death, zone/map change, focus loss or disconnect clears the hold. No world/time-scale pause, physics, network or cooldown change.
+- Seven original deterministic synthesized mono 16-bit 22,050 Hz WAV cues: melee, energy, finisher, hurt, transformation, fusion, heal. No external samples or music; generation recipe `scripts/combat_audio_assets.py`. One voice per cue, at most seven concurrently. Local player/owned companion confirmed damage impact, actual healing attached to a damaging FX, net local HP decrease and confirmed local form changes drive audio. No remote-player ambient audio, separate boss-specific sound, charge sound or music yet. Snapshot net loss is not proof of a particular attack.
+- World map header includes independent persisted hit-stop and SFX controls, with off/quiet/normal levels (mute, -18 dB, -9 dB). Defaults are on and normal. Existing shake and environment controls preserved. Layout tested numerically at nominal dimensions, font minimum size and touch acceptance not verified.
+- Offline 15 suites / 103 PASS lines (includes five new groups; static assertions and numeric models, not actual GDScript execution). Old FX button layout assertion updated to actual new layout; new test checks all five button rectangles for nonoverlap. WAV generation deterministic, no clipping; subjective audio quality untested. Godot smoke added to `scripts/verify_runtime.py`, actual gate NOT RUN because engine missing. Java, TCP and PostgreSQL not rerun because server and SQL unchanged. No production acceptance.
+
+Next ART-09G visual consistency and real runtime acceptance. Music and boss-specific audio require appropriate assets and event semantics, not invented critical hits.

@@ -1,0 +1,8 @@
+# ART-09G.2 — Skill and inventory interface (development candidate)
+
+- Eight 32x32 icons derived from existing project atlases (item glove/bean, native laser, three signature effects, companion and PixelFX orb). `python scripts/action_icon_assets.py` regenerates the atlas. Existing source artwork and third-party license files are unchanged; no new third-party assets.
+- Six combat buttons retain their existing coordinates and callbacks. Signature icon follows the player's race in the snapshot. Chưởng and pet cooldown labels use the server snapshot, not a speculative client countdown; Chưởng is disabled when KI < 12 or a combo is pending, matching current Java combat definitions. Existing server authority remains unchanged.
+- Bag cells retain original item colors, use quality-colored borders/counts and gold selected border; the item icon is aligned to the top, with a separate count area. Forge/warehouse controls are mutually exclusive, and the quantity field is hidden while forge is active.
+- No new gameplay, skill, item, database or network protocol. Layout assumes existing 640x360 logical viewport; Godot font metrics, actual button icon rendering, touch usability and small-screen playtest remain open.
+- 17 offline suites, 113 PASS lines; logs are under `docs/evidence/art09g2`. The five new source/asset contracts are not runtime tests. Godot 4 unavailable (runtime gate returns 2); Java/TCP/PostgreSQL not rerun in this client-only iteration. New smoke script registered in `scripts/verify_runtime.py` for later actual testing.
+- Next: ART-09G.3 polish; address remaining UI clipping, label crowding, device viewport and runtime visual verification without new feature scope.

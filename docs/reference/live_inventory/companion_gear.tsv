@@ -1,0 +1,13 @@
+slot	rank	level_required	gold_upgrade	stones_upgrade	attack_worn	defense_worn	bound	source
+H? uy?n	1	1	10	0	2	0	true	V? s?
+H? uy?n	2	1	20	0	4	0	true	V? s?
+H? uy?n	3	1	30	0	6	0	true	V? s?
+H? uy?n	4	6	60	1	8	0	true	V? s?
+H? uy?n	5	8	85	2	10	0	true	V? s?
+H? uy?n	6	10	110	3	12	0	true	V? s?
+H? gi?p	1	1	15	0	0	1	true	V? s?
+H? gi?p	2	1	30	0	0	2	true	V? s?
+H? gi?p	3	1	45	0	0	3	true	V? s?
+H? gi?p	4	6	75	1	0	4	true	V? s?
+H? gi?p	5	8	105	2	0	5	true	V? s?
+H? gi?p	6	10	135	3	0	6	true	V? s?

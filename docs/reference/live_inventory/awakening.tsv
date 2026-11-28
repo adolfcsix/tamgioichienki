@@ -1,0 +1,7 @@
+race	tier	name	ki	attack	defense	duration_ms	cooldown_ms	power_required	quest_required	signature_rank_required
+0	1	Biến thân	30	6	0	12000	45000	0	5	1
+0	2	Võ Tâm Thức Tỉnh	45	12	0	18000	60000	240	5	2
+1	1	Biến thân	30	6	0	12000	45000	0	5	1
+1	2	Mộc Linh Thức Tỉnh	40	9	3	20000	60000	240	5	2
+2	1	Biến thân	30	6	0	12000	45000	0	5	1
+2	2	Tinh Hạch Thức Tỉnh	50	14	0	14000	65000	240	5	2

@@ -1,0 +1,10 @@
+# ART-09E — Regional Transformation & Fusion VFX (Development Candidate)
+Base: MMORPG_Foundation_Regional_Skill_VFX.zip.
+
+- Reuse the existing MIT PixelFX transformation aura and arcane orb assets (see retained `third_party/pixelfx/NOTICE.md`, source pins and LICENSE). The transform row keeps original nontransparent pixels, adding bounded translucent halos. Fusion adds two orbiting mini-orbs with phase offsets. No additional upstream download or model.
+- New `regional_form_aura.png`: 12 frames per race/form, six rows; 72 cells. `regional_form_release.png`: 8 frames per race/form, six rows; 48 cells (six terminal transparent cells). The expanding ring adapts the prior charge-up contraction geometry. The 600ms release is a presentation-only design choice.
+- `client/form_vfx.gd` compares authoritative consecutive snapshots, never triggers on first sight or room change, and cancels on death, expiry, returning to normal form, missing actor or disconnect. No client command, prediction, damage, cooldown or SQL change. Current form is still selected by server flags; underlying hero, equipment and motion atlas unchanged. Effect draws behind hero and name. Continuous loop uses an actor-specific phase offset.
+- `game/regional_form_vfx=false` restores the legacy aura/orb. Missing either new texture also falls back. Skill VFX selection remains independent.
+- Regenerate using `python scripts/regional_form_vfx.py`. Offline validation `python tests/regional_form_vfx.py`; actual engine import and snapshot lifecycle smoke registered in `scripts/verify_runtime.py`. Existing `tests/assets.py` checks ordering rather than exact adjacent lines in the snapshot handler.
+- 12 offline suites / 90 PASS groups. Logs in `docs/evidence/art09e/`. The first concurrent asset-regeneration run caused a shared-directory hash assertion, then the frontier suite passed in isolation. Godot gate NOT RUN (engine missing). Java/TCP/PostgreSQL not rerun. Not a new transformation/fusion mechanic or playable visual acceptance; GPU cost not measured.
+- Next: ART-09F combat feedback; actual Godot, PostgreSQL and extended multiplayer acceptance remain open.

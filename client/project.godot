@@ -1,0 +1,32 @@
+config_version=5
+[application]
+config/name="MMORPG Foundation"
+run/main_scene="res://main.tscn"
+[display]
+window/size/viewport_width=640
+window/size/viewport_height=360
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
+window/handheld/orientation=0
+[rendering]
+renderer/rendering_method="gl_compatibility"
+textures/default_filters/use_nearest_mipmap_filter=false
+textures/canvas_textures/default_texture_filter=0
+
+[game]
+
+native_player=false
+regional_hero=true
+regional_animation=true
+regional_monster_art=true
+
+regional_skill_vfx=true
+combat_masterwork_vfx=true
+advanced_combat_vfx=true
+cinematic_combat_vfx=true
+
+regional_form_vfx=true
+
+# Local visual preferences; no gameplay or protocol changes.
+equipment_cosmetics=true
+equipment_glint=true

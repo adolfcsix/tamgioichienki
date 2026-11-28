@@ -1,0 +1,13 @@
+map	species	role	tactic	hp	damage	respawn_ms	aggro	speed_per_tick	windup_ms	interval_ms	climbs	passive	strike_range	leash	patrol	chase	rage_damage	rage_windup_reduction_ms	power_reward	potential_reward	gold_reward
+16	Bão Dực	0	Gió cắt	100	12	7000	60	2.1	320	1150	true	false	60	96	18	130	0	0	20	10	6
+16	Phong Liệp	1	Truy phong	118	14	8000	70	2.6	280	1050	true	false	38	120	18	155	0	0	24	12	8
+16	Nham Trấn	2	Trấn địa	145	16	10000	42	1.0	600	1700	false	false	42	48	6	90	0	0	29	15	10
+16	Bão Vương	3	Cuồng phong	190	19	16000	64	1.8	520	1500	true	false	44	96	12	130	5	100	38	20	14
+17	Đầm Thiềm	0	Phản kích	110	11	7500	0	1.5	380	1300	true	true	38	72	10	110	0	0	20	10	6
+17	Mộc Liệp	1	Săn rễ	125	13	8500	58	2.0	350	1250	true	false	38	110	14	145	0	0	24	12	8
+17	Rễ Vệ	2	Giữ rễ	165	15	11000	42	0.9	650	1800	false	false	42	40	4	85	0	0	29	15	10
+17	Linh Mộc Vương	3	Mộc nộ	210	17	17000	55	1.3	580	1650	true	false	44	96	12	130	4	80	38	20	14
+18	Uyên Nham	0	Tinh tiễn	95	14	7000	64	1.8	360	1250	true	false	64	90	12	130	0	0	20	10	6
+18	Tinh Sát	1	Truy sát	112	17	8000	64	2.2	330	1200	true	false	38	115	16	150	0	0	24	12	8
+18	Hắc Tinh Vệ	2	Chấn giáp	150	20	10500	46	1.0	680	1850	false	false	46	48	5	95	0	0	29	15	10
+18	Tinh Uyên Vương	3	Tinh nộ	180	24	16500	60	1.5	650	1750	true	false	46	96	12	130	6	120	38	20	14

@@ -1,0 +1,19 @@
+# Optional local PostgreSQL; no public bind or default password.
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: mmorpg
+      POSTGRES_USER: mmorpg
+      POSTGRES_PASSWORD: ${MMORPG_DB_PASSWORD:?Set MMORPG_DB_PASSWORD before starting}
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - game_db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U mmorpg -d mmorpg"]
+      interval: 3s
+      timeout: 3s
+      retries: 15
+volumes:
+  game_db:

@@ -1,0 +1,148 @@
+{
+  "policy": "Design mapping only; not a live configuration. Original names are internal reference labels.",
+  "skills": [
+    {
+      "race": "Trái Đất",
+      "reference": "Dragon",
+      "status": "existing_analogue",
+      "original_design": "Nhân giới: đánh cận chiến",
+      "acceptance": "Giữ ID 0, xác nhận đòn và tầm đánh"
+    },
+    {
+      "race": "Trái Đất",
+      "reference": "Kamejoko",
+      "status": "existing_analogue",
+      "original_design": "Nhân giới: chưởng",
+      "acceptance": "Giữ ID 1, kiểm tra KI và đường đạn"
+    },
+    {
+      "race": "Trái Đất",
+      "reference": "Thái dương hạ san",
+      "status": "existing_analogue",
+      "original_design": "Chói quang",
+      "acceptance": "02B.2: explicit learn, PvE stun 1200ms, 4000ms immunity from cast, boss immunity, range/LOS, no PvP yet."
+    },
+    {
+      "race": "Trái Đất",
+      "reference": "Trị thương",
+      "status": "partial",
+      "original_design": "Hồi sinh lực",
+      "acceptance": "CONTENT-02A: hồi HP bản thân (ID 5), cooldown riêng; hồi đồng đội chưa triển khai."
+    },
+    {
+      "race": "Trái Đất",
+      "reference": "Dịch chuyển tức thời",
+      "status": "existing_analogue",
+      "original_design": "Bước ảnh",
+      "acceptance": "02B.2: explicit learn, same-room horizontal grounded blink 96px, bounded terrain sweep and supported destination; no target teleport yet."
+    },
+    {
+      "race": "Trái Đất",
+      "reference": "Khiên năng lượng",
+      "status": "existing_analogue",
+      "original_design": "Hộ quang",
+      "acceptance": "CONTENT-02A: ID 6, khiên 6s, hấp thụ 50% tối đa 25 sát thương; hủy khi đổi khu/chết/mất kết nối; PostgreSQL còn gate."
+    },
+    {
+      "race": "Trái Đất",
+      "reference": "Kaioken",
+      "status": "existing_analogue",
+      "original_design": "Bộc lực",
+      "acceptance": "02D: HP cost 20, +8 attack for 8s, exclusive with forms; durable cooldown."
+    },
+    {
+      "race": "Namếc",
+      "reference": "Demon",
+      "status": "existing_analogue",
+      "original_design": "Lục giới: đánh cận chiến",
+      "acceptance": "Giữ ID 0, tầm và nhịp đánh"
+    },
+    {
+      "race": "Namếc",
+      "reference": "Masenko",
+      "status": "existing_analogue",
+      "original_design": "Lục giới: chưởng",
+      "acceptance": "Giữ ID 1, cân bằng riêng"
+    },
+    {
+      "race": "Namếc",
+      "reference": "Makankosappo",
+      "status": "existing_analogue",
+      "original_design": "Xuyên linh",
+      "acceptance": "02C: learned ID 10, stationary charge 700ms, one locked-target impact, range/LOS and interruption; no multi-target beam."
+    },
+    {
+      "race": "Namếc",
+      "reference": "Tái tạo năng lượng",
+      "status": "existing_analogue",
+      "original_design": "Sinh lực",
+      "acceptance": "CONTENT-02A: ID 7, hồi HP/KI chủ động bản thân, giới hạn tài nguyên và cooldown riêng."
+    },
+    {
+      "race": "Namếc",
+      "reference": "Đẻ trứng",
+      "status": "existing_analogue",
+      "original_design": "Linh mầm",
+      "acceptance": "02D: owner-scoped locked-target summon, up to four fixed 9 damage pulses, no boss, range/LOS, cancel on travel/death/disconnect; distinct sprite deferred."
+    },
+    {
+      "race": "Xayda",
+      "reference": "Galick",
+      "status": "existing_analogue",
+      "original_design": "Tinh giới: đánh cận chiến",
+      "acceptance": "Giữ ID 0 và nhịp đánh"
+    },
+    {
+      "race": "Xayda",
+      "reference": "Antomic",
+      "status": "existing_analogue",
+      "original_design": "Tinh giới: chưởng",
+      "acceptance": "Giữ ID 1, cân bằng riêng"
+    },
+    {
+      "race": "Xayda",
+      "reference": "Biến khỉ khổng lồ",
+      "status": "partial",
+      "original_design": "Tinh thể thức tỉnh",
+      "acceptance": "Đã biến thân + sức đánh; chưa đổi kích thước hoặc HP"
+    },
+    {
+      "race": "Xayda",
+      "reference": "Cadić liên hoàn chưởng",
+      "status": "existing_analogue",
+      "original_design": "Tinh liên kích",
+      "acceptance": "02C: learned ID 11, 300ms windup and three scheduled impacts 250ms apart, exact damage split, target life/room checks."
+    },
+    {
+      "race": "Chung",
+      "reference": "Super Saiyan (nhiều cấp)",
+      "status": "partial",
+      "original_design": "Thức tỉnh nhiều bậc",
+      "acceptance": "Đã có một hình thái; cần nhiều bậc và chi phí KI duy trì"
+    },
+    {
+      "race": "Chung",
+      "reference": "Hợp thể",
+      "status": "existing_analogue",
+      "original_design": "Hợp thể đệ tử",
+      "acceptance": "Đã có điều kiện và thời hạn; không tự đồng nhất với hợp thể đồng đội"
+    }
+  ],
+  "coverage": {
+    "Vận hành": "TCP Java và phân khu đã có; vận hành production, anti-bot, PvP cần nghiệm thu riêng.",
+    "Thông số": "Toàn bộ số mẫu tách khỏi cân bằng đang chạy; không nhập đè.",
+    "Chủng tộc": "03A: HP/KI growth by race; 03B: opt-in critical rank, Tinh gain 2 percentage points vs 1 for Nhân/Lục.",
+    "Cấp độ": "80 cấp mẫu để thử đường cong; game hiện dùng sức mạnh và tiềm năng, chưa nhập EXP.",
+    "Map": "20 địa danh có tên và 1 dòng placeholder; phân vùng chức năng, không đồng nhất map hiện tại với NRO.",
+    "Quái": "12 dòng tham khảo; thiết kế sinh thái và hành vi mới, không sao chép chỉ số mẫu.",
+    "Boss": "11 dòng; dùng cơ chế boss đóng góp hiện có làm nền, chưa thêm boss mới.",
+    "NPC": "12 dòng; vai trò trưởng làng, võ sư, thương nhân, kho, rèn đã có; bổ sung chuyên biệt theo vùng.",
+    "Vật phẩm": "04C.2: 25 equipment definitions including legacy glove, tier II/III gear, HP/KI/crit affixes, loot, three 2/3/5-piece race sets. Dedicated protection material and armor penetration deferred.",
+    "Nâng cấp": "04C.1: tier caps +3/+6/+9; protected failures, probabilities from sample workbook +4 through +9, ticket replay protection; +10–12 deferred.",
+    "Đệ tử": "Một đệ tử, đi theo, nghỉ, hỗ trợ, trang bị, hợp thể đã có; phát triển thêm AI và tiến cấp.",
+    "Nhiệm vụ": "Chính tuyến và nhiệm vụ mở rộng đã có; phó bản nhóm và giải đấu cần cơ chế mới.",
+    "Rồng Thần": "Chưa triển khai; cần bộ vật phẩm 7 mảnh, quy tắc triệu hồi, cấp thưởng nguyên tử.",
+    "Kinh tế": "Vàng NPC hiện có; giao dịch người chơi, thuế, tiền cao cấp chưa áp dụng.",
+    "Máy tính ST": "03B: uses workbook sample ×1.5 critical multiplier only for direct basic/bolt; original bounded probabilities, no imported random spread."
+  }
+}

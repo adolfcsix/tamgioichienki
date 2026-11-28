@@ -1,0 +1,7 @@
+# ART-09G.2W — Classic Stats & Potential
+
+- Training tab preserves the existing 480×220 panel and classic character menu. Five compact lines show power, potential, HP/KI, basic attack before target mitigation, and defense. The right column distinguishes base attack (12), +2 per training level, equipment, transformation, and fusion bonuses. All variable values come from the server snapshot.
+- Existing attack training costs 10 + 5 × current level, adds 2 attack, caps at level 20. The action displays cost, missing potential, death, or cap; rechecks the latest snapshot before sending the existing `TRAIN|ATTACK` command. No optimistic changes to potential or level. Server remains authoritative. Tooltip previews the result assuming other stats stay unchanged.
+- Signature skill information and training are retained; full text is also available in a tooltip. HP/KI maximums remain 100 per current Java constants; no new HP/KI, defense, or batch training mechanics were added. Gold, beans and quest progress are still available in their existing HUD/inventory/journal surfaces.
+- `python tests/classic_stats.py` checks server source contracts, 106722 arithmetic model combinations, action routing and declared geometry. `classic_stats_smoke.gd` is registered in `scripts/verify_runtime.py`; Godot execution, actual text measurement and touch testing are separate. See `docs/evidence/art09g-classic-stats/summary.json` for run results.
+- No new artwork or external assets; server, database, controls and other menu pages unchanged.

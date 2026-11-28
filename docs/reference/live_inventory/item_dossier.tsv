@@ -1,0 +1,91 @@
+id	name	category	quality	min_power	race	buy_gold	sell_gold	bag_cap	refine_cap	attack_at_cap	defense_at_cap	hp_bonus	ki_bonus	crit_bonus	sources	use
+1	Đậu hồi phục	consumable	0	0	-1	3	1	99	0	0	0	0	0	0	deep_craft,field_supplies,mob_base_map_1,mob_base_map_10,mob_base_map_11,mob_base_map_12,mob_base_map_13,mob_base_map_14,mob_base_map_16,mob_base_map_17,mob_base_map_18,mob_base_map_3,mob_base_map_5,mob_base_map_9,recovery_tree,starter_inventory,village_shop	+45 HP/KI; clamped; 1500ms cooldown
+2	Găng tập luyện	glove	0	0	-1	12	5	10	3	7	0	0	0	0	mob_base_map_1,mob_base_map_10,mob_base_map_11,mob_base_map_12,mob_base_map_13,mob_base_map_14,mob_base_map_16,mob_base_map_17,mob_base_map_18,mob_base_map_3,mob_base_map_5,mob_base_map_9,village_shop	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+2	Găng tập luyện	glove	1	0	-1	0	5	10	3	9	0	0	0	0	mob_base_map_10,mob_base_map_11,mob_base_map_12,mob_base_map_13,mob_base_map_14,mob_base_map_16,mob_base_map_17,mob_base_map_18,mob_base_map_9	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+2	Găng tập luyện	glove	2	0	-1	0	5	10	3	10	0	0	0	0	none	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+3	Áo tập luyện	shirt	0	0	-1	14	6	12	3	0	5	0	0	0	mob_base_map_1,mob_base_map_12,mob_base_map_16,mob_base_map_9,village_shop	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+3	Áo tập luyện	shirt	1	0	-1	0	6	12	3	0	7	0	0	0	none	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+3	Áo tập luyện	shirt	2	0	-1	0	6	12	3	0	8	0	0	0	boss_base	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+4	Quần tập luyện	pants	0	0	-1	10	4	12	3	0	4	0	0	0	mob_base_map_10,mob_base_map_13,mob_base_map_17,mob_base_map_3,village_shop	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+4	Quần tập luyện	pants	1	0	-1	0	4	12	3	0	6	0	0	0	none	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+4	Quần tập luyện	pants	2	0	-1	0	4	12	3	0	7	0	0	0	none	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+5	Giày tập luyện	boots	0	0	-1	10	4	12	3	0	4	0	0	0	mob_base_map_11,mob_base_map_14,mob_base_map_18,mob_base_map_5,village_shop	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+5	Giày tập luyện	boots	1	0	-1	0	4	12	3	0	6	0	0	0	none	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+5	Giày tập luyện	boots	2	0	-1	0	4	12	3	0	7	0	0	0	none	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+6	Rada tập luyện	radar	0	0	-1	13	5	12	3	5	0	0	0	0	mob_base_map_1,mob_base_map_10,mob_base_map_11,mob_base_map_12,mob_base_map_13,mob_base_map_14,mob_base_map_16,mob_base_map_17,mob_base_map_18,mob_base_map_3,mob_base_map_5,mob_base_map_9,village_shop	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+6	Rada tập luyện	radar	1	0	-1	0	5	12	3	7	0	0	0	0	boss_base	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+6	Rada tập luyện	radar	2	0	-1	0	5	12	3	8	0	0	0	0	none	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+7	Đá cường hóa	material	0	0	-1	8	0	99	0	0	0	0	0	0	boss_base,deep_craft,dungeon_completion,dungeon_seal_exchange,field_supplies,mineral_map_10,mineral_map_11,mineral_map_12,mineral_map_13,mineral_map_14,mineral_map_16,mineral_map_17,mineral_map_18,mineral_map_9,village_shop	Forge: +2 onward; exact cost per rank in forge_costs.tsv
+8	Áo võ giả	shirt	0	60	-1	35	11	12	6	0	10	12	0	0	bonus_map_10,bonus_map_11,bonus_map_12,bonus_map_13,bonus_map_14,bonus_map_16,bonus_map_17,bonus_map_18,bonus_map_9,village_shop	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+8	Áo võ giả	shirt	1	60	-1	0	11	12	6	0	12	16	0	0	bonus_map_10,bonus_map_11,bonus_map_12,bonus_map_13,bonus_map_14,bonus_map_16,bonus_map_17,bonus_map_18,bonus_map_9	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+8	Áo võ giả	shirt	2	60	-1	0	11	12	6	0	13	18	0	0	none	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+9	Quần võ giả	pants	0	60	-1	40	13	12	6	0	9	0	10	0	bonus_map_10,bonus_map_11,bonus_map_12,bonus_map_13,bonus_map_14,bonus_map_16,bonus_map_17,bonus_map_18,bonus_map_9,village_shop	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+9	Quần võ giả	pants	1	60	-1	0	13	12	6	0	11	0	14	0	bonus_map_10,bonus_map_11,bonus_map_12,bonus_map_13,bonus_map_14,bonus_map_16,bonus_map_17,bonus_map_18,bonus_map_9	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+9	Quần võ giả	pants	2	60	-1	0	13	12	6	0	12	0	16	0	none	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+10	Giày võ giả	boots	0	60	-1	45	15	12	6	0	9	6	0	0	bonus_map_10,bonus_map_11,bonus_map_12,bonus_map_13,bonus_map_14,bonus_map_16,bonus_map_17,bonus_map_18,bonus_map_9,village_shop	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+10	Giày võ giả	boots	1	60	-1	0	15	12	6	0	11	10	0	0	bonus_map_10,bonus_map_11,bonus_map_12,bonus_map_13,bonus_map_14,bonus_map_16,bonus_map_17,bonus_map_18,bonus_map_9	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+10	Giày võ giả	boots	2	60	-1	0	15	12	6	0	12	12	0	0	none	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+11	Rada võ giả	radar	0	60	-1	50	16	12	6	10	0	0	0	2	bonus_map_10,bonus_map_11,bonus_map_12,bonus_map_13,bonus_map_14,bonus_map_16,bonus_map_17,bonus_map_18,bonus_map_9,village_shop	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+11	Rada võ giả	radar	1	60	-1	0	16	12	6	12	0	0	0	4	bonus_map_10,bonus_map_11,bonus_map_12,bonus_map_13,bonus_map_14,bonus_map_16,bonus_map_17,bonus_map_18,bonus_map_9	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+11	Rada võ giả	radar	2	60	-1	0	16	12	6	13	0	0	0	5	none	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+12	Áo Nhân giới	shirt	0	160	0	80	26	12	9	0	15	24	0	0	village_shop	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+12	Áo Nhân giới	shirt	1	160	0	0	26	12	9	0	17	28	0	0	bonus_map_12,bonus_map_16,hard_dungeon_top_contributor	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+12	Áo Nhân giới	shirt	2	160	0	0	26	12	9	0	18	30	0	0	bonus_map_16,bonus_map_9	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+13	Quần Nhân giới	pants	0	160	0	90	30	12	9	0	14	0	20	0	village_shop	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+13	Quần Nhân giới	pants	1	160	0	0	30	12	9	0	16	0	24	0	bonus_map_12,bonus_map_16,hard_dungeon_top_contributor	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+13	Quần Nhân giới	pants	2	160	0	0	30	12	9	0	17	0	26	0	bonus_map_16,bonus_map_9	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+14	Giày Nhân giới	boots	0	160	0	100	33	12	9	0	14	12	0	0	village_shop	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+14	Giày Nhân giới	boots	1	160	0	0	33	12	9	0	16	16	0	0	bonus_map_12,bonus_map_16,hard_dungeon_top_contributor	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+14	Giày Nhân giới	boots	2	160	0	0	33	12	9	0	17	18	0	0	bonus_map_16,bonus_map_9	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+15	Rada Nhân giới	radar	0	160	0	110	36	12	9	15	0	0	0	4	village_shop	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+15	Rada Nhân giới	radar	1	160	0	0	36	12	9	17	0	0	0	6	bonus_map_12,bonus_map_16,hard_dungeon_top_contributor	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+15	Rada Nhân giới	radar	2	160	0	0	36	12	9	18	0	0	0	7	bonus_map_16,bonus_map_9	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+16	Áo Lục giới	shirt	0	160	1	80	26	12	9	0	16	24	0	0	village_shop	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+16	Áo Lục giới	shirt	1	160	1	0	26	12	9	0	18	28	0	0	bonus_map_13,bonus_map_17,hard_dungeon_top_contributor	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+16	Áo Lục giới	shirt	2	160	1	0	26	12	9	0	19	30	0	0	bonus_map_17,bonus_map_9	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+17	Quần Lục giới	pants	0	160	1	90	30	12	9	0	15	0	20	0	village_shop	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+17	Quần Lục giới	pants	1	160	1	0	30	12	9	0	17	0	24	0	bonus_map_13,bonus_map_17,hard_dungeon_top_contributor	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+17	Quần Lục giới	pants	2	160	1	0	30	12	9	0	18	0	26	0	bonus_map_17,bonus_map_9	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+18	Giày Lục giới	boots	0	160	1	100	33	12	9	0	15	12	0	0	village_shop	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+18	Giày Lục giới	boots	1	160	1	0	33	12	9	0	17	16	0	0	bonus_map_13,bonus_map_17,hard_dungeon_top_contributor	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+18	Giày Lục giới	boots	2	160	1	0	33	12	9	0	18	18	0	0	bonus_map_17,bonus_map_9	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+19	Rada Lục giới	radar	0	160	1	110	36	12	9	15	0	0	0	4	village_shop	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+19	Rada Lục giới	radar	1	160	1	0	36	12	9	17	0	0	0	6	bonus_map_13,bonus_map_17,hard_dungeon_top_contributor	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+19	Rada Lục giới	radar	2	160	1	0	36	12	9	18	0	0	0	7	bonus_map_17,bonus_map_9	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+20	Áo Tinh giới	shirt	0	160	2	80	26	12	9	0	15	24	0	0	village_shop	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+20	Áo Tinh giới	shirt	1	160	2	0	26	12	9	0	17	28	0	0	bonus_map_14,bonus_map_18,hard_dungeon_top_contributor	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+20	Áo Tinh giới	shirt	2	160	2	0	26	12	9	0	18	30	0	0	bonus_map_18,bonus_map_9	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+21	Quần Tinh giới	pants	0	160	2	90	30	12	9	0	14	0	20	0	village_shop	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+21	Quần Tinh giới	pants	1	160	2	0	30	12	9	0	16	0	24	0	bonus_map_14,bonus_map_18,hard_dungeon_top_contributor	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+21	Quần Tinh giới	pants	2	160	2	0	30	12	9	0	17	0	26	0	bonus_map_18,bonus_map_9	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+22	Giày Tinh giới	boots	0	160	2	100	33	12	9	0	14	12	0	0	village_shop	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+22	Giày Tinh giới	boots	1	160	2	0	33	12	9	0	16	16	0	0	bonus_map_14,bonus_map_18,hard_dungeon_top_contributor	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+22	Giày Tinh giới	boots	2	160	2	0	33	12	9	0	17	18	0	0	bonus_map_18,bonus_map_9	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+23	Rada Tinh giới	radar	0	160	2	110	36	12	9	16	0	0	0	4	village_shop	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+23	Rada Tinh giới	radar	1	160	2	0	36	12	9	18	0	0	0	6	bonus_map_14,bonus_map_18,hard_dungeon_top_contributor	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+23	Rada Tinh giới	radar	2	160	2	0	36	12	9	19	0	0	0	7	bonus_map_18,bonus_map_9	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+24	Găng võ giả	glove	0	60	-1	40	13	12	6	13	0	0	0	0	bonus_map_10,bonus_map_11,bonus_map_12,bonus_map_13,bonus_map_14,bonus_map_16,bonus_map_17,bonus_map_18,bonus_map_9,village_shop	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+24	Găng võ giả	glove	1	60	-1	0	13	12	6	15	0	0	0	0	bonus_map_10,bonus_map_11,bonus_map_12,bonus_map_13,bonus_map_14,bonus_map_16,bonus_map_17,bonus_map_18,bonus_map_9	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+24	Găng võ giả	glove	2	60	-1	0	13	12	6	16	0	0	0	0	none	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+25	Găng Nhân giới	glove	0	160	0	95	31	12	9	19	0	0	0	0	village_shop	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+25	Găng Nhân giới	glove	1	160	0	0	31	12	9	21	0	0	0	0	bonus_map_12,bonus_map_16,hard_dungeon_top_contributor	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+25	Găng Nhân giới	glove	2	160	0	0	31	12	9	22	0	0	0	0	bonus_map_16,bonus_map_9	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+26	Găng Lục giới	glove	0	160	1	95	31	12	9	19	0	0	0	0	village_shop	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+26	Găng Lục giới	glove	1	160	1	0	31	12	9	21	0	0	0	0	bonus_map_13,bonus_map_17,hard_dungeon_top_contributor	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+26	Găng Lục giới	glove	2	160	1	0	31	12	9	22	0	0	0	0	bonus_map_17,bonus_map_9	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+27	Găng Tinh giới	glove	0	160	2	95	31	12	9	20	0	0	0	0	village_shop	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+27	Găng Tinh giới	glove	1	160	2	0	31	12	9	22	0	0	0	0	bonus_map_14,bonus_map_18,hard_dungeon_top_contributor	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+27	Găng Tinh giới	glove	2	160	2	0	31	12	9	23	0	0	0	0	bonus_map_18,bonus_map_9	Wear one per slot; UUID ownership; refine at forge; tier/race/power checked
+28	Lông Bão Dực	material	0	160	0	0	0	99	0	0	0	0	0	0	deep_map_16_role_0_chance_35	STONE or BEAN recipe (2 units)
+29	Nanh Phong Liệp	material	0	160	0	0	0	99	0	0	0	0	0	0	deep_map_16_role_1_chance_45	STONE recipe (1 unit)
+30	Mảnh Nham Trấn	material	0	160	0	0	0	99	0	0	0	0	0	0	deep_map_16_role_2_chance_60	STONE recipe (1 unit)
+31	Lõi Bão Vương	material	0	160	0	0	0	99	0	0	0	0	0	0	deep_map_16_role_3_chance_100,deep_boss_100	BEAN recipe (1 unit)
+32	Da Đầm Thiềm	material	0	160	1	0	0	99	0	0	0	0	0	0	deep_map_17_role_0_chance_35	STONE or BEAN recipe (2 units)
+33	Rễ Mộc Liệp	material	0	160	1	0	0	99	0	0	0	0	0	0	deep_map_17_role_1_chance_45	STONE recipe (1 unit)
+34	Vỏ Rễ Vệ	material	0	160	1	0	0	99	0	0	0	0	0	0	deep_map_17_role_2_chance_60	STONE recipe (1 unit)
+35	Mầm Linh Mộc Vương	material	0	160	1	0	0	99	0	0	0	0	0	0	deep_map_17_role_3_chance_100,deep_boss_100	BEAN recipe (1 unit)
+36	Mảnh Uyên Nham	material	0	160	2	0	0	99	0	0	0	0	0	0	deep_map_18_role_0_chance_35	STONE or BEAN recipe (2 units)
+37	Nanh Tinh Sát	material	0	160	2	0	0	99	0	0	0	0	0	0	deep_map_18_role_1_chance_45	STONE recipe (1 unit)
+38	Giáp Hắc Tinh Vệ	material	0	160	2	0	0	99	0	0	0	0	0	0	deep_map_18_role_2_chance_60	STONE recipe (1 unit)
+39	Lõi Tinh Uyên Vương	material	0	160	2	0	0	99	0	0	0	0	0	0	deep_map_18_role_3_chance_100,deep_boss_100	BEAN recipe (1 unit)
+40	Ấn Hòa Ước	bound_token	0	240	-1	0	0	99	0	0	0	0	0	0	hard_dungeon_eligible_completion	exchange 3 seals for 3 stones at hub guide

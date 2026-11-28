@@ -1,0 +1,26 @@
+id	name	slot	tier	race	min_power	primary_bonus	buy_gold	sell_gold	refine_cap	hp_common	ki_common	crit_common
+2	Găng tập luyện	2	1	-1	0	4	12	5	3	0	0	0
+3	Áo tập luyện	3	1	-1	0	2	14	6	3	0	0	0
+4	Quần tập luyện	4	1	-1	0	1	10	4	3	0	0	0
+5	Giày tập luyện	5	1	-1	0	1	10	4	3	0	0	0
+6	Rada tập luyện	6	1	-1	0	2	13	5	3	0	0	0
+8	Áo võ giả	3	2	-1	60	4	35	11	6	12	0	0
+9	Quần võ giả	4	2	-1	60	3	40	13	6	0	10	0
+10	Giày võ giả	5	2	-1	60	3	45	15	6	6	0	0
+11	Rada võ giả	6	2	-1	60	4	50	16	6	0	0	2
+12	Áo Nhân giới	3	3	0	160	6	80	26	9	24	0	0
+13	Quần Nhân giới	4	3	0	160	5	90	30	9	0	20	0
+14	Giày Nhân giới	5	3	0	160	5	100	33	9	12	0	0
+15	Rada Nhân giới	6	3	0	160	6	110	36	9	0	0	4
+16	Áo Lục giới	3	3	1	160	7	80	26	9	24	0	0
+17	Quần Lục giới	4	3	1	160	6	90	30	9	0	20	0
+18	Giày Lục giới	5	3	1	160	6	100	33	9	12	0	0
+19	Rada Lục giới	6	3	1	160	6	110	36	9	0	0	4
+20	Áo Tinh giới	3	3	2	160	6	80	26	9	24	0	0
+21	Quần Tinh giới	4	3	2	160	5	90	30	9	0	20	0
+22	Giày Tinh giới	5	3	2	160	5	100	33	9	12	0	0
+23	Rada Tinh giới	6	3	2	160	7	110	36	9	0	0	4
+24	Găng võ giả	2	2	-1	60	7	40	13	6	0	0	0
+25	Găng Nhân giới	2	3	0	160	10	95	31	9	0	0	0
+26	Găng Lục giới	2	3	1	160	10	95	31	9	0	0	0
+27	Găng Tinh giới	2	3	2	160	11	95	31	9	0	0	0

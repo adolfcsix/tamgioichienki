@@ -1,0 +1,4 @@
+race	base_hp	base_ki	hp_gain	ki_gain	crit_gain	set_name_and_thresholds_json
+0	100	100	5	5	1	{"name":"Võ tâm","pieces":0,"attack":0,"defense":0,"critical":0,"attackAt3":2,"defenseAt2":1,"criticalAt5":2}
+1	100	100	7	4	1	{"name":"Sinh mộc","pieces":0,"attack":0,"defense":0,"critical":0,"attackAt3":1,"defenseAt2":2,"criticalAt5":1}
+2	100	100	4	5	2	{"name":"Tinh chiến","pieces":0,"attack":0,"defense":0,"critical":0,"attackAt3":3,"defenseAt2":1,"criticalAt5":3}

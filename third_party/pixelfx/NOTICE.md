@@ -1,0 +1,41 @@
+# PixelFX adapted assets
+Copyright (c) 2026 Patch and Hugo Duprez. MIT; see LICENSE.
+Upstream: https://github.com/patch-gg/pixelfx
+- `src/fx/critters/butterfly.js` blob `ebb916c077997a34d948548b7680676e69a38530`: FORE/HIND wing geometry, wingbeat fold, loop flight and wing pattern adapted into Python/Pillow atlas. No JS runtime imported.
+- `src/fx/holy/heal.js` blob `b6640aeffdc0d855bb6afe9ac2724f67646e3349`: heart pixel mask, outline rule, spiral mote/ascending hoop concept adapted into shortened transparent healing overlay.
+- Upstream LICENSE blob `74eff5d22b4195a2b1690d1c769fd5f2537e7cf6`, NOTICE blob `bd049df57f92b448b6b106e0fc01fc71cbdb8dd2`. Checked 2026-11-27 using GitHub file retrieval. Upstream Patch Pixel font is excluded from MIT and is not included here. No Hollow Crown code used.
+Modifications: shorter/smaller atlas, different palette, reduced particles, offline Pillow renderer, visual-only Godot integration. Both output PNGs carry MIT via this notice.
+
+## Arcane orb derivative
+Source: https://github.com/patch-gg/pixelfx/blob/5294518ce7c72e48b6100a744596e0acf57f2826/src/fx/arcane/arcane-orb.js (blob ed84392d5cda7e6eb8bdabf24c8b63b98a721570).
+Copyright (c) 2026 Patch and Hugo Duprez, MIT; source credits Sprite Fusion energy orb (https://www.spritefusion.com/pixel-art-vfx/energy). `scripts/open_model_assets.py` ports ring descriptors, tilt/projection, bead trails, spiral arms and pulsation to Pillow with a smaller canvas, palette and simplified lighting. Rendered atlas `client/assets/pixelfx_arcane_orb.png` contains 24 frames, no stock dummy or font.
+
+## Transformation aura derivative
+Source: https://github.com/patch-gg/pixelfx/blob/5294518ce7c72e48b6100a744596e0acf57f2826/src/fx/lightning/charge-up.js (blob ef7c5201698fa75c0bc0ebd9abd4aad5cf238513). Copyright (c) 2026 Patch and Hugo Duprez, MIT; credits Sprite Fusion energy (https://www.spritefusion.com/pixel-art-vfx/energy). `scripts/transform_assets.py` adapts the inward quadratic ring and spiralling streaks into a compact deterministic repeating aura in three palettes; not a full upstream render. No stock actor, font or third-party runtime.
+
+## Forest frog combat derivative (ART-06B)
+Source: https://github.com/patch-gg/pixelfx/blob/5294518ce7c72e48b6100a744596e0acf57f2826/src/fx/critters/frog.js (blob 5c116ce43223212e7dc4f6f5ccff3313435106c9), fetched at that revision. Copyright (c) 2026 Patch and Hugo Duprez, MIT (retained LICENSE). `scripts/licensed_combat_mobs.py` ports the exact body/eye union, inverse squash/rotation transform, lit-body test and spot coordinates. Adapted with forest palette, leaf crest, compact legs and tongue pose, no decorative fly/hop timeline. Output `client/assets/combat_forest_frog.png` uses authoritative mob pose slots, 48x32, twelve frames. No JS dependency or font.
+
+## ART-07B.1 — direct native effect
+`native/src/fx/projectiles/laser-bolt.js` is byte-identical to https://github.com/patch-gg/pixelfx/blob/5294518ce7c72e48b6100a744596e0acf57f2826/src/fx/projectiles/laser-bolt.js (Git blob a503d9efc797355af967151e4edf957b3d00f280). MIT, Patch and Hugo Duprez, including Sprite Fusion energy beam credits retained in source. Selected dependencies are extracted from upstream `math.js` (90356680e4696072b6fc8faedcc9ac15ef42ae9d), `color.js` (60cdedd3352b3a682ef0391f4b3957918b5756d3), `sim.js` sparkle, `projectiles/_lib.js` beat (eaef81554766de64940d45946d5c07fe59d20ab7). The offline bridge adapts the upstream `painter.js` (4f397dbf558e29ad04fcba9e45488b4ee588bb39) and `fx.js` compositing (1acacba6e8cf7c7ded76c5cfc8b02c128f8f1fc7) to untranslated local frames. Only helper subset and effect file included, not the full PixelFX renderer. Output uses three new palettes, no stock actor, font or runtime JS. Full checkout unavailable due DNS; original CLI not executed. See ../../docs/NATIVE-ASSET-PIPELINE.md.
+
+## ART-07B.3 — native combat
+Original files from pinned commit 5294518ce7c72e48b6100a744596e0acf57f2826: `native/src/fx/impacts/hit-spark.js` blob 970f6a183cf1f0c4c46415b634f283ffe71469db; `native/src/fx/melee/uppercut.js` blob 70c719906577a24a1aeb37278a85cc818d1057af. Both Git blob hashes verified locally. MIT Patch and Hugo Duprez, Sprite Fusion impact/slash credits retained verbatim. Selected helpers from melee/_lib.js (blob 29f91783deeaf07635202ce2005fc3bee644cefb), math/color/poses.js and sim.js are extracted/adapted for the four supported particle kinds. The existing painter bridge is extended for circles/discs and stateful playback (120 Hz update). Not the complete original CLI. Uppercut contact/recovery source poses at t=.076 and .6 are mapped onto the existing project hero geometry using the previously vendored Agent Sprite Forge two-bone IK. Only client presentation: no native actor, weapon, camera shake, hit-stop, position/knockback or font imported. All four generated atlases retain credits.
+
+## ART-07C.2 — native pose timeline
+`native/src/core/act_pose.js` contains the original selected `lerpPose` and `poseAt` functions from https://github.com/patch-gg/pixelfx/blob/5294518ce7c72e48b6100a744596e0acf57f2826/src/core/act.js (blob 731e56c89512650bb56dcc9318e495a2b14dd85e), with STAND from `src/core/rig.js` at the same commit. MIT; upstream act.js credits Hollow Crown (https://github.com/rehan-remade/hollow-crown), copyright 2026 rehan-remade. The retained original uppercut module supplies every keyframe; the narrow offline adapter samples the timeline and maps limb targets to the existing native SVG rig. No new hand-authored pose keys, actor root motion, weapon, camera shake, hit-stop or authoritative movement.
+
+## ART-07C.2B — casting poses
+Source `src/fx/holy/heal.js` blob b6640aeffdc0d855bb6afe9ac2724f67646e3349 and `src/fx/arcane/arcane-beam.js` blob 7ac65ffe9f01a05aba85be08dc31c2c836f0cd33 at commit 5294518ce7c72e48b6100a744596e0acf57f2826. Original pose constants and act declarations retained as excerpts in `native/src/acts/`; local READY import only. MIT, Patch and Hugo Duprez; original arcane beam credits Sprite Fusion energy (https://www.spritefusion.com/pixel-art-vfx/energy). Uses prior act_pose.js and Agent Sprite Forge SVG/IK. New native_cast.png and native_cast_gear.png are retargeted samples, not original full effect renders. No new hand-authored keyframes. No font, stock actor or new VFX imported.
+
+## ART-07C.2C — charge and landing poses
+Original act excerpts from src/fx/lightning/charge-up.js (blob ef7c5201698fa75c0bc0ebd9abd4aad5cf238513) and src/fx/impacts/heavy-landing.js (blob 673802dfca343b212b8720838b4776998b8e4bcc) at commit 5294518ce7c72e48b6100a744596e0acf57f2826; MIT Patch and Hugo Duprez, Sprite Fusion energy charge and explosion credits retained. Local import of READY only; reused pose sampler and native SVG retargeting. No full effect module, stock actor or source displacement/hit-stop imported.
+
+## BOSS-02C.1 — Ground Slam wave extract
+Pinned commit 5294518ce7c72e48b6100a744596e0acf57f2826: `src/fx/impacts/ground-slam.js` blob 880a0bc93a5926649f3aa5184c71a306afc271b8; `src/fx/impacts/_lib.js` blob 3f042cb27f2e07a149d6f4fbf19615f7ec5f0a93; `src/core/sim.js` (source commit above; blob not asserted here). `native/src/fx/impacts/ground-slam-wave.js` extracts frontCrescent, band and the ring/front formulas, uses local bridge and a 76px reach. MIT Patch and Hugo Duprez; upstream Ground Slam credits Sprite Fusion explosion (https://www.spritefusion.com/pixel-art-vfx/explosion), copyright 2026 Hugo Duprez. Not the complete module, no crater/rock/dust simulation or actor. Sampling and packing are project adapters, not original module byte-identical. No new upstream model imported.
+
+## BOSS-02C.2 — debris overlay
+Reuses the existing selected GRIT and DUST paths in `native/src/core/combat_sim.js` and Rng from `native/src/core/index.js` (MIT, Patch and Hugo Duprez; source provenance in ART-07B.3 above). New deterministic spawn coordinates, velocity, palette and sampling are project adapters, not the original Ground Slam rock/crater recipe. No new upstream source files or model imported.
+
+## BOSS-02C.3 — single strike presentation
+Reuses the existing MIT native_hit.png atlas from ART-07B.3 (Hit Spark). No additional source or PNG imported.

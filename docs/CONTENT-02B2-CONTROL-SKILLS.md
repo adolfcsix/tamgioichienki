@@ -1,0 +1,8 @@
+# CONTENT-02B.2 — PvE control (Development Candidate)
+Base: verified archive 02B1. No new art, no new external assets. Reference workbook: Trái Đất / Thái dương hạ san and Dịch chuyển tức thời. Numbers are local trial balance, not official NRO data.
+
+- Explicit learning at mentor/trainer, 60 power, 30 potential each. No automatic unlocking. One rank only; future ranks not implemented. Migration 027 adds learned mask and two absolute cooldown timestamps with constraints. Existing characters default to unlearned. Legacy support rank and offensive cooldown updates preserve control state.
+- Chói quang: targeted PvE, 120px, clear ray, 18 KI, 18s cooldown, 1.2s stun, immunity for 4s from application, boss immune. Interrupts ordinary windup and AI movement; no damage or reward. Stun is room-scoped on mob, cleared on defeat/reset.
+- Bước ảnh: grounded horizontal 96px (clamped at boundary), 12 KI, 10s cooldown. Server computes destination, rejects obstructed paths and unsupported destinations; no map/zone travel. No PvP. Client uses existing facing, selected target or nearest live mob; minimal panel reuses existing buttons. Client interpolation is unchanged.
+- Validation: `javac -encoding UTF-8 -d build server/src/*.java tests/*.java`; `java -cp build ControlSkillsTest`; `python tests/control_skills.py`. TCP fixtures seed prerequisite progression and location only, not learned state or cooldowns. PostgreSQL gate extended in SkillLedgerPostgresGate; run only with disposable DB and JDBC. Godot runtime requires matching engine. Logs in evidence/content02b2.
+- Next: CONTENT-02C charged and piercing skills, interruptible server casts and combo variants. Continue gameplay foundation before graphics.

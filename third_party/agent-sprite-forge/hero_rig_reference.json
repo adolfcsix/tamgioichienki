@@ -1,0 +1,8 @@
+{
+  "source_commit": "25203d03900b46b444bdd72a75768c33d1895ad6",
+  "rig_blob": "6799f738593a26220a5881fd674004d8e08b9666",
+  "animation_blob": "f48a1b4ef677cd3fca6706db1e4b0e3f711e3a51",
+  "canvas": [64,64], "anchor": [32,59],
+  "pivots": {"hips":[32,38],"thigh_b":[31,38],"shin_b":[31,47.5],"foot_b":[31,57],"thigh_f":[33,38],"shin_f":[33,47.5],"foot_f":[33,57],"head":[33,27],"arm_b":[31.5,29.5],"fore_b":[31.5,35],"arm_f":[34,29.5],"fore_f":[34,35]},
+  "walk": {"hips_y":[2,1,0,1,2,1,0,1],"arm_front_degrees":[24,-24,24],"stance":0.625,"lift":3,"front_phase":0.0625,"back_phase":0.5625,"stride_world_units":24}
+}

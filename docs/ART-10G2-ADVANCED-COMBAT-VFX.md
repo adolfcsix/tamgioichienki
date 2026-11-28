@@ -1,0 +1,11 @@
+# ART-10G2 — Advanced combat presentation
+
+Base ART-10G. Client-only. Reuse bundled regional projectile, native PixelFX laser, regional aura, boss ground slam and debris assets under their existing licenses; new pixel geometry is local. No new third-party dependency. Three atlases:
+
+- `advanced_signature_flight.png` 576×192: four rows (Lục/Tinh normal, Lục/Tinh fusion), six frames, 96×48. Used only during the existing 0.16-second flight for skill 2/30 on races 1/2. Tinh retains the native beam tip anchor approximately at x=65; Lục keeps the centered anchor with a more compact core. Playback uses six evenly spaced samples. Other skills retain their old presentation.
+- `advanced_form_aura.png` 960×480: six rows × 12 frames; original aura composited over new orbiting marks (sparks, leaves, crystals). Same world rectangle, frame clock, transition release, and dead-player suppression. No extra draw per aura.
+- `advanced_boss_slam.png` 1152×800: five named boss variants × 12 frames. Two six-frame bands per variant. Existing ground slam and debris are composited with themed accents; last frame removes the new accents. Only the confirmed area impact/recovery branch uses it; warning circle, radius, origin, timing, single-target attack and legacy expedition boss remain unchanged. The new atlas replaces two texture draws with one for named bosses; the existing arc and hit sparks remain.
+
+`game/advanced_combat_vfx=false` restores the prior assets. Regional skill/form switches still gate their respective new player textures. Boss art has its own advanced switch independent of regional skill/form switches. Total additional raw RGBA8: 5,971,968 bytes (~5.70 MiB), not measured VRAM. No network protocol, stats, SQL or server changes. No separate boss phase-transition effect, no finisher replacement or new release animation in this pass.
+
+Regeneration: `python scripts/advanced_combat_vfx.py`. Registered in create_assets and CI. Ten selected offline suites passed (logs in evidence/art10g2); Godot smoke expanded but not executed (no executable). Java/TCP not rerun, server unchanged. GPU performance, PostgreSQL, 30-minute and production gates remain open. Next priority: ART-10G3 targeted finisher and boss phase transition presentation before UI.

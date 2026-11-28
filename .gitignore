@@ -1,0 +1,7 @@
+client/.godot/
+server/build/
+__pycache__/
+*.class
+runtime-evidence/
+
+backups/

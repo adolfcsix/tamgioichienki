@@ -1,0 +1,13 @@
+map	species	tactic	slow_ms	drain_ki	stun_duration_ms	stun_immunity_ms
+16	Bão Dực	Gió cắt	0	0	1200	4000
+16	Phong Liệp	Truy phong	900	0	1200	4000
+16	Nham Trấn	Trấn địa	0	0	600	4000
+16	Bão Vương	Cuồng phong	900	0	900	4000
+17	Đầm Thiềm	Phản kích	0	0	1200	4000
+17	Mộc Liệp	Săn rễ	1200	0	1200	4000
+17	Rễ Vệ	Giữ rễ	0	0	600	4000
+17	Linh Mộc Vương	Mộc nộ	1200	0	900	4000
+18	Uyên Nham	Tinh tiễn	0	4	1200	4000
+18	Tinh Sát	Truy sát	0	0	1200	4000
+18	Hắc Tinh Vệ	Chấn giáp	0	6	600	4000
+18	Tinh Uyên Vương	Tinh nộ	0	8	900	4000

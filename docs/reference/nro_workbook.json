@@ -1,0 +1,4343 @@
+{
+  "source": "ngoc_rong_game_data.xlsx",
+  "sha256": "49a41a264a770ffacd2af92d170bce64aacae221b2768c12573737612f6653ce",
+  "policy": "Reference only; sample numbers are not live balance.",
+  "sheets": {
+    "Đọc trước": {
+      "range": "A1:B8",
+      "rows": [
+        [
+          "Mục",
+          "Nội dung"
+        ],
+        [
+          "Mục đích",
+          "Bộ dữ liệu thiết kế tham khảo để dựng game nhập vai online lấy cảm hứng từ Ngọc Rồng Online (NRO)."
+        ],
+        [
+          "QUAN TRỌNG – nguồn dữ liệu",
+          "Teamobi không công bố số liệu gốc (chỉ số, tỉ lệ rơi, công thức). Mọi cột có chữ (mẫu) là SỐ TỰ THIẾT KẾ để bạn chỉnh, KHÔNG phải số của NRO. Tên map/quái/boss/NPC/skill là kiến thức tổng hợp, có thể sai hoặc lỗi thời sau các bản cập nhật."
+        ],
+        [
+          "Cột 'Độ tin cậy'",
+          "Cao = nhiều khả năng đúng với NRO. Trung bình = nhớ không chắc, cần đối chiếu khi chơi. Mẫu = tự đề xuất cho game của bạn."
+        ],
+        [
+          "Quy ước màu",
+          "Chữ xanh dương = số nhập tay/giả định, chỉnh được. Chữ đen = công thức. Chữ xanh lá = công thức lấy từ sheet khác. Ô nền vàng = ô nhập của máy tính."
+        ],
+        [
+          "Cách dùng",
+          "Sửa số ở sheet 'Thông số' và các ô xanh dương; các sheet Cấp độ, Quái, Boss, Nâng cấp, Kinh tế, Máy tính ST tự tính lại."
+        ],
+        [
+          "Pháp lý",
+          "Tên, nhân vật, hình ảnh Dragon Ball thuộc bản quyền chủ sở hữu. Nếu phát hành thật, nên đổi tên/nhân vật/đồ họa/cốt truyện sang IP của riêng bạn, chỉ giữ cơ chế chơi."
+        ],
+        [
+          "Danh sách sheet",
+          "Vận hành · Thông số · Chủng tộc · Kỹ năng · Cấp độ · Map · Quái · Boss · NPC · Vật phẩm · Nâng cấp · Đệ tử · Nhiệm vụ · Rồng Thần · Kinh tế · Máy tính ST"
+        ]
+      ],
+      "formulas": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    "Vận hành": {
+      "range": "A1:D17",
+      "rows": [
+        [
+          "Nhóm",
+          "Hạng mục",
+          "Nội dung",
+          "Độ tin cậy"
+        ],
+        [
+          "Tổng quan",
+          "Nhà phát triển",
+          "Teamobi (Việt Nam)",
+          "Cao"
+        ],
+        [
+          "Tổng quan",
+          "Nền tảng",
+          "Khởi đầu trên Java J2ME (điện thoại phổ thông), sau mở rộng Android, iOS, PC",
+          "Cao"
+        ],
+        [
+          "Tổng quan",
+          "Thể loại",
+          "MMORPG 2D cuộn ngang, đề tài 7 Viên Ngọc Rồng",
+          "Cao"
+        ],
+        [
+          "Tổng quan",
+          "Mô hình thu tiền",
+          "Tải miễn phí, nạp tiền (thẻ cào, ví điện tử, gói nạp) để mua tiền cao cấp và vật phẩm",
+          "Cao"
+        ],
+        [
+          "Máy chủ",
+          "Cấu trúc",
+          "Nhiều server độc lập gọi là 'Vũ trụ' (đánh số), dữ liệu không dùng chung giữa các server",
+          "Cao"
+        ],
+        [
+          "Máy chủ",
+          "Server mới",
+          "Mở định kỳ để kéo người chơi mới, kèm đua top sức mạnh",
+          "Trung bình"
+        ],
+        [
+          "Tài khoản",
+          "Đăng nhập",
+          "Tài khoản + mật khẩu, chọn server, tạo nhân vật (chọn 1 trong 3 tộc)",
+          "Cao"
+        ],
+        [
+          "Tài khoản",
+          "Bảo mật",
+          "Mã bảo mật bảo vệ rương đồ và trang bị khi cần",
+          "Cao"
+        ],
+        [
+          "Vòng lặp chơi",
+          "Core loop",
+          "Đánh quái → nhận EXP + vàng → cộng tiềm năng/nâng cấp → mở map mới → đánh boss → tìm ngọc rồng",
+          "Cao"
+        ],
+        [
+          "Vòng lặp chơi",
+          "Mục tiêu dài hạn",
+          "Top sức mạnh, set trang bị cao, đệ tử mạnh, hóa thân cao",
+          "Trung bình"
+        ],
+        [
+          "Xã hội",
+          "Tương tác",
+          "Chat (thế giới/khu/bạn bè), giao dịch trực tiếp, bang hội, PvP, đại hội võ thuật",
+          "Cao"
+        ],
+        [
+          "Duy trì",
+          "Cơ chế giữ chân",
+          "Nhiệm vụ hằng ngày, boss theo giờ, sự kiện theo mùa, quà đăng nhập, xếp hạng",
+          "Trung bình"
+        ],
+        [
+          "Vận hành",
+          "Đội ngũ",
+          "Lập trình client/server, họa sĩ, thiết kế nội dung, QA, GM/BQT, CSKH",
+          "Mẫu"
+        ],
+        [
+          "Vận hành",
+          "Chống gian lận",
+          "Server tính toàn bộ logic, log giao dịch, phát hiện bot/hack, khóa tài khoản vi phạm",
+          "Mẫu"
+        ],
+        [
+          "Vận hành",
+          "Hạ tầng đề xuất",
+          "Server game (Java/Go) + MySQL/PostgreSQL + Redis, VPS/cloud, chống DDoS, sao lưu hằng ngày",
+          "Mẫu"
+        ],
+        [
+          "Rủi ro",
+          "Thường gặp",
+          "Hack/bot, lừa đảo mua bán tài khoản ngoài game, lạm phát vàng, bản quyền IP",
+          "Cao"
+        ]
+      ],
+      "formulas": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    "Thông số": {
+      "range": "A1:D21",
+      "rows": [
+        [
+          "Tham số",
+          "Giá trị",
+          "Ghi chú",
+          "Độ tin cậy"
+        ],
+        [
+          "Hệ số sát thương ngẫu nhiên – thấp",
+          0.9,
+          "Sát thương nhân ngẫu nhiên trong [min,max]",
+          "Mẫu"
+        ],
+        [
+          "Hệ số sát thương ngẫu nhiên – cao",
+          1.1,
+          null,
+          "Mẫu"
+        ],
+        [
+          "Hệ số chí mạng",
+          1.5,
+          "Nhân sát thương khi chí mạng",
+          "Mẫu"
+        ],
+        [
+          "Hằng số giáp",
+          100,
+          "Giảm sát thương = 100/(100+Giáp)",
+          "Mẫu"
+        ],
+        [
+          "EXP cơ sở",
+          100,
+          "EXP cần(n) = cơ sở × n^số mũ",
+          "Mẫu"
+        ],
+        [
+          "EXP số mũ",
+          1.8,
+          null,
+          "Mẫu"
+        ],
+        [
+          "Hệ số HP quái",
+          30,
+          "HP quái = hệ số × cấp²",
+          "Mẫu"
+        ],
+        [
+          "Hệ số EXP quái",
+          8,
+          "EXP quái = hệ số × cấp",
+          "Mẫu"
+        ],
+        [
+          "Hệ số vàng quái",
+          5,
+          "Vàng quái = hệ số × cấp",
+          "Mẫu"
+        ],
+        [
+          "Hệ số sát thương quái",
+          4,
+          "ST quái = hệ số × cấp + 5",
+          "Mẫu"
+        ],
+        [
+          "HP mỗi điểm tiềm năng",
+          20,
+          null,
+          "Mẫu"
+        ],
+        [
+          "KI mỗi điểm tiềm năng",
+          20,
+          null,
+          "Mẫu"
+        ],
+        [
+          "Sức đánh mỗi điểm tiềm năng",
+          1,
+          null,
+          "Mẫu"
+        ],
+        [
+          "Hệ số sức mạnh – HP",
+          0.2,
+          "Sức mạnh = HP×a + KI×b + SĐ×c + Giáp×d",
+          "Mẫu"
+        ],
+        [
+          "Hệ số sức mạnh – KI",
+          0.2,
+          null,
+          "Mẫu"
+        ],
+        [
+          "Hệ số sức mạnh – Sức đánh",
+          20,
+          null,
+          "Mẫu"
+        ],
+        [
+          "Hệ số sức mạnh – Giáp",
+          10,
+          null,
+          "Mẫu"
+        ],
+        [
+          "Thuế giao dịch",
+          0.07,
+          "Hút bớt vàng khỏi hệ thống",
+          "Mẫu"
+        ],
+        [
+          "Hệ số HP boss so với quái cùng cấp",
+          100,
+          "Boss HP = hệ số × HP quái cùng cấp",
+          "Mẫu"
+        ],
+        [
+          "Điểm tiềm năng nhận mỗi cấp",
+          10,
+          null,
+          "Mẫu"
+        ]
+      ],
+      "formulas": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    "Chủng tộc": {
+      "range": "A1:I4",
+      "rows": [
+        [
+          "Tộc",
+          "Làng khởi đầu",
+          "Đặc trưng",
+          "HP cấp 1 (mẫu)",
+          "KI cấp 1 (mẫu)",
+          "Sức đánh cấp 1 (mẫu)",
+          "Giáp cấp 1 (mẫu)",
+          "Sức mạnh khởi điểm",
+          "Độ tin cậy"
+        ],
+        [
+          "Trái Đất",
+          "Làng Aru",
+          "Cân bằng, linh hoạt; có kỹ năng dịch chuyển/hỗ trợ",
+          200,
+          100,
+          12,
+          5,
+          350,
+          "Làng khởi đầu: Cao · chỉ số: Mẫu"
+        ],
+        [
+          "Namếc",
+          "Làng Moori",
+          "Thiên phòng thủ và hồi phục; tái tạo năng lượng",
+          260,
+          90,
+          10,
+          8,
+          350,
+          "Làng khởi đầu: Cao · chỉ số: Mẫu"
+        ],
+        [
+          "Xayda",
+          "Làng Kakarot",
+          "Thiên công kích, sát thương cao, máu mỏng",
+          180,
+          100,
+          15,
+          3,
+          386,
+          "Làng khởi đầu: Cao · chỉ số: Mẫu"
+        ]
+      ],
+      "formulas": [
+        [],
+        [
+          {
+            "cell": "2:8",
+            "formula": "=D2*'Thông số'!$B$15+E2*'Thông số'!$B$16+F2*'Thông số'!$B$17+G2*'Thông số'!$B$18"
+          }
+        ],
+        [
+          {
+            "cell": "3:8",
+            "formula": "=D3*'Thông số'!$B$15+E3*'Thông số'!$B$16+F3*'Thông số'!$B$17+G3*'Thông số'!$B$18"
+          }
+        ],
+        [
+          {
+            "cell": "4:8",
+            "formula": "=D4*'Thông số'!$B$15+E4*'Thông số'!$B$16+F4*'Thông số'!$B$17+G4*'Thông số'!$B$18"
+          }
+        ]
+      ]
+    },
+    "Kỹ năng": {
+      "range": "A1:I19",
+      "rows": [
+        [
+          "Tộc",
+          "Tên skill",
+          "Loại",
+          "Mô tả",
+          "KI tiêu hao % (mẫu)",
+          "Hồi chiêu giây (mẫu)",
+          "Sát thương % sức đánh (mẫu)",
+          "ST ví dụ (SĐ cấp 1 Trái Đất)",
+          "Độ tin cậy tên skill"
+        ],
+        [
+          "Trái Đất",
+          "Dragon",
+          "Đánh thường (cận chiến)",
+          "Đòn đấm cơ bản",
+          0,
+          0,
+          100,
+          12,
+          "Cao"
+        ],
+        [
+          "Trái Đất",
+          "Kamejoko",
+          "Khí công đơn mục tiêu",
+          "Phóng chưởng Kamehameha",
+          15,
+          3,
+          250,
+          30,
+          "Cao"
+        ],
+        [
+          "Trái Đất",
+          "Thái dương hạ san",
+          "Khống chế",
+          "Làm choáng kẻ địch trong vài giây",
+          20,
+          25,
+          0,
+          "-",
+          "Cao"
+        ],
+        [
+          "Trái Đất",
+          "Trị thương",
+          "Hồi phục",
+          "Hồi HP cho bản thân/đồng đội",
+          25,
+          15,
+          0,
+          "-",
+          "Trung bình"
+        ],
+        [
+          "Trái Đất",
+          "Dịch chuyển tức thời",
+          "Di chuyển",
+          "Dịch chuyển nhanh tới mục tiêu/vị trí",
+          10,
+          10,
+          0,
+          "-",
+          "Trung bình"
+        ],
+        [
+          "Trái Đất",
+          "Khiên năng lượng",
+          "Phòng thủ",
+          "Tạo lá chắn giảm sát thương",
+          20,
+          30,
+          0,
+          "-",
+          "Trung bình"
+        ],
+        [
+          "Trái Đất",
+          "Kaioken",
+          "Hóa thân/buff",
+          "Tăng sức đánh trong thời gian ngắn, tốn HP",
+          30,
+          60,
+          0,
+          "-",
+          "Trung bình"
+        ],
+        [
+          "Namếc",
+          "Demon",
+          "Đánh thường (cận chiến)",
+          "Đòn đấm cơ bản",
+          0,
+          0,
+          100,
+          12,
+          "Cao"
+        ],
+        [
+          "Namếc",
+          "Masenko",
+          "Khí công đơn mục tiêu",
+          "Chưởng năng lượng",
+          15,
+          3,
+          230,
+          28,
+          "Cao"
+        ],
+        [
+          "Namếc",
+          "Makankosappo",
+          "Khí công mạnh",
+          "Đòn xoắn ốc sát thương cao, hồi chiêu dài",
+          40,
+          20,
+          500,
+          60,
+          "Cao"
+        ],
+        [
+          "Namếc",
+          "Tái tạo năng lượng",
+          "Hồi phục",
+          "Hồi HP/KI của bản thân",
+          30,
+          20,
+          0,
+          "-",
+          "Cao"
+        ],
+        [
+          "Namếc",
+          "Đẻ trứng",
+          "Triệu hồi",
+          "Tạo đơn vị hỗ trợ",
+          25,
+          30,
+          0,
+          "-",
+          "Trung bình"
+        ],
+        [
+          "Xayda",
+          "Galick",
+          "Đánh thường (cận chiến)",
+          "Đòn đấm cơ bản",
+          0,
+          0,
+          100,
+          12,
+          "Cao"
+        ],
+        [
+          "Xayda",
+          "Antomic",
+          "Khí công đơn mục tiêu",
+          "Chưởng năng lượng",
+          15,
+          3,
+          280,
+          34,
+          "Trung bình"
+        ],
+        [
+          "Xayda",
+          "Biến khỉ khổng lồ",
+          "Hóa thân",
+          "Tăng HP/sức đánh, đổi hình dạng",
+          35,
+          60,
+          0,
+          "-",
+          "Cao"
+        ],
+        [
+          "Xayda",
+          "Cadić liên hoàn chưởng",
+          "Đánh liên tiếp",
+          "Chuỗi đòn gần",
+          25,
+          8,
+          350,
+          42,
+          "Trung bình"
+        ],
+        [
+          "Chung",
+          "Super Saiyan (nhiều cấp)",
+          "Hóa thân",
+          "Tăng mạnh chỉ số, tốn KI duy trì",
+          50,
+          120,
+          0,
+          "-",
+          "Trung bình"
+        ],
+        [
+          "Chung",
+          "Hợp thể",
+          "Hóa thân",
+          "Hợp với đệ tử/đồng đội để tăng sức mạnh",
+          0,
+          300,
+          0,
+          "-",
+          "Trung bình"
+        ]
+      ],
+      "formulas": [
+        [],
+        [
+          {
+            "cell": "2:8",
+            "formula": "=IF(G2=0,\"-\",ROUND(G2/100*'Chủng tộc'!$F$2,0))"
+          }
+        ],
+        [
+          {
+            "cell": "3:8",
+            "formula": "=IF(G3=0,\"-\",ROUND(G3/100*'Chủng tộc'!$F$2,0))"
+          }
+        ],
+        [
+          {
+            "cell": "4:8",
+            "formula": "=IF(G4=0,\"-\",ROUND(G4/100*'Chủng tộc'!$F$2,0))"
+          }
+        ],
+        [
+          {
+            "cell": "5:8",
+            "formula": "=IF(G5=0,\"-\",ROUND(G5/100*'Chủng tộc'!$F$2,0))"
+          }
+        ],
+        [
+          {
+            "cell": "6:8",
+            "formula": "=IF(G6=0,\"-\",ROUND(G6/100*'Chủng tộc'!$F$2,0))"
+          }
+        ],
+        [
+          {
+            "cell": "7:8",
+            "formula": "=IF(G7=0,\"-\",ROUND(G7/100*'Chủng tộc'!$F$2,0))"
+          }
+        ],
+        [
+          {
+            "cell": "8:8",
+            "formula": "=IF(G8=0,\"-\",ROUND(G8/100*'Chủng tộc'!$F$2,0))"
+          }
+        ],
+        [
+          {
+            "cell": "9:8",
+            "formula": "=IF(G9=0,\"-\",ROUND(G9/100*'Chủng tộc'!$F$2,0))"
+          }
+        ],
+        [
+          {
+            "cell": "10:8",
+            "formula": "=IF(G10=0,\"-\",ROUND(G10/100*'Chủng tộc'!$F$2,0))"
+          }
+        ],
+        [
+          {
+            "cell": "11:8",
+            "formula": "=IF(G11=0,\"-\",ROUND(G11/100*'Chủng tộc'!$F$2,0))"
+          }
+        ],
+        [
+          {
+            "cell": "12:8",
+            "formula": "=IF(G12=0,\"-\",ROUND(G12/100*'Chủng tộc'!$F$2,0))"
+          }
+        ],
+        [
+          {
+            "cell": "13:8",
+            "formula": "=IF(G13=0,\"-\",ROUND(G13/100*'Chủng tộc'!$F$2,0))"
+          }
+        ],
+        [
+          {
+            "cell": "14:8",
+            "formula": "=IF(G14=0,\"-\",ROUND(G14/100*'Chủng tộc'!$F$2,0))"
+          }
+        ],
+        [
+          {
+            "cell": "15:8",
+            "formula": "=IF(G15=0,\"-\",ROUND(G15/100*'Chủng tộc'!$F$2,0))"
+          }
+        ],
+        [
+          {
+            "cell": "16:8",
+            "formula": "=IF(G16=0,\"-\",ROUND(G16/100*'Chủng tộc'!$F$2,0))"
+          }
+        ],
+        [
+          {
+            "cell": "17:8",
+            "formula": "=IF(G17=0,\"-\",ROUND(G17/100*'Chủng tộc'!$F$2,0))"
+          }
+        ],
+        [
+          {
+            "cell": "18:8",
+            "formula": "=IF(G18=0,\"-\",ROUND(G18/100*'Chủng tộc'!$F$2,0))"
+          }
+        ],
+        [
+          {
+            "cell": "19:8",
+            "formula": "=IF(G19=0,\"-\",ROUND(G19/100*'Chủng tộc'!$F$2,0))"
+          }
+        ]
+      ]
+    },
+    "Cấp độ": {
+      "range": "A1:E81",
+      "rows": [
+        [
+          "Cấp",
+          "EXP cần để lên cấp",
+          "EXP cộng dồn",
+          "Điểm tiềm năng nhận (cộng dồn từ cấp 1)",
+          "Độ tin cậy"
+        ],
+        [
+          1,
+          100,
+          100,
+          10,
+          "Mẫu"
+        ],
+        [
+          2,
+          348,
+          448,
+          20,
+          "Mẫu"
+        ],
+        [
+          3,
+          722,
+          1170,
+          30,
+          "Mẫu"
+        ],
+        [
+          4,
+          1213,
+          2383,
+          40,
+          "Mẫu"
+        ],
+        [
+          5,
+          1812,
+          4195,
+          50,
+          "Mẫu"
+        ],
+        [
+          6,
+          2516,
+          6711,
+          60,
+          "Mẫu"
+        ],
+        [
+          7,
+          3320,
+          10031,
+          70,
+          "Mẫu"
+        ],
+        [
+          8,
+          4222,
+          14253,
+          80,
+          "Mẫu"
+        ],
+        [
+          9,
+          5220,
+          19473,
+          90,
+          "Mẫu"
+        ],
+        [
+          10,
+          6310,
+          25783,
+          100,
+          "Mẫu"
+        ],
+        [
+          11,
+          7490,
+          33273,
+          110,
+          "Mẫu"
+        ],
+        [
+          12,
+          8760,
+          42033,
+          120,
+          "Mẫu"
+        ],
+        [
+          13,
+          10118,
+          52151,
+          130,
+          "Mẫu"
+        ],
+        [
+          14,
+          11562,
+          63713,
+          140,
+          "Mẫu"
+        ],
+        [
+          15,
+          13091,
+          76804,
+          150,
+          "Mẫu"
+        ],
+        [
+          16,
+          14703,
+          91507,
+          160,
+          "Mẫu"
+        ],
+        [
+          17,
+          16399,
+          107906,
+          170,
+          "Mẫu"
+        ],
+        [
+          18,
+          18176,
+          126082,
+          180,
+          "Mẫu"
+        ],
+        [
+          19,
+          20033,
+          146115,
+          190,
+          "Mẫu"
+        ],
+        [
+          20,
+          21971,
+          168086,
+          200,
+          "Mẫu"
+        ],
+        [
+          21,
+          23988,
+          192074,
+          210,
+          "Mẫu"
+        ],
+        [
+          22,
+          26083,
+          218157,
+          220,
+          "Mẫu"
+        ],
+        [
+          23,
+          28256,
+          246413,
+          230,
+          "Mẫu"
+        ],
+        [
+          24,
+          30506,
+          276919,
+          240,
+          "Mẫu"
+        ],
+        [
+          25,
+          32832,
+          309751,
+          250,
+          "Mẫu"
+        ],
+        [
+          26,
+          35233,
+          344984,
+          260,
+          "Mẫu"
+        ],
+        [
+          27,
+          37710,
+          382694,
+          270,
+          "Mẫu"
+        ],
+        [
+          28,
+          40261,
+          422955,
+          280,
+          "Mẫu"
+        ],
+        [
+          29,
+          42886,
+          465841,
+          290,
+          "Mẫu"
+        ],
+        [
+          30,
+          45585,
+          511426,
+          300,
+          "Mẫu"
+        ],
+        [
+          31,
+          48356,
+          559782,
+          310,
+          "Mẫu"
+        ],
+        [
+          32,
+          51200,
+          610982,
+          320,
+          "Mẫu"
+        ],
+        [
+          33,
+          54116,
+          665098,
+          330,
+          "Mẫu"
+        ],
+        [
+          34,
+          57103,
+          722201,
+          340,
+          "Mẫu"
+        ],
+        [
+          35,
+          60162,
+          782363,
+          350,
+          "Mẫu"
+        ],
+        [
+          36,
+          63291,
+          845654,
+          360,
+          "Mẫu"
+        ],
+        [
+          37,
+          66491,
+          912145,
+          370,
+          "Mẫu"
+        ],
+        [
+          38,
+          69761,
+          981906,
+          380,
+          "Mẫu"
+        ],
+        [
+          39,
+          73100,
+          1055006,
+          390,
+          "Mẫu"
+        ],
+        [
+          40,
+          76508,
+          1131514,
+          400,
+          "Mẫu"
+        ],
+        [
+          41,
+          79985,
+          1211499,
+          410,
+          "Mẫu"
+        ],
+        [
+          42,
+          83531,
+          1295030,
+          420,
+          "Mẫu"
+        ],
+        [
+          43,
+          87145,
+          1382175,
+          430,
+          "Mẫu"
+        ],
+        [
+          44,
+          90827,
+          1473002,
+          440,
+          "Mẫu"
+        ],
+        [
+          45,
+          94576,
+          1567578,
+          450,
+          "Mẫu"
+        ],
+        [
+          46,
+          98393,
+          1665971,
+          460,
+          "Mẫu"
+        ],
+        [
+          47,
+          102277,
+          1768248,
+          470,
+          "Mẫu"
+        ],
+        [
+          48,
+          106227,
+          1874475,
+          480,
+          "Mẫu"
+        ],
+        [
+          49,
+          110243,
+          1984718,
+          490,
+          "Mẫu"
+        ],
+        [
+          50,
+          114326,
+          2099044,
+          500,
+          "Mẫu"
+        ],
+        [
+          51,
+          118475,
+          2217519,
+          510,
+          "Mẫu"
+        ],
+        [
+          52,
+          122689,
+          2340208,
+          520,
+          "Mẫu"
+        ],
+        [
+          53,
+          126969,
+          2467177,
+          530,
+          "Mẫu"
+        ],
+        [
+          54,
+          131313,
+          2598490,
+          540,
+          "Mẫu"
+        ],
+        [
+          55,
+          135723,
+          2734213,
+          550,
+          "Mẫu"
+        ],
+        [
+          56,
+          140197,
+          2874410,
+          560,
+          "Mẫu"
+        ],
+        [
+          57,
+          144735,
+          3019145,
+          570,
+          "Mẫu"
+        ],
+        [
+          58,
+          149338,
+          3168483,
+          580,
+          "Mẫu"
+        ],
+        [
+          59,
+          154005,
+          3322488,
+          590,
+          "Mẫu"
+        ],
+        [
+          60,
+          158735,
+          3481223,
+          600,
+          "Mẫu"
+        ],
+        [
+          61,
+          163529,
+          3644752,
+          610,
+          "Mẫu"
+        ],
+        [
+          62,
+          168386,
+          3813138,
+          620,
+          "Mẫu"
+        ],
+        [
+          63,
+          173306,
+          3986444,
+          630,
+          "Mẫu"
+        ],
+        [
+          64,
+          178289,
+          4164733,
+          640,
+          "Mẫu"
+        ],
+        [
+          65,
+          183334,
+          4348067,
+          650,
+          "Mẫu"
+        ],
+        [
+          66,
+          188443,
+          4536510,
+          660,
+          "Mẫu"
+        ],
+        [
+          67,
+          193613,
+          4730123,
+          670,
+          "Mẫu"
+        ],
+        [
+          68,
+          198846,
+          4928969,
+          680,
+          "Mẫu"
+        ],
+        [
+          69,
+          204140,
+          5133109,
+          690,
+          "Mẫu"
+        ],
+        [
+          70,
+          209496,
+          5342605,
+          700,
+          "Mẫu"
+        ],
+        [
+          71,
+          214914,
+          5557519,
+          710,
+          "Mẫu"
+        ],
+        [
+          72,
+          220393,
+          5777912,
+          720,
+          "Mẫu"
+        ],
+        [
+          73,
+          225934,
+          6003846,
+          730,
+          "Mẫu"
+        ],
+        [
+          74,
+          231535,
+          6235381,
+          740,
+          "Mẫu"
+        ],
+        [
+          75,
+          237198,
+          6472579,
+          750,
+          "Mẫu"
+        ],
+        [
+          76,
+          242921,
+          6715500,
+          760,
+          "Mẫu"
+        ],
+        [
+          77,
+          248704,
+          6964204,
+          770,
+          "Mẫu"
+        ],
+        [
+          78,
+          254548,
+          7218752,
+          780,
+          "Mẫu"
+        ],
+        [
+          79,
+          260453,
+          7479205,
+          790,
+          "Mẫu"
+        ],
+        [
+          80,
+          266417,
+          7745622,
+          800,
+          "Mẫu"
+        ]
+      ],
+      "formulas": [
+        [],
+        [
+          {
+            "cell": "2:2",
+            "formula": "=ROUND('Thông số'!$B$6*A2^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "2:3",
+            "formula": "=B2"
+          },
+          {
+            "cell": "2:4",
+            "formula": "='Thông số'!$B$21*A2"
+          }
+        ],
+        [
+          {
+            "cell": "3:2",
+            "formula": "=ROUND('Thông số'!$B$6*A3^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "3:3",
+            "formula": "=C2+B3"
+          },
+          {
+            "cell": "3:4",
+            "formula": "='Thông số'!$B$21*A3"
+          }
+        ],
+        [
+          {
+            "cell": "4:2",
+            "formula": "=ROUND('Thông số'!$B$6*A4^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "4:3",
+            "formula": "=C3+B4"
+          },
+          {
+            "cell": "4:4",
+            "formula": "='Thông số'!$B$21*A4"
+          }
+        ],
+        [
+          {
+            "cell": "5:2",
+            "formula": "=ROUND('Thông số'!$B$6*A5^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "5:3",
+            "formula": "=C4+B5"
+          },
+          {
+            "cell": "5:4",
+            "formula": "='Thông số'!$B$21*A5"
+          }
+        ],
+        [
+          {
+            "cell": "6:2",
+            "formula": "=ROUND('Thông số'!$B$6*A6^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "6:3",
+            "formula": "=C5+B6"
+          },
+          {
+            "cell": "6:4",
+            "formula": "='Thông số'!$B$21*A6"
+          }
+        ],
+        [
+          {
+            "cell": "7:2",
+            "formula": "=ROUND('Thông số'!$B$6*A7^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "7:3",
+            "formula": "=C6+B7"
+          },
+          {
+            "cell": "7:4",
+            "formula": "='Thông số'!$B$21*A7"
+          }
+        ],
+        [
+          {
+            "cell": "8:2",
+            "formula": "=ROUND('Thông số'!$B$6*A8^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "8:3",
+            "formula": "=C7+B8"
+          },
+          {
+            "cell": "8:4",
+            "formula": "='Thông số'!$B$21*A8"
+          }
+        ],
+        [
+          {
+            "cell": "9:2",
+            "formula": "=ROUND('Thông số'!$B$6*A9^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "9:3",
+            "formula": "=C8+B9"
+          },
+          {
+            "cell": "9:4",
+            "formula": "='Thông số'!$B$21*A9"
+          }
+        ],
+        [
+          {
+            "cell": "10:2",
+            "formula": "=ROUND('Thông số'!$B$6*A10^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "10:3",
+            "formula": "=C9+B10"
+          },
+          {
+            "cell": "10:4",
+            "formula": "='Thông số'!$B$21*A10"
+          }
+        ],
+        [
+          {
+            "cell": "11:2",
+            "formula": "=ROUND('Thông số'!$B$6*A11^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "11:3",
+            "formula": "=C10+B11"
+          },
+          {
+            "cell": "11:4",
+            "formula": "='Thông số'!$B$21*A11"
+          }
+        ],
+        [
+          {
+            "cell": "12:2",
+            "formula": "=ROUND('Thông số'!$B$6*A12^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "12:3",
+            "formula": "=C11+B12"
+          },
+          {
+            "cell": "12:4",
+            "formula": "='Thông số'!$B$21*A12"
+          }
+        ],
+        [
+          {
+            "cell": "13:2",
+            "formula": "=ROUND('Thông số'!$B$6*A13^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "13:3",
+            "formula": "=C12+B13"
+          },
+          {
+            "cell": "13:4",
+            "formula": "='Thông số'!$B$21*A13"
+          }
+        ],
+        [
+          {
+            "cell": "14:2",
+            "formula": "=ROUND('Thông số'!$B$6*A14^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "14:3",
+            "formula": "=C13+B14"
+          },
+          {
+            "cell": "14:4",
+            "formula": "='Thông số'!$B$21*A14"
+          }
+        ],
+        [
+          {
+            "cell": "15:2",
+            "formula": "=ROUND('Thông số'!$B$6*A15^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "15:3",
+            "formula": "=C14+B15"
+          },
+          {
+            "cell": "15:4",
+            "formula": "='Thông số'!$B$21*A15"
+          }
+        ],
+        [
+          {
+            "cell": "16:2",
+            "formula": "=ROUND('Thông số'!$B$6*A16^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "16:3",
+            "formula": "=C15+B16"
+          },
+          {
+            "cell": "16:4",
+            "formula": "='Thông số'!$B$21*A16"
+          }
+        ],
+        [
+          {
+            "cell": "17:2",
+            "formula": "=ROUND('Thông số'!$B$6*A17^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "17:3",
+            "formula": "=C16+B17"
+          },
+          {
+            "cell": "17:4",
+            "formula": "='Thông số'!$B$21*A17"
+          }
+        ],
+        [
+          {
+            "cell": "18:2",
+            "formula": "=ROUND('Thông số'!$B$6*A18^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "18:3",
+            "formula": "=C17+B18"
+          },
+          {
+            "cell": "18:4",
+            "formula": "='Thông số'!$B$21*A18"
+          }
+        ],
+        [
+          {
+            "cell": "19:2",
+            "formula": "=ROUND('Thông số'!$B$6*A19^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "19:3",
+            "formula": "=C18+B19"
+          },
+          {
+            "cell": "19:4",
+            "formula": "='Thông số'!$B$21*A19"
+          }
+        ],
+        [
+          {
+            "cell": "20:2",
+            "formula": "=ROUND('Thông số'!$B$6*A20^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "20:3",
+            "formula": "=C19+B20"
+          },
+          {
+            "cell": "20:4",
+            "formula": "='Thông số'!$B$21*A20"
+          }
+        ],
+        [
+          {
+            "cell": "21:2",
+            "formula": "=ROUND('Thông số'!$B$6*A21^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "21:3",
+            "formula": "=C20+B21"
+          },
+          {
+            "cell": "21:4",
+            "formula": "='Thông số'!$B$21*A21"
+          }
+        ],
+        [
+          {
+            "cell": "22:2",
+            "formula": "=ROUND('Thông số'!$B$6*A22^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "22:3",
+            "formula": "=C21+B22"
+          },
+          {
+            "cell": "22:4",
+            "formula": "='Thông số'!$B$21*A22"
+          }
+        ],
+        [
+          {
+            "cell": "23:2",
+            "formula": "=ROUND('Thông số'!$B$6*A23^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "23:3",
+            "formula": "=C22+B23"
+          },
+          {
+            "cell": "23:4",
+            "formula": "='Thông số'!$B$21*A23"
+          }
+        ],
+        [
+          {
+            "cell": "24:2",
+            "formula": "=ROUND('Thông số'!$B$6*A24^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "24:3",
+            "formula": "=C23+B24"
+          },
+          {
+            "cell": "24:4",
+            "formula": "='Thông số'!$B$21*A24"
+          }
+        ],
+        [
+          {
+            "cell": "25:2",
+            "formula": "=ROUND('Thông số'!$B$6*A25^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "25:3",
+            "formula": "=C24+B25"
+          },
+          {
+            "cell": "25:4",
+            "formula": "='Thông số'!$B$21*A25"
+          }
+        ],
+        [
+          {
+            "cell": "26:2",
+            "formula": "=ROUND('Thông số'!$B$6*A26^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "26:3",
+            "formula": "=C25+B26"
+          },
+          {
+            "cell": "26:4",
+            "formula": "='Thông số'!$B$21*A26"
+          }
+        ],
+        [
+          {
+            "cell": "27:2",
+            "formula": "=ROUND('Thông số'!$B$6*A27^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "27:3",
+            "formula": "=C26+B27"
+          },
+          {
+            "cell": "27:4",
+            "formula": "='Thông số'!$B$21*A27"
+          }
+        ],
+        [
+          {
+            "cell": "28:2",
+            "formula": "=ROUND('Thông số'!$B$6*A28^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "28:3",
+            "formula": "=C27+B28"
+          },
+          {
+            "cell": "28:4",
+            "formula": "='Thông số'!$B$21*A28"
+          }
+        ],
+        [
+          {
+            "cell": "29:2",
+            "formula": "=ROUND('Thông số'!$B$6*A29^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "29:3",
+            "formula": "=C28+B29"
+          },
+          {
+            "cell": "29:4",
+            "formula": "='Thông số'!$B$21*A29"
+          }
+        ],
+        [
+          {
+            "cell": "30:2",
+            "formula": "=ROUND('Thông số'!$B$6*A30^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "30:3",
+            "formula": "=C29+B30"
+          },
+          {
+            "cell": "30:4",
+            "formula": "='Thông số'!$B$21*A30"
+          }
+        ],
+        [
+          {
+            "cell": "31:2",
+            "formula": "=ROUND('Thông số'!$B$6*A31^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "31:3",
+            "formula": "=C30+B31"
+          },
+          {
+            "cell": "31:4",
+            "formula": "='Thông số'!$B$21*A31"
+          }
+        ],
+        [
+          {
+            "cell": "32:2",
+            "formula": "=ROUND('Thông số'!$B$6*A32^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "32:3",
+            "formula": "=C31+B32"
+          },
+          {
+            "cell": "32:4",
+            "formula": "='Thông số'!$B$21*A32"
+          }
+        ],
+        [
+          {
+            "cell": "33:2",
+            "formula": "=ROUND('Thông số'!$B$6*A33^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "33:3",
+            "formula": "=C32+B33"
+          },
+          {
+            "cell": "33:4",
+            "formula": "='Thông số'!$B$21*A33"
+          }
+        ],
+        [
+          {
+            "cell": "34:2",
+            "formula": "=ROUND('Thông số'!$B$6*A34^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "34:3",
+            "formula": "=C33+B34"
+          },
+          {
+            "cell": "34:4",
+            "formula": "='Thông số'!$B$21*A34"
+          }
+        ],
+        [
+          {
+            "cell": "35:2",
+            "formula": "=ROUND('Thông số'!$B$6*A35^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "35:3",
+            "formula": "=C34+B35"
+          },
+          {
+            "cell": "35:4",
+            "formula": "='Thông số'!$B$21*A35"
+          }
+        ],
+        [
+          {
+            "cell": "36:2",
+            "formula": "=ROUND('Thông số'!$B$6*A36^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "36:3",
+            "formula": "=C35+B36"
+          },
+          {
+            "cell": "36:4",
+            "formula": "='Thông số'!$B$21*A36"
+          }
+        ],
+        [
+          {
+            "cell": "37:2",
+            "formula": "=ROUND('Thông số'!$B$6*A37^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "37:3",
+            "formula": "=C36+B37"
+          },
+          {
+            "cell": "37:4",
+            "formula": "='Thông số'!$B$21*A37"
+          }
+        ],
+        [
+          {
+            "cell": "38:2",
+            "formula": "=ROUND('Thông số'!$B$6*A38^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "38:3",
+            "formula": "=C37+B38"
+          },
+          {
+            "cell": "38:4",
+            "formula": "='Thông số'!$B$21*A38"
+          }
+        ],
+        [
+          {
+            "cell": "39:2",
+            "formula": "=ROUND('Thông số'!$B$6*A39^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "39:3",
+            "formula": "=C38+B39"
+          },
+          {
+            "cell": "39:4",
+            "formula": "='Thông số'!$B$21*A39"
+          }
+        ],
+        [
+          {
+            "cell": "40:2",
+            "formula": "=ROUND('Thông số'!$B$6*A40^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "40:3",
+            "formula": "=C39+B40"
+          },
+          {
+            "cell": "40:4",
+            "formula": "='Thông số'!$B$21*A40"
+          }
+        ],
+        [
+          {
+            "cell": "41:2",
+            "formula": "=ROUND('Thông số'!$B$6*A41^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "41:3",
+            "formula": "=C40+B41"
+          },
+          {
+            "cell": "41:4",
+            "formula": "='Thông số'!$B$21*A41"
+          }
+        ],
+        [
+          {
+            "cell": "42:2",
+            "formula": "=ROUND('Thông số'!$B$6*A42^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "42:3",
+            "formula": "=C41+B42"
+          },
+          {
+            "cell": "42:4",
+            "formula": "='Thông số'!$B$21*A42"
+          }
+        ],
+        [
+          {
+            "cell": "43:2",
+            "formula": "=ROUND('Thông số'!$B$6*A43^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "43:3",
+            "formula": "=C42+B43"
+          },
+          {
+            "cell": "43:4",
+            "formula": "='Thông số'!$B$21*A43"
+          }
+        ],
+        [
+          {
+            "cell": "44:2",
+            "formula": "=ROUND('Thông số'!$B$6*A44^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "44:3",
+            "formula": "=C43+B44"
+          },
+          {
+            "cell": "44:4",
+            "formula": "='Thông số'!$B$21*A44"
+          }
+        ],
+        [
+          {
+            "cell": "45:2",
+            "formula": "=ROUND('Thông số'!$B$6*A45^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "45:3",
+            "formula": "=C44+B45"
+          },
+          {
+            "cell": "45:4",
+            "formula": "='Thông số'!$B$21*A45"
+          }
+        ],
+        [
+          {
+            "cell": "46:2",
+            "formula": "=ROUND('Thông số'!$B$6*A46^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "46:3",
+            "formula": "=C45+B46"
+          },
+          {
+            "cell": "46:4",
+            "formula": "='Thông số'!$B$21*A46"
+          }
+        ],
+        [
+          {
+            "cell": "47:2",
+            "formula": "=ROUND('Thông số'!$B$6*A47^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "47:3",
+            "formula": "=C46+B47"
+          },
+          {
+            "cell": "47:4",
+            "formula": "='Thông số'!$B$21*A47"
+          }
+        ],
+        [
+          {
+            "cell": "48:2",
+            "formula": "=ROUND('Thông số'!$B$6*A48^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "48:3",
+            "formula": "=C47+B48"
+          },
+          {
+            "cell": "48:4",
+            "formula": "='Thông số'!$B$21*A48"
+          }
+        ],
+        [
+          {
+            "cell": "49:2",
+            "formula": "=ROUND('Thông số'!$B$6*A49^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "49:3",
+            "formula": "=C48+B49"
+          },
+          {
+            "cell": "49:4",
+            "formula": "='Thông số'!$B$21*A49"
+          }
+        ],
+        [
+          {
+            "cell": "50:2",
+            "formula": "=ROUND('Thông số'!$B$6*A50^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "50:3",
+            "formula": "=C49+B50"
+          },
+          {
+            "cell": "50:4",
+            "formula": "='Thông số'!$B$21*A50"
+          }
+        ],
+        [
+          {
+            "cell": "51:2",
+            "formula": "=ROUND('Thông số'!$B$6*A51^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "51:3",
+            "formula": "=C50+B51"
+          },
+          {
+            "cell": "51:4",
+            "formula": "='Thông số'!$B$21*A51"
+          }
+        ],
+        [
+          {
+            "cell": "52:2",
+            "formula": "=ROUND('Thông số'!$B$6*A52^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "52:3",
+            "formula": "=C51+B52"
+          },
+          {
+            "cell": "52:4",
+            "formula": "='Thông số'!$B$21*A52"
+          }
+        ],
+        [
+          {
+            "cell": "53:2",
+            "formula": "=ROUND('Thông số'!$B$6*A53^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "53:3",
+            "formula": "=C52+B53"
+          },
+          {
+            "cell": "53:4",
+            "formula": "='Thông số'!$B$21*A53"
+          }
+        ],
+        [
+          {
+            "cell": "54:2",
+            "formula": "=ROUND('Thông số'!$B$6*A54^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "54:3",
+            "formula": "=C53+B54"
+          },
+          {
+            "cell": "54:4",
+            "formula": "='Thông số'!$B$21*A54"
+          }
+        ],
+        [
+          {
+            "cell": "55:2",
+            "formula": "=ROUND('Thông số'!$B$6*A55^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "55:3",
+            "formula": "=C54+B55"
+          },
+          {
+            "cell": "55:4",
+            "formula": "='Thông số'!$B$21*A55"
+          }
+        ],
+        [
+          {
+            "cell": "56:2",
+            "formula": "=ROUND('Thông số'!$B$6*A56^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "56:3",
+            "formula": "=C55+B56"
+          },
+          {
+            "cell": "56:4",
+            "formula": "='Thông số'!$B$21*A56"
+          }
+        ],
+        [
+          {
+            "cell": "57:2",
+            "formula": "=ROUND('Thông số'!$B$6*A57^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "57:3",
+            "formula": "=C56+B57"
+          },
+          {
+            "cell": "57:4",
+            "formula": "='Thông số'!$B$21*A57"
+          }
+        ],
+        [
+          {
+            "cell": "58:2",
+            "formula": "=ROUND('Thông số'!$B$6*A58^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "58:3",
+            "formula": "=C57+B58"
+          },
+          {
+            "cell": "58:4",
+            "formula": "='Thông số'!$B$21*A58"
+          }
+        ],
+        [
+          {
+            "cell": "59:2",
+            "formula": "=ROUND('Thông số'!$B$6*A59^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "59:3",
+            "formula": "=C58+B59"
+          },
+          {
+            "cell": "59:4",
+            "formula": "='Thông số'!$B$21*A59"
+          }
+        ],
+        [
+          {
+            "cell": "60:2",
+            "formula": "=ROUND('Thông số'!$B$6*A60^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "60:3",
+            "formula": "=C59+B60"
+          },
+          {
+            "cell": "60:4",
+            "formula": "='Thông số'!$B$21*A60"
+          }
+        ],
+        [
+          {
+            "cell": "61:2",
+            "formula": "=ROUND('Thông số'!$B$6*A61^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "61:3",
+            "formula": "=C60+B61"
+          },
+          {
+            "cell": "61:4",
+            "formula": "='Thông số'!$B$21*A61"
+          }
+        ],
+        [
+          {
+            "cell": "62:2",
+            "formula": "=ROUND('Thông số'!$B$6*A62^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "62:3",
+            "formula": "=C61+B62"
+          },
+          {
+            "cell": "62:4",
+            "formula": "='Thông số'!$B$21*A62"
+          }
+        ],
+        [
+          {
+            "cell": "63:2",
+            "formula": "=ROUND('Thông số'!$B$6*A63^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "63:3",
+            "formula": "=C62+B63"
+          },
+          {
+            "cell": "63:4",
+            "formula": "='Thông số'!$B$21*A63"
+          }
+        ],
+        [
+          {
+            "cell": "64:2",
+            "formula": "=ROUND('Thông số'!$B$6*A64^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "64:3",
+            "formula": "=C63+B64"
+          },
+          {
+            "cell": "64:4",
+            "formula": "='Thông số'!$B$21*A64"
+          }
+        ],
+        [
+          {
+            "cell": "65:2",
+            "formula": "=ROUND('Thông số'!$B$6*A65^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "65:3",
+            "formula": "=C64+B65"
+          },
+          {
+            "cell": "65:4",
+            "formula": "='Thông số'!$B$21*A65"
+          }
+        ],
+        [
+          {
+            "cell": "66:2",
+            "formula": "=ROUND('Thông số'!$B$6*A66^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "66:3",
+            "formula": "=C65+B66"
+          },
+          {
+            "cell": "66:4",
+            "formula": "='Thông số'!$B$21*A66"
+          }
+        ],
+        [
+          {
+            "cell": "67:2",
+            "formula": "=ROUND('Thông số'!$B$6*A67^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "67:3",
+            "formula": "=C66+B67"
+          },
+          {
+            "cell": "67:4",
+            "formula": "='Thông số'!$B$21*A67"
+          }
+        ],
+        [
+          {
+            "cell": "68:2",
+            "formula": "=ROUND('Thông số'!$B$6*A68^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "68:3",
+            "formula": "=C67+B68"
+          },
+          {
+            "cell": "68:4",
+            "formula": "='Thông số'!$B$21*A68"
+          }
+        ],
+        [
+          {
+            "cell": "69:2",
+            "formula": "=ROUND('Thông số'!$B$6*A69^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "69:3",
+            "formula": "=C68+B69"
+          },
+          {
+            "cell": "69:4",
+            "formula": "='Thông số'!$B$21*A69"
+          }
+        ],
+        [
+          {
+            "cell": "70:2",
+            "formula": "=ROUND('Thông số'!$B$6*A70^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "70:3",
+            "formula": "=C69+B70"
+          },
+          {
+            "cell": "70:4",
+            "formula": "='Thông số'!$B$21*A70"
+          }
+        ],
+        [
+          {
+            "cell": "71:2",
+            "formula": "=ROUND('Thông số'!$B$6*A71^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "71:3",
+            "formula": "=C70+B71"
+          },
+          {
+            "cell": "71:4",
+            "formula": "='Thông số'!$B$21*A71"
+          }
+        ],
+        [
+          {
+            "cell": "72:2",
+            "formula": "=ROUND('Thông số'!$B$6*A72^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "72:3",
+            "formula": "=C71+B72"
+          },
+          {
+            "cell": "72:4",
+            "formula": "='Thông số'!$B$21*A72"
+          }
+        ],
+        [
+          {
+            "cell": "73:2",
+            "formula": "=ROUND('Thông số'!$B$6*A73^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "73:3",
+            "formula": "=C72+B73"
+          },
+          {
+            "cell": "73:4",
+            "formula": "='Thông số'!$B$21*A73"
+          }
+        ],
+        [
+          {
+            "cell": "74:2",
+            "formula": "=ROUND('Thông số'!$B$6*A74^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "74:3",
+            "formula": "=C73+B74"
+          },
+          {
+            "cell": "74:4",
+            "formula": "='Thông số'!$B$21*A74"
+          }
+        ],
+        [
+          {
+            "cell": "75:2",
+            "formula": "=ROUND('Thông số'!$B$6*A75^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "75:3",
+            "formula": "=C74+B75"
+          },
+          {
+            "cell": "75:4",
+            "formula": "='Thông số'!$B$21*A75"
+          }
+        ],
+        [
+          {
+            "cell": "76:2",
+            "formula": "=ROUND('Thông số'!$B$6*A76^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "76:3",
+            "formula": "=C75+B76"
+          },
+          {
+            "cell": "76:4",
+            "formula": "='Thông số'!$B$21*A76"
+          }
+        ],
+        [
+          {
+            "cell": "77:2",
+            "formula": "=ROUND('Thông số'!$B$6*A77^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "77:3",
+            "formula": "=C76+B77"
+          },
+          {
+            "cell": "77:4",
+            "formula": "='Thông số'!$B$21*A77"
+          }
+        ],
+        [
+          {
+            "cell": "78:2",
+            "formula": "=ROUND('Thông số'!$B$6*A78^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "78:3",
+            "formula": "=C77+B78"
+          },
+          {
+            "cell": "78:4",
+            "formula": "='Thông số'!$B$21*A78"
+          }
+        ],
+        [
+          {
+            "cell": "79:2",
+            "formula": "=ROUND('Thông số'!$B$6*A79^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "79:3",
+            "formula": "=C78+B79"
+          },
+          {
+            "cell": "79:4",
+            "formula": "='Thông số'!$B$21*A79"
+          }
+        ],
+        [
+          {
+            "cell": "80:2",
+            "formula": "=ROUND('Thông số'!$B$6*A80^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "80:3",
+            "formula": "=C79+B80"
+          },
+          {
+            "cell": "80:4",
+            "formula": "='Thông số'!$B$21*A80"
+          }
+        ],
+        [
+          {
+            "cell": "81:2",
+            "formula": "=ROUND('Thông số'!$B$6*A81^'Thông số'!$B$7,0)"
+          },
+          {
+            "cell": "81:3",
+            "formula": "=C80+B81"
+          },
+          {
+            "cell": "81:4",
+            "formula": "='Thông số'!$B$21*A81"
+          }
+        ]
+      ]
+    },
+    "Map": {
+      "range": "A1:F22",
+      "rows": [
+        [
+          "Hành tinh",
+          "Tên map",
+          "Loại",
+          "Yêu cầu sức mạnh (mẫu)",
+          "Quái / NPC / ghi chú",
+          "Độ tin cậy tên map"
+        ],
+        [
+          "Trái Đất",
+          "Làng Aru",
+          "Làng khởi đầu / an toàn",
+          0,
+          "NPC, cửa hàng, nhà",
+          "Cao"
+        ],
+        [
+          "Trái Đất",
+          "Đồi hoa cúc",
+          "Săn quái cấp thấp",
+          0,
+          "Khủng long, Lợn lòi, Quỷ đất",
+          "Trung bình"
+        ],
+        [
+          "Trái Đất",
+          "Thung lũng tre",
+          "Săn quái",
+          2000,
+          "Các quái 'mẹ'",
+          "Trung bình"
+        ],
+        [
+          "Trái Đất",
+          "Rừng nấm",
+          "Săn quái",
+          6000,
+          "Thằn lằn bay, Phi long, Quỷ bay",
+          "Trung bình"
+        ],
+        [
+          "Trái Đất",
+          "Rừng xương",
+          "Săn quái / boss",
+          15000,
+          "Quỷ đầu to",
+          "Trung bình"
+        ],
+        [
+          "Trái Đất",
+          "Vách núi Aru",
+          "Săn quái trung cấp",
+          30000,
+          "-",
+          "Trung bình"
+        ],
+        [
+          "Trái Đất",
+          "Đảo Kame",
+          "Khu NPC / nhiệm vụ",
+          12000,
+          "Quy lão Kame",
+          "Trung bình"
+        ],
+        [
+          "Trái Đất",
+          "Tháp Karin / Rừng Karin",
+          "Khu NPC / vật phẩm",
+          12000,
+          "Thần mèo Karin",
+          "Trung bình"
+        ],
+        [
+          "Trái Đất",
+          "Thần điện",
+          "Khu NPC",
+          20000,
+          "Thượng Đế, Mr. Popo",
+          "Trung bình"
+        ],
+        [
+          "Namếc",
+          "Làng Moori",
+          "Làng khởi đầu / an toàn",
+          0,
+          "NPC, cửa hàng",
+          "Cao"
+        ],
+        [
+          "Namếc",
+          "Thung lũng Namếc",
+          "Săn quái",
+          2000,
+          "Ốc mượn hồn, Ốc sên",
+          "Trung bình"
+        ],
+        [
+          "Namếc",
+          "Vách núi Moori",
+          "Săn quái trung cấp",
+          8000,
+          "-",
+          "Trung bình"
+        ],
+        [
+          "Namếc",
+          "Đảo Guru",
+          "Khu NPC / nhiệm vụ",
+          15000,
+          "Trưởng lão Guru",
+          "Trung bình"
+        ],
+        [
+          "Xayda",
+          "Làng Kakarot",
+          "Làng khởi đầu / an toàn",
+          0,
+          "NPC, cửa hàng",
+          "Cao"
+        ],
+        [
+          "Xayda",
+          "Vách núi Kakarot",
+          "Săn quái trung cấp",
+          10000,
+          "-",
+          "Trung bình"
+        ],
+        [
+          "Xayda",
+          "Thành phố Vegeta",
+          "Săn quái / boss",
+          25000,
+          "-",
+          "Trung bình"
+        ],
+        [
+          "Đặc biệt",
+          "Đại hội võ thuật",
+          "Đấu trường PvP",
+          "-",
+          "Giải thưởng theo hạng",
+          "Cao"
+        ],
+        [
+          "Đặc biệt",
+          "Doanh trại độc nhãn",
+          "Phó bản nhóm",
+          "-",
+          "Boss theo đợt",
+          "Cao"
+        ],
+        [
+          "Đặc biệt",
+          "Phòng tập thời gian",
+          "Luyện tập",
+          "-",
+          "-",
+          "Trung bình"
+        ],
+        [
+          "Đặc biệt",
+          "Hành tinh Kaio",
+          "Khu NPC / nhiệm vụ",
+          "-",
+          "-",
+          "Trung bình"
+        ],
+        [
+          "Đặc biệt",
+          "(thêm map của bạn)",
+          null,
+          "-",
+          null,
+          "Mẫu"
+        ]
+      ],
+      "formulas": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    "Quái": {
+      "range": "A1:I13",
+      "rows": [
+        [
+          "Tên quái",
+          "Map",
+          "Cấp (mẫu)",
+          "HP",
+          "EXP rơi",
+          "Vàng rơi",
+          "Sát thương",
+          "Hồi sinh giây (mẫu)",
+          "Độ tin cậy"
+        ],
+        [
+          "Khủng long",
+          "Đồi hoa cúc",
+          1,
+          30,
+          8,
+          5,
+          9,
+          20,
+          "Tên: Trung bình · cấp/chỉ số: Mẫu"
+        ],
+        [
+          "Lợn lòi",
+          "Đồi hoa cúc",
+          2,
+          120,
+          16,
+          10,
+          13,
+          20,
+          "Tên: Trung bình · cấp/chỉ số: Mẫu"
+        ],
+        [
+          "Quỷ đất",
+          "Đồi hoa cúc",
+          3,
+          270,
+          24,
+          15,
+          17,
+          20,
+          "Tên: Trung bình · cấp/chỉ số: Mẫu"
+        ],
+        [
+          "Khủng long mẹ",
+          "Thung lũng tre",
+          8,
+          1920,
+          64,
+          40,
+          37,
+          20,
+          "Tên: Trung bình · cấp/chỉ số: Mẫu"
+        ],
+        [
+          "Lợn lòi mẹ",
+          "Thung lũng tre",
+          9,
+          2430,
+          72,
+          45,
+          41,
+          20,
+          "Tên: Trung bình · cấp/chỉ số: Mẫu"
+        ],
+        [
+          "Quỷ đất mẹ",
+          "Thung lũng tre",
+          10,
+          3000,
+          80,
+          50,
+          45,
+          20,
+          "Tên: Trung bình · cấp/chỉ số: Mẫu"
+        ],
+        [
+          "Thằn lằn bay",
+          "Rừng nấm",
+          15,
+          6750,
+          120,
+          75,
+          65,
+          20,
+          "Tên: Trung bình · cấp/chỉ số: Mẫu"
+        ],
+        [
+          "Phi long",
+          "Rừng nấm",
+          16,
+          7680,
+          128,
+          80,
+          69,
+          20,
+          "Tên: Trung bình · cấp/chỉ số: Mẫu"
+        ],
+        [
+          "Quỷ bay",
+          "Rừng nấm",
+          17,
+          8670,
+          136,
+          85,
+          73,
+          20,
+          "Tên: Trung bình · cấp/chỉ số: Mẫu"
+        ],
+        [
+          "Quỷ đầu to",
+          "Rừng xương",
+          22,
+          14520,
+          176,
+          110,
+          93,
+          20,
+          "Tên: Trung bình · cấp/chỉ số: Mẫu"
+        ],
+        [
+          "Ốc mượn hồn",
+          "Thung lũng Namếc",
+          12,
+          4320,
+          96,
+          60,
+          53,
+          20,
+          "Tên: Trung bình · cấp/chỉ số: Mẫu"
+        ],
+        [
+          "Ốc sên",
+          "Thung lũng Namếc",
+          14,
+          5880,
+          112,
+          70,
+          61,
+          20,
+          "Tên: Trung bình · cấp/chỉ số: Mẫu"
+        ]
+      ],
+      "formulas": [
+        [],
+        [
+          {
+            "cell": "2:4",
+            "formula": "=ROUND('Thông số'!$B$8*C2^2,0)"
+          },
+          {
+            "cell": "2:5",
+            "formula": "=ROUND('Thông số'!$B$9*C2,0)"
+          },
+          {
+            "cell": "2:6",
+            "formula": "=ROUND('Thông số'!$B$10*C2,0)"
+          },
+          {
+            "cell": "2:7",
+            "formula": "=ROUND('Thông số'!$B$11*C2+5,0)"
+          }
+        ],
+        [
+          {
+            "cell": "3:4",
+            "formula": "=ROUND('Thông số'!$B$8*C3^2,0)"
+          },
+          {
+            "cell": "3:5",
+            "formula": "=ROUND('Thông số'!$B$9*C3,0)"
+          },
+          {
+            "cell": "3:6",
+            "formula": "=ROUND('Thông số'!$B$10*C3,0)"
+          },
+          {
+            "cell": "3:7",
+            "formula": "=ROUND('Thông số'!$B$11*C3+5,0)"
+          }
+        ],
+        [
+          {
+            "cell": "4:4",
+            "formula": "=ROUND('Thông số'!$B$8*C4^2,0)"
+          },
+          {
+            "cell": "4:5",
+            "formula": "=ROUND('Thông số'!$B$9*C4,0)"
+          },
+          {
+            "cell": "4:6",
+            "formula": "=ROUND('Thông số'!$B$10*C4,0)"
+          },
+          {
+            "cell": "4:7",
+            "formula": "=ROUND('Thông số'!$B$11*C4+5,0)"
+          }
+        ],
+        [
+          {
+            "cell": "5:4",
+            "formula": "=ROUND('Thông số'!$B$8*C5^2,0)"
+          },
+          {
+            "cell": "5:5",
+            "formula": "=ROUND('Thông số'!$B$9*C5,0)"
+          },
+          {
+            "cell": "5:6",
+            "formula": "=ROUND('Thông số'!$B$10*C5,0)"
+          },
+          {
+            "cell": "5:7",
+            "formula": "=ROUND('Thông số'!$B$11*C5+5,0)"
+          }
+        ],
+        [
+          {
+            "cell": "6:4",
+            "formula": "=ROUND('Thông số'!$B$8*C6^2,0)"
+          },
+          {
+            "cell": "6:5",
+            "formula": "=ROUND('Thông số'!$B$9*C6,0)"
+          },
+          {
+            "cell": "6:6",
+            "formula": "=ROUND('Thông số'!$B$10*C6,0)"
+          },
+          {
+            "cell": "6:7",
+            "formula": "=ROUND('Thông số'!$B$11*C6+5,0)"
+          }
+        ],
+        [
+          {
+            "cell": "7:4",
+            "formula": "=ROUND('Thông số'!$B$8*C7^2,0)"
+          },
+          {
+            "cell": "7:5",
+            "formula": "=ROUND('Thông số'!$B$9*C7,0)"
+          },
+          {
+            "cell": "7:6",
+            "formula": "=ROUND('Thông số'!$B$10*C7,0)"
+          },
+          {
+            "cell": "7:7",
+            "formula": "=ROUND('Thông số'!$B$11*C7+5,0)"
+          }
+        ],
+        [
+          {
+            "cell": "8:4",
+            "formula": "=ROUND('Thông số'!$B$8*C8^2,0)"
+          },
+          {
+            "cell": "8:5",
+            "formula": "=ROUND('Thông số'!$B$9*C8,0)"
+          },
+          {
+            "cell": "8:6",
+            "formula": "=ROUND('Thông số'!$B$10*C8,0)"
+          },
+          {
+            "cell": "8:7",
+            "formula": "=ROUND('Thông số'!$B$11*C8+5,0)"
+          }
+        ],
+        [
+          {
+            "cell": "9:4",
+            "formula": "=ROUND('Thông số'!$B$8*C9^2,0)"
+          },
+          {
+            "cell": "9:5",
+            "formula": "=ROUND('Thông số'!$B$9*C9,0)"
+          },
+          {
+            "cell": "9:6",
+            "formula": "=ROUND('Thông số'!$B$10*C9,0)"
+          },
+          {
+            "cell": "9:7",
+            "formula": "=ROUND('Thông số'!$B$11*C9+5,0)"
+          }
+        ],
+        [
+          {
+            "cell": "10:4",
+            "formula": "=ROUND('Thông số'!$B$8*C10^2,0)"
+          },
+          {
+            "cell": "10:5",
+            "formula": "=ROUND('Thông số'!$B$9*C10,0)"
+          },
+          {
+            "cell": "10:6",
+            "formula": "=ROUND('Thông số'!$B$10*C10,0)"
+          },
+          {
+            "cell": "10:7",
+            "formula": "=ROUND('Thông số'!$B$11*C10+5,0)"
+          }
+        ],
+        [
+          {
+            "cell": "11:4",
+            "formula": "=ROUND('Thông số'!$B$8*C11^2,0)"
+          },
+          {
+            "cell": "11:5",
+            "formula": "=ROUND('Thông số'!$B$9*C11,0)"
+          },
+          {
+            "cell": "11:6",
+            "formula": "=ROUND('Thông số'!$B$10*C11,0)"
+          },
+          {
+            "cell": "11:7",
+            "formula": "=ROUND('Thông số'!$B$11*C11+5,0)"
+          }
+        ],
+        [
+          {
+            "cell": "12:4",
+            "formula": "=ROUND('Thông số'!$B$8*C12^2,0)"
+          },
+          {
+            "cell": "12:5",
+            "formula": "=ROUND('Thông số'!$B$9*C12,0)"
+          },
+          {
+            "cell": "12:6",
+            "formula": "=ROUND('Thông số'!$B$10*C12,0)"
+          },
+          {
+            "cell": "12:7",
+            "formula": "=ROUND('Thông số'!$B$11*C12+5,0)"
+          }
+        ],
+        [
+          {
+            "cell": "13:4",
+            "formula": "=ROUND('Thông số'!$B$8*C13^2,0)"
+          },
+          {
+            "cell": "13:5",
+            "formula": "=ROUND('Thông số'!$B$9*C13,0)"
+          },
+          {
+            "cell": "13:6",
+            "formula": "=ROUND('Thông số'!$B$10*C13,0)"
+          },
+          {
+            "cell": "13:7",
+            "formula": "=ROUND('Thông số'!$B$11*C13+5,0)"
+          }
+        ]
+      ]
+    },
+    "Boss": {
+      "range": "A1:J12",
+      "rows": [
+        [
+          "Boss",
+          "Phe / nguồn",
+          "Map xuất hiện",
+          "Cấp (mẫu)",
+          "HP",
+          "EXP rơi",
+          "Sát thương",
+          "Tỉ lệ rơi đồ hiếm (mẫu)",
+          "Hồi sinh giây (mẫu)",
+          "Độ tin cậy"
+        ],
+        [
+          "Kuku",
+          "Tay sai Fide / Vegeta",
+          "Map trung cấp",
+          20,
+          1200000,
+          3200,
+          245,
+          0.1,
+          3600,
+          "Tên boss: Trung bình · còn lại: Mẫu"
+        ],
+        [
+          "Mập đầu đinh",
+          "Tay sai Fide",
+          "Map trung cấp",
+          24,
+          1728000,
+          3840,
+          293,
+          0.1,
+          3600,
+          "Tên boss: Trung bình · còn lại: Mẫu"
+        ],
+        [
+          "Rambo",
+          "Tiểu đội sát thủ",
+          "Map trung cấp",
+          28,
+          2352000,
+          4480,
+          341,
+          0.1,
+          3600,
+          "Tên boss: Trung bình · còn lại: Mẫu"
+        ],
+        [
+          "Fide",
+          "Phe Fide",
+          "Map cao cấp",
+          35,
+          3675000,
+          5600,
+          425,
+          0.1,
+          3600,
+          "Tên boss: Trung bình · còn lại: Mẫu"
+        ],
+        [
+          "Android 19",
+          "Quân đoàn Android",
+          "Map cao cấp",
+          40,
+          4800000,
+          6400,
+          485,
+          0.1,
+          3600,
+          "Tên boss: Trung bình · còn lại: Mẫu"
+        ],
+        [
+          "Android 20",
+          "Quân đoàn Android",
+          "Map cao cấp",
+          42,
+          5292000,
+          6720,
+          509,
+          0.1,
+          3600,
+          "Tên boss: Trung bình · còn lại: Mẫu"
+        ],
+        [
+          "Android 13/14/15",
+          "Quân đoàn Android",
+          "Map cao cấp",
+          48,
+          6912000,
+          7680,
+          581,
+          0.1,
+          3600,
+          "Tên boss: Trung bình · còn lại: Mẫu"
+        ],
+        [
+          "Pic / Poc / Kingkong",
+          "Phe Piccolo Đại Ma Vương",
+          "Đảo / khu đặc biệt",
+          45,
+          6075000,
+          7200,
+          545,
+          0.1,
+          3600,
+          "Tên boss: Trung bình · còn lại: Mẫu"
+        ],
+        [
+          "Xên (nhiều dạng)",
+          "Cell",
+          "Map cao cấp",
+          55,
+          9075000,
+          8800,
+          665,
+          0.1,
+          3600,
+          "Tên boss: Trung bình · còn lại: Mẫu"
+        ],
+        [
+          "Broly",
+          "Siêu Saiyan huyền thoại",
+          "Map cao cấp",
+          65,
+          12675000,
+          10400,
+          785,
+          0.1,
+          3600,
+          "Tên boss: Trung bình · còn lại: Mẫu"
+        ],
+        [
+          "Thiên sứ / Whis",
+          "Thần hủy diệt",
+          "Hành tinh đặc biệt",
+          80,
+          19200000,
+          12800,
+          965,
+          0.1,
+          3600,
+          "Tên boss: Trung bình · còn lại: Mẫu"
+        ]
+      ],
+      "formulas": [
+        [],
+        [
+          {
+            "cell": "2:5",
+            "formula": "=ROUND('Thông số'!$B$20*'Thông số'!$B$8*D2^2,0)"
+          },
+          {
+            "cell": "2:6",
+            "formula": "=ROUND('Thông số'!$B$9*D2*20,0)"
+          },
+          {
+            "cell": "2:7",
+            "formula": "=ROUND('Thông số'!$B$11*D2*3+5,0)"
+          }
+        ],
+        [
+          {
+            "cell": "3:5",
+            "formula": "=ROUND('Thông số'!$B$20*'Thông số'!$B$8*D3^2,0)"
+          },
+          {
+            "cell": "3:6",
+            "formula": "=ROUND('Thông số'!$B$9*D3*20,0)"
+          },
+          {
+            "cell": "3:7",
+            "formula": "=ROUND('Thông số'!$B$11*D3*3+5,0)"
+          }
+        ],
+        [
+          {
+            "cell": "4:5",
+            "formula": "=ROUND('Thông số'!$B$20*'Thông số'!$B$8*D4^2,0)"
+          },
+          {
+            "cell": "4:6",
+            "formula": "=ROUND('Thông số'!$B$9*D4*20,0)"
+          },
+          {
+            "cell": "4:7",
+            "formula": "=ROUND('Thông số'!$B$11*D4*3+5,0)"
+          }
+        ],
+        [
+          {
+            "cell": "5:5",
+            "formula": "=ROUND('Thông số'!$B$20*'Thông số'!$B$8*D5^2,0)"
+          },
+          {
+            "cell": "5:6",
+            "formula": "=ROUND('Thông số'!$B$9*D5*20,0)"
+          },
+          {
+            "cell": "5:7",
+            "formula": "=ROUND('Thông số'!$B$11*D5*3+5,0)"
+          }
+        ],
+        [
+          {
+            "cell": "6:5",
+            "formula": "=ROUND('Thông số'!$B$20*'Thông số'!$B$8*D6^2,0)"
+          },
+          {
+            "cell": "6:6",
+            "formula": "=ROUND('Thông số'!$B$9*D6*20,0)"
+          },
+          {
+            "cell": "6:7",
+            "formula": "=ROUND('Thông số'!$B$11*D6*3+5,0)"
+          }
+        ],
+        [
+          {
+            "cell": "7:5",
+            "formula": "=ROUND('Thông số'!$B$20*'Thông số'!$B$8*D7^2,0)"
+          },
+          {
+            "cell": "7:6",
+            "formula": "=ROUND('Thông số'!$B$9*D7*20,0)"
+          },
+          {
+            "cell": "7:7",
+            "formula": "=ROUND('Thông số'!$B$11*D7*3+5,0)"
+          }
+        ],
+        [
+          {
+            "cell": "8:5",
+            "formula": "=ROUND('Thông số'!$B$20*'Thông số'!$B$8*D8^2,0)"
+          },
+          {
+            "cell": "8:6",
+            "formula": "=ROUND('Thông số'!$B$9*D8*20,0)"
+          },
+          {
+            "cell": "8:7",
+            "formula": "=ROUND('Thông số'!$B$11*D8*3+5,0)"
+          }
+        ],
+        [
+          {
+            "cell": "9:5",
+            "formula": "=ROUND('Thông số'!$B$20*'Thông số'!$B$8*D9^2,0)"
+          },
+          {
+            "cell": "9:6",
+            "formula": "=ROUND('Thông số'!$B$9*D9*20,0)"
+          },
+          {
+            "cell": "9:7",
+            "formula": "=ROUND('Thông số'!$B$11*D9*3+5,0)"
+          }
+        ],
+        [
+          {
+            "cell": "10:5",
+            "formula": "=ROUND('Thông số'!$B$20*'Thông số'!$B$8*D10^2,0)"
+          },
+          {
+            "cell": "10:6",
+            "formula": "=ROUND('Thông số'!$B$9*D10*20,0)"
+          },
+          {
+            "cell": "10:7",
+            "formula": "=ROUND('Thông số'!$B$11*D10*3+5,0)"
+          }
+        ],
+        [
+          {
+            "cell": "11:5",
+            "formula": "=ROUND('Thông số'!$B$20*'Thông số'!$B$8*D11^2,0)"
+          },
+          {
+            "cell": "11:6",
+            "formula": "=ROUND('Thông số'!$B$9*D11*20,0)"
+          },
+          {
+            "cell": "11:7",
+            "formula": "=ROUND('Thông số'!$B$11*D11*3+5,0)"
+          }
+        ],
+        [
+          {
+            "cell": "12:5",
+            "formula": "=ROUND('Thông số'!$B$20*'Thông số'!$B$8*D12^2,0)"
+          },
+          {
+            "cell": "12:6",
+            "formula": "=ROUND('Thông số'!$B$9*D12*20,0)"
+          },
+          {
+            "cell": "12:7",
+            "formula": "=ROUND('Thông số'!$B$11*D12*3+5,0)"
+          }
+        ]
+      ]
+    },
+    "NPC": {
+      "range": "A1:D13",
+      "rows": [
+        [
+          "Tên NPC",
+          "Vị trí",
+          "Chức năng",
+          "Độ tin cậy"
+        ],
+        [
+          "Bunma (Bulma)",
+          "Làng/khu thương mại",
+          "Cửa hàng, vật phẩm cơ bản",
+          "Trung bình"
+        ],
+        [
+          "Quy lão Kame",
+          "Đảo Kame",
+          "Nhiệm vụ, đệ tử/hướng dẫn",
+          "Trung bình"
+        ],
+        [
+          "Thần mèo Karin",
+          "Tháp Karin",
+          "Đậu thần, vật phẩm đặc biệt",
+          "Trung bình"
+        ],
+        [
+          "Thượng Đế",
+          "Thần điện",
+          "Nhiệm vụ, gọi Rồng Thần",
+          "Trung bình"
+        ],
+        [
+          "Mr. Popo",
+          "Thần điện",
+          "Dịch vụ phụ trợ (luyện tập)",
+          "Trung bình"
+        ],
+        [
+          "Trưởng lão Guru",
+          "Đảo Guru",
+          "Nhiệm vụ, nâng tiềm năng (tùy phiên bản)",
+          "Trung bình"
+        ],
+        [
+          "Dende",
+          "Thần điện / Namếc",
+          "Hồi phục, hỗ trợ",
+          "Trung bình"
+        ],
+        [
+          "Ông Gôhan",
+          "Khu nhà",
+          "Nhiệm vụ cốt truyện",
+          "Trung bình"
+        ],
+        [
+          "NPC rương đồ",
+          "Mọi làng",
+          "Cất đồ, mã bảo mật rương",
+          "Cao"
+        ],
+        [
+          "NPC ký gửi / chợ",
+          "Mọi làng",
+          "Giao dịch giữa người chơi",
+          "Cao"
+        ],
+        [
+          "NPC cửa hàng vũ khí/giáp",
+          "Mọi làng",
+          "Mua trang bị cơ bản",
+          "Cao"
+        ],
+        [
+          "NPC đại hội võ thuật",
+          "Đấu trường",
+          "Đăng ký, nhận thưởng",
+          "Cao"
+        ]
+      ],
+      "formulas": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    "Vật phẩm": {
+      "range": "A1:F19",
+      "rows": [
+        [
+          "Nhóm",
+          "Tên vật phẩm",
+          "Tác dụng",
+          "Giá NPC vàng (mẫu)",
+          "Cách có",
+          "Độ tin cậy tên"
+        ],
+        [
+          "Tiêu hao",
+          "Đậu thần (Senzu)",
+          "Hồi đầy HP/KI tức thì",
+          100,
+          "Karin / sự kiện",
+          "Trung bình"
+        ],
+        [
+          "Tiêu hao",
+          "Thức ăn",
+          "Hồi HP/KI theo thời gian",
+          20,
+          "NPC cửa hàng",
+          "Mẫu"
+        ],
+        [
+          "Tiêu hao",
+          "Bình/tiên dược nhỏ",
+          "Hồi một lượng cố định",
+          10,
+          "NPC cửa hàng",
+          "Mẫu"
+        ],
+        [
+          "Ngọc rồng",
+          "Ngọc rồng 1-7 sao",
+          "Thu thập đủ để gọi Rồng Thần",
+          0,
+          "Rơi từ boss/sự kiện",
+          "Cao"
+        ],
+        [
+          "Trang bị",
+          "Áo",
+          "Tăng HP/giáp",
+          0,
+          "Rơi/mua/chế",
+          "Cao"
+        ],
+        [
+          "Trang bị",
+          "Quần",
+          "Tăng HP/giáp",
+          0,
+          "Rơi/mua/chế",
+          "Cao"
+        ],
+        [
+          "Trang bị",
+          "Găng tay",
+          "Tăng sức đánh",
+          0,
+          "Rơi/mua/chế",
+          "Cao"
+        ],
+        [
+          "Trang bị",
+          "Giày",
+          "Tăng KI/tốc độ",
+          0,
+          "Rơi/mua/chế",
+          "Cao"
+        ],
+        [
+          "Trang bị",
+          "Rada",
+          "Tăng chỉ số phụ (chí mạng/né...)",
+          0,
+          "Rơi/mua/chế",
+          "Cao"
+        ],
+        [
+          "Trang bị",
+          "Set kích hoạt (Thần Linh / Hủy Diệt ...)",
+          "Đủ bộ kích hoạt hiệu ứng set",
+          0,
+          "Boss / nâng cấp",
+          "Trung bình"
+        ],
+        [
+          "Nâng cấp",
+          "Đá nâng cấp",
+          "Nguyên liệu nâng cấp trang bị",
+          500,
+          "Rơi/mua",
+          "Mẫu"
+        ],
+        [
+          "Nâng cấp",
+          "Đá bảo hộ",
+          "Chống tụt cấp khi thất bại",
+          5000,
+          "Mua bằng tiền cao cấp",
+          "Mẫu"
+        ],
+        [
+          "Cosmetic",
+          "Cải trang",
+          "Đổi ngoại hình, có thể kèm chỉ số",
+          0,
+          "Sự kiện/mua",
+          "Cao"
+        ],
+        [
+          "Cosmetic",
+          "Pet / linh thú",
+          "Đồng hành, hỗ trợ nhỏ",
+          0,
+          "Sự kiện/mua",
+          "Trung bình"
+        ],
+        [
+          "Tiện ích",
+          "Bùa tăng EXP/vàng",
+          "Tăng nhận thưởng trong thời gian",
+          0,
+          "Mua bằng tiền cao cấp",
+          "Trung bình"
+        ],
+        [
+          "Tiền tệ",
+          "Vàng",
+          "Kiếm trong game, tiêu cửa hàng/nâng cấp",
+          0,
+          "Đánh quái, bán đồ",
+          "Cao"
+        ],
+        [
+          "Tiền tệ",
+          "Ngọc xanh (tiền cao cấp)",
+          "Mua bằng tiền thật, vật phẩm tiện ích",
+          0,
+          "Nạp tiền",
+          "Cao"
+        ],
+        [
+          "Tiền tệ",
+          "Hồng ngọc / điểm sự kiện",
+          "Tiền theo sự kiện",
+          0,
+          "Sự kiện",
+          "Trung bình"
+        ]
+      ],
+      "formulas": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    "Nâng cấp": {
+      "range": "A1:J13",
+      "rows": [
+        [
+          "Lên mức",
+          "Tỉ lệ thành công (mẫu)",
+          "Đá mỗi lần thử (mẫu)",
+          "Vàng mỗi lần thử (mẫu)",
+          "Khi thất bại",
+          "Số lần thử kỳ vọng",
+          "Đá kỳ vọng",
+          "Vàng kỳ vọng",
+          "Đá kỳ vọng cộng dồn",
+          "Độ tin cậy"
+        ],
+        [
+          1,
+          0.8,
+          10,
+          1000,
+          "Giữ nguyên",
+          1.25,
+          12.5,
+          1250,
+          12.5,
+          "Mẫu"
+        ],
+        [
+          2,
+          0.8,
+          20,
+          4000,
+          "Giữ nguyên",
+          1.25,
+          25,
+          5000,
+          37.5,
+          "Mẫu"
+        ],
+        [
+          3,
+          0.8,
+          30,
+          9000,
+          "Giữ nguyên",
+          1.25,
+          37.5,
+          11250,
+          75,
+          "Mẫu"
+        ],
+        [
+          4,
+          0.4,
+          40,
+          16000,
+          "Giữ nguyên",
+          2.5,
+          100,
+          40000,
+          175,
+          "Mẫu"
+        ],
+        [
+          5,
+          0.4,
+          50,
+          25000,
+          "Giữ nguyên",
+          2.5,
+          125,
+          62500,
+          300,
+          "Mẫu"
+        ],
+        [
+          6,
+          0.4,
+          60,
+          36000,
+          "Giữ nguyên",
+          2.5,
+          150,
+          90000,
+          450,
+          "Mẫu"
+        ],
+        [
+          7,
+          0.15,
+          70,
+          49000,
+          "Tụt 1 mức (trừ khi có đá bảo hộ)",
+          6.66666666666667,
+          466.666666666667,
+          326666.666666667,
+          916.666666666667,
+          "Mẫu"
+        ],
+        [
+          8,
+          0.15,
+          80,
+          64000,
+          "Tụt 1 mức (trừ khi có đá bảo hộ)",
+          6.66666666666667,
+          533.333333333333,
+          426666.666666667,
+          1450,
+          "Mẫu"
+        ],
+        [
+          9,
+          0.05,
+          90,
+          81000,
+          "Tụt 1 mức (trừ khi có đá bảo hộ)",
+          20,
+          1800,
+          1620000,
+          3250,
+          "Mẫu"
+        ],
+        [
+          10,
+          0.05,
+          100,
+          100000,
+          "Tụt 1 mức (trừ khi có đá bảo hộ)",
+          20,
+          2000,
+          2000000,
+          5250,
+          "Mẫu"
+        ],
+        [
+          11,
+          0.02,
+          110,
+          121000,
+          "Tụt 1 mức (trừ khi có đá bảo hộ)",
+          50,
+          5500,
+          6050000,
+          10750,
+          "Mẫu"
+        ],
+        [
+          12,
+          0.02,
+          120,
+          144000,
+          "Tụt 1 mức (trừ khi có đá bảo hộ)",
+          50,
+          6000,
+          7200000,
+          16750,
+          "Mẫu"
+        ]
+      ],
+      "formulas": [
+        [],
+        [
+          {
+            "cell": "2:6",
+            "formula": "=1/B2"
+          },
+          {
+            "cell": "2:7",
+            "formula": "=C2/B2"
+          },
+          {
+            "cell": "2:8",
+            "formula": "=D2/B2"
+          },
+          {
+            "cell": "2:9",
+            "formula": "=G2"
+          }
+        ],
+        [
+          {
+            "cell": "3:6",
+            "formula": "=1/B3"
+          },
+          {
+            "cell": "3:7",
+            "formula": "=C3/B3"
+          },
+          {
+            "cell": "3:8",
+            "formula": "=D3/B3"
+          },
+          {
+            "cell": "3:9",
+            "formula": "=I2+G3"
+          }
+        ],
+        [
+          {
+            "cell": "4:6",
+            "formula": "=1/B4"
+          },
+          {
+            "cell": "4:7",
+            "formula": "=C4/B4"
+          },
+          {
+            "cell": "4:8",
+            "formula": "=D4/B4"
+          },
+          {
+            "cell": "4:9",
+            "formula": "=I3+G4"
+          }
+        ],
+        [
+          {
+            "cell": "5:6",
+            "formula": "=1/B5"
+          },
+          {
+            "cell": "5:7",
+            "formula": "=C5/B5"
+          },
+          {
+            "cell": "5:8",
+            "formula": "=D5/B5"
+          },
+          {
+            "cell": "5:9",
+            "formula": "=I4+G5"
+          }
+        ],
+        [
+          {
+            "cell": "6:6",
+            "formula": "=1/B6"
+          },
+          {
+            "cell": "6:7",
+            "formula": "=C6/B6"
+          },
+          {
+            "cell": "6:8",
+            "formula": "=D6/B6"
+          },
+          {
+            "cell": "6:9",
+            "formula": "=I5+G6"
+          }
+        ],
+        [
+          {
+            "cell": "7:6",
+            "formula": "=1/B7"
+          },
+          {
+            "cell": "7:7",
+            "formula": "=C7/B7"
+          },
+          {
+            "cell": "7:8",
+            "formula": "=D7/B7"
+          },
+          {
+            "cell": "7:9",
+            "formula": "=I6+G7"
+          }
+        ],
+        [
+          {
+            "cell": "8:6",
+            "formula": "=1/B8"
+          },
+          {
+            "cell": "8:7",
+            "formula": "=C8/B8"
+          },
+          {
+            "cell": "8:8",
+            "formula": "=D8/B8"
+          },
+          {
+            "cell": "8:9",
+            "formula": "=I7+G8"
+          }
+        ],
+        [
+          {
+            "cell": "9:6",
+            "formula": "=1/B9"
+          },
+          {
+            "cell": "9:7",
+            "formula": "=C9/B9"
+          },
+          {
+            "cell": "9:8",
+            "formula": "=D9/B9"
+          },
+          {
+            "cell": "9:9",
+            "formula": "=I8+G9"
+          }
+        ],
+        [
+          {
+            "cell": "10:6",
+            "formula": "=1/B10"
+          },
+          {
+            "cell": "10:7",
+            "formula": "=C10/B10"
+          },
+          {
+            "cell": "10:8",
+            "formula": "=D10/B10"
+          },
+          {
+            "cell": "10:9",
+            "formula": "=I9+G10"
+          }
+        ],
+        [
+          {
+            "cell": "11:6",
+            "formula": "=1/B11"
+          },
+          {
+            "cell": "11:7",
+            "formula": "=C11/B11"
+          },
+          {
+            "cell": "11:8",
+            "formula": "=D11/B11"
+          },
+          {
+            "cell": "11:9",
+            "formula": "=I10+G11"
+          }
+        ],
+        [
+          {
+            "cell": "12:6",
+            "formula": "=1/B12"
+          },
+          {
+            "cell": "12:7",
+            "formula": "=C12/B12"
+          },
+          {
+            "cell": "12:8",
+            "formula": "=D12/B12"
+          },
+          {
+            "cell": "12:9",
+            "formula": "=I11+G12"
+          }
+        ],
+        [
+          {
+            "cell": "13:6",
+            "formula": "=1/B13"
+          },
+          {
+            "cell": "13:7",
+            "formula": "=C13/B13"
+          },
+          {
+            "cell": "13:8",
+            "formula": "=D13/B13"
+          },
+          {
+            "cell": "13:9",
+            "formula": "=I12+G13"
+          }
+        ]
+      ]
+    },
+    "Đệ tử": {
+      "range": "A1:C8",
+      "rows": [
+        [
+          "Hạng mục",
+          "Nội dung",
+          "Độ tin cậy"
+        ],
+        [
+          "Nhận đệ tử",
+          "Nhận qua nhiệm vụ/vật phẩm đặc biệt; mỗi nhân vật có 1 đệ tử chính",
+          "Cao"
+        ],
+        [
+          "Vai trò",
+          "Tự đánh quái hỗ trợ; có thể bật/tắt chế độ đi theo/đứng yên",
+          "Cao"
+        ],
+        [
+          "Chỉ số",
+          "HP, KI, sức đánh, giáp riêng, tăng bằng điểm tiềm năng của đệ tử",
+          "Trung bình"
+        ],
+        [
+          "Kỹ năng",
+          "Học kỹ năng bằng vật phẩm/sách kỹ năng, tối đa số skill cố định",
+          "Trung bình"
+        ],
+        [
+          "Tiến hóa",
+          "Mở cấp cao hơn qua vật phẩm/nhiệm vụ (các cấp tiến hóa)",
+          "Trung bình"
+        ],
+        [
+          "Chăm sóc",
+          "Cho ăn/hồi phục để duy trì chiến đấu",
+          "Mẫu"
+        ],
+        [
+          "Giới hạn cấp đệ tử (mẫu)",
+          "Không vượt quá sức mạnh chủ x hệ số (đề xuất 0.8)",
+          "Mẫu"
+        ]
+      ],
+      "formulas": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    "Nhiệm vụ": {
+      "range": "A1:D7",
+      "rows": [
+        [
+          "Loại",
+          "Mô tả",
+          "Phần thưởng",
+          "Độ tin cậy"
+        ],
+        [
+          "Chính tuyến",
+          "Bám cốt truyện Dragon Ball: gặp NPC → tiêu diệt quái/boss → nhận thưởng → mở map",
+          "Mở khóa map, đệ tử, kỹ năng",
+          "Cao"
+        ],
+        [
+          "Hằng ngày",
+          "Đánh X quái, nhặt vật phẩm, đánh boss nhỏ",
+          "Vàng, EXP, vật phẩm nâng cấp",
+          "Trung bình"
+        ],
+        [
+          "Theo tuần",
+          "Phó bản/doanh trại, đấu trường",
+          "Vật phẩm hiếm",
+          "Trung bình"
+        ],
+        [
+          "Sự kiện mùa",
+          "Lễ/tết/kỷ niệm server: nhiệm vụ giới hạn thời gian",
+          "Cải trang, pet, điểm sự kiện",
+          "Trung bình"
+        ],
+        [
+          "Đại hội võ thuật",
+          "PvP theo hạng, tranh giải",
+          "Thưởng theo hạng",
+          "Cao"
+        ],
+        [
+          "Doanh trại độc nhãn",
+          "Phó bản nhóm theo đợt",
+          "Thưởng nhóm",
+          "Cao"
+        ]
+      ],
+      "formulas": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    "Rồng Thần": {
+      "range": "A1:C6",
+      "rows": [
+        [
+          "Hạng mục",
+          "Nội dung",
+          "Độ tin cậy"
+        ],
+        [
+          "Điều kiện",
+          "Gom đủ 7 viên ngọc rồng 1-7 sao tại điểm triệu hồi",
+          "Cao"
+        ],
+        [
+          "Ngọc rơi",
+          "Rơi từ boss/sự kiện, sau khi dùng ngọc tản ra các map ngẫu nhiên",
+          "Trung bình"
+        ],
+        [
+          "Điều ước (ví dụ)",
+          "Tăng sức mạnh · Nhận vàng · Cải trang · Vật phẩm hiếm · Nâng đệ tử",
+          "Trung bình"
+        ],
+        [
+          "Số lượt",
+          "1 điều ước mỗi lần triệu hồi; thời gian hồi giữa các lần",
+          "Mẫu"
+        ],
+        [
+          "Tranh giành",
+          "Ngọc xuất hiện công khai nên gây PvP/tranh cướp",
+          "Cao"
+        ]
+      ],
+      "formulas": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    "Kinh tế": {
+      "range": "A1:E14",
+      "rows": [
+        [
+          "Nhóm",
+          "Hạng mục",
+          "Giá trị",
+          "Ghi chú",
+          "Độ tin cậy"
+        ],
+        [
+          "Nguồn vàng",
+          "Đánh quái",
+          5,
+          "Vàng 1 quái cấp thấp (ví dụ)",
+          "Mẫu"
+        ],
+        [
+          "Nguồn vàng",
+          "Bán đồ cho NPC",
+          0,
+          "Tùy giá vật phẩm",
+          "Mẫu"
+        ],
+        [
+          "Nguồn vàng",
+          "Nhiệm vụ hằng ngày",
+          5000,
+          "Mẫu",
+          "Mẫu"
+        ],
+        [
+          "Nơi tiêu vàng",
+          "Nâng cấp trang bị",
+          7200000,
+          "Vàng kỳ vọng riêng cho bước lên +12 (xem cột I sheet Nâng cấp cho đá cộng dồn)",
+          "Mẫu"
+        ],
+        [
+          "Nơi tiêu vàng",
+          "Cửa hàng NPC",
+          0,
+          "Tùy vật phẩm",
+          "Mẫu"
+        ],
+        [
+          "Nơi tiêu vàng",
+          "Thuế giao dịch",
+          0.07,
+          "Phần trăm bị thu mỗi giao dịch",
+          "Mẫu"
+        ],
+        [
+          "Tiền cao cấp",
+          "Gói nạp nhỏ (VNĐ)",
+          20000,
+          "Mẫu",
+          "Mẫu"
+        ],
+        [
+          "Tiền cao cấp",
+          "Gói nạp trung (VNĐ)",
+          100000,
+          "Mẫu",
+          "Mẫu"
+        ],
+        [
+          "Tiền cao cấp",
+          "Gói nạp lớn (VNĐ)",
+          500000,
+          "Mẫu",
+          "Mẫu"
+        ],
+        [
+          "Tiền cao cấp",
+          "Quy đổi: ngọc xanh / 1.000đ",
+          10,
+          "Mẫu",
+          "Mẫu"
+        ],
+        [
+          "Tiền cao cấp",
+          "Ngọc nhận từ gói nhỏ",
+          200,
+          "Công thức",
+          "Mẫu"
+        ],
+        [
+          "Tiền cao cấp",
+          "Ngọc nhận từ gói trung",
+          1000,
+          "Công thức",
+          "Mẫu"
+        ],
+        [
+          "Tiền cao cấp",
+          "Ngọc nhận từ gói lớn",
+          5000,
+          "Công thức",
+          "Mẫu"
+        ]
+      ],
+      "formulas": [
+        [],
+        [
+          {
+            "cell": "2:3",
+            "formula": "='Quái'!F2"
+          }
+        ],
+        [],
+        [],
+        [
+          {
+            "cell": "5:3",
+            "formula": "='Nâng cấp'!H13"
+          }
+        ],
+        [],
+        [
+          {
+            "cell": "7:3",
+            "formula": "='Thông số'!$B$19"
+          }
+        ],
+        [],
+        [],
+        [],
+        [],
+        [
+          {
+            "cell": "12:3",
+            "formula": "=C8/1000*C11"
+          }
+        ],
+        [
+          {
+            "cell": "13:3",
+            "formula": "=C9/1000*C11"
+          }
+        ],
+        [
+          {
+            "cell": "14:3",
+            "formula": "=C10/1000*C11"
+          }
+        ]
+      ]
+    },
+    "Máy tính ST": {
+      "range": "A1:B12",
+      "rows": [
+        [
+          "Máy tính sát thương (sửa các ô nền vàng)",
+          null
+        ],
+        [
+          null,
+          null
+        ],
+        [
+          "Sức đánh của người tấn công",
+          100
+        ],
+        [
+          "% sát thương skill",
+          250
+        ],
+        [
+          "Giáp của mục tiêu",
+          50
+        ],
+        [
+          "Chí mạng? (1 = có, 0 = không)",
+          0
+        ],
+        [
+          null,
+          null
+        ],
+        [
+          "Sát thương tối thiểu",
+          150
+        ],
+        [
+          "Sát thương tối đa",
+          183
+        ],
+        [
+          "Sát thương trung bình",
+          167
+        ],
+        [
+          null,
+          null
+        ],
+        [
+          "Công thức: ST = SứcĐánh × %Skill × 100/(100+Giáp) × ngẫu nhiên(min..max) × (chí mạng ? hệ số : 1). Toàn bộ là số mẫu.",
+          null
+        ]
+      ],
+      "formulas": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          {
+            "cell": "8:2",
+            "formula": "=ROUND(B3*B4/100*'Thông số'!$B$5/('Thông số'!$B$5+B5)*IF(B6=1,'Thông số'!$B$4,1)*'Thông số'!$B$2,0)"
+          }
+        ],
+        [
+          {
+            "cell": "9:2",
+            "formula": "=ROUND(B3*B4/100*'Thông số'!$B$5/('Thông số'!$B$5+B5)*IF(B6=1,'Thông số'!$B$4,1)*'Thông số'!$B$3,0)"
+          }
+        ],
+        [
+          {
+            "cell": "10:2",
+            "formula": "=ROUND((B8+B9)/2,0)"
+          }
+        ],
+        [],
+        []
+      ]
+    }
+  }
+}

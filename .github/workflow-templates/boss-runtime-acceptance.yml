@@ -1,0 +1,163 @@
+name: BOSS-02C runtime acceptance
+
+on:
+  workflow_dispatch:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  godot:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Complete offline art acceptance
+        run: |
+          python -m pip install Pillow
+          python scripts/verify_art_release.py --logs runtime-evidence/art-offline
+      - name: Existing world contract preflight
+        run: python3 scripts/verify_world_baseline.py
+      - name: Neutral hub TCP regression
+        run: python3 tests/neutral_hub.py
+      - name: Install Godot 4.4.1
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/godot"
+          curl --fail --location --retry 3 --max-time 180 \
+            https://github.com/godotengine/godot/releases/download/4.4.1-stable/Godot_v4.4.1-stable_linux.x86_64.zip \
+            -o "$RUNNER_TEMP/godot.zip"
+          unzip -q "$RUNNER_TEMP/godot.zip" -d "$RUNNER_TEMP/godot"
+          mv "$RUNNER_TEMP/godot/Godot_v4.4.1-stable_linux.x86_64" "$RUNNER_TEMP/godot/godot4"
+          chmod +x "$RUNNER_TEMP/godot/godot4"
+          "$RUNNER_TEMP/godot/godot4" --version
+      - name: Real Godot import and two-client smoke
+        shell: bash
+        run: |
+          set -o pipefail
+          mkdir -p runtime-evidence
+          python3 scripts/verify_runtime.py --godot "$RUNNER_TEMP/godot/godot4" 2>&1 | tee runtime-evidence/godot.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: godot-runtime-${{ github.sha }}
+          path: runtime-evidence/
+          if-no-files-found: warn
+  postgres:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 65
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_DB: mmorpg_test
+          POSTGRES_USER: mmorpg_test
+          POSTGRES_PASSWORD: ci-disposable-only
+        ports:
+          - 5432/tcp
+        options: >-
+          --health-cmd "pg_isready -U mmorpg_test -d mmorpg_test"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 12
+    env:
+      MMORPG_DB_URL: jdbc:postgresql://127.0.0.1:${{ job.services.postgres.ports[5432] }}/mmorpg_test
+      MMORPG_DB_USER: mmorpg_test
+      MMORPG_DB_PASSWORD: ci-disposable-only
+      MMORPG_JDBC_JAR: /usr/share/java/postgresql.jar
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Install JDBC driver
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends libpostgresql-jdbc-java postgresql-client
+          test -f "$MMORPG_JDBC_JAR"
+      - name: Real PostgreSQL Boss transaction gate
+        shell: bash
+        run: |
+          set -o pipefail
+          mkdir -p runtime-evidence
+          python3 tests/boss_contribution_postgres.py 2>&1 | tee runtime-evidence/postgres-boss.log
+      - name: Real PostgreSQL integration and persistence regression
+        shell: bash
+        if: always() && !cancelled()
+        run: |
+          set -o pipefail
+          mkdir -p runtime-evidence
+          python3 tests/postgres_integration.py 2>&1 | tee runtime-evidence/postgres-integration.log
+      - name: Real PostgreSQL frontier expedition gate
+        shell: bash
+        if: always() && !cancelled()
+        run: |
+          set -o pipefail
+          mkdir -p runtime-evidence
+          python3 tests/frontier_boss_postgres.py --isolated-db 2>&1 | tee runtime-evidence/postgres-expedition.log
+      - name: Real PostgreSQL campaign and mastery gate
+        shell: bash
+        if: always() && !cancelled()
+        run: |
+          set -o pipefail
+          mkdir -p runtime-evidence
+          python3 tests/story_trials_postgres.py --isolated-db 2>&1 | tee runtime-evidence/postgres-story.log
+      - name: Real PostgreSQL progression restart gate
+        shell: bash
+        if: always() && !cancelled()
+        run: |
+          set -o pipefail
+          mkdir -p runtime-evidence
+          python3 tests/progression_postgres.py --isolated-db 2>&1 | tee runtime-evidence/postgres-progression.log
+      - name: Real PostgreSQL lock failure and restart gate
+        shell: bash
+        if: always() && !cancelled()
+        run: |
+          set -o pipefail
+          mkdir -p runtime-evidence
+          python3 tests/database_failure_postgres.py --isolated-db 2>&1 | tee runtime-evidence/postgres-failure.log
+      - name: Real PostgreSQL SIGKILL and graceful shutdown recovery
+        shell: bash
+        if: always() && !cancelled()
+        run: |
+          set -o pipefail
+          mkdir -p runtime-evidence
+          python3 tests/shutdown_postgres.py --isolated-db 2>&1 | tee runtime-evidence/postgres-shutdown.log
+      - name: Real PostgreSQL 64-account concurrent writes and restart
+        if: always() && !cancelled()
+        shell: bash
+        run: |
+          set -eo pipefail
+          mkdir -p runtime-evidence/account-load
+          python3 tests/account_load_postgres.py --isolated-db --players 64 --seconds 60 --logs runtime-evidence/account-load 2>&1 | tee runtime-evidence/postgres-account-load.log
+      - name: Disposable PostgreSQL backup and restore drill
+        shell: bash
+        run: |
+          set -eo pipefail
+          mkdir -p runtime-evidence
+          python3 tests/backup_restore_postgres.py --isolated-db 2>&1 | tee runtime-evidence/postgres-backup-restore.log
+      - name: Real PostgreSQL 64-account thirty-minute endurance
+        if: github.event_name == 'workflow_dispatch' && success()
+        shell: bash
+        run: |
+          set -eo pipefail
+          mkdir -p runtime-evidence/account-endurance
+          python3 tests/account_load_postgres.py --isolated-db --players 64 --seconds 1800 --logs runtime-evidence/account-endurance 2>&1 | tee runtime-evidence/postgres-account-endurance.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: postgres-runtime-${{ github.sha }}
+          path: runtime-evidence/
+          if-no-files-found: warn

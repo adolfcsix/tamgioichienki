@@ -1,0 +1,19 @@
+# Disposable acceptance DB only. Separate compose project and volume from game DB.
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: mmorpg_test
+      POSTGRES_USER: mmorpg_test
+      POSTGRES_PASSWORD: ${MMORPG_DB_PASSWORD:?Set a unique disposable test password}
+    ports:
+      - "127.0.0.1:55432:5432"
+    volumes:
+      - acceptance_db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U mmorpg_test -d mmorpg_test"]
+      interval: 3s
+      timeout: 3s
+      retries: 15
+volumes:
+  acceptance_db:

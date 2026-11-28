@@ -1,0 +1,29 @@
+{
+  "slime": {
+    "canvas": [32,32], "anchor_px": [16,31],
+    "palette": {"k":"#1a1c2c","d":"#257179","g":"#38b764","l":"#a7f070","H":"#f4f4f4"},
+    "poses": {
+      "rest": [".............llllll.............","...........Hlllllllll...........","..........lllllllllggg..........",".........lllllllllggggg.........","........lllllllllggggggg........","........llllllllgggggggg........",".......llllllllgggggggggd.......",".......lllllllgggggggggdd.......",".......lllllggggggggggddd.......","......lllllgggggggggdddddd......","......llllgggggggggddddddd......","......lllgggggggggdddddddd......",".......dddddddddddddddddd......."],
+      "squash": ["............llllllll............","..........lllllllllllg..........",".........llllllllllgggg.........",".......lllllllllllggggggg.......",".......lllllllllggggggggg.......","......llllllllggggggggggd......",".....llllllllggggggggggdddd.....",".....llllllgggggggggggddddd.....",".....lllllggggggggggddddddd.....",".....lllgggggggggggdddddddd.....","......dddddddddddddddddddd......"],
+      "stretch": ["..............llll..............","............llllllll............","...........Hlllllllgg...........","..........Hlllllllgggg..........","..........llllllllgggg..........",".........llllllllgggggg.........",".........lllllllggggggg.........",".........llllllgggggggg.........","........llllllggggggggdd........","........lllllggggggggddd........","........llllggggggggdddd........","........llllgggggggddddd........","........lllgggggggdddddd........","........llggggggggdddddd........",".........dddddddddddddd........."]
+    },
+    "layers":[{"name":"body","z":0,"origin":[0,0],"rows":"rest"},{"name":"eyes","z":1,"origin":[16,0],"rows":["k.k"]}],
+    "frames":[{"name":"rest","layers":{"body":{"rows":"rest","dy":17},"eyes":{"dx":-1,"dy":22}}},{"name":"squash","layers":{"body":{"rows":"squash","dy":19},"eyes":{"dx":-1,"dy":23}}},{"name":"rest-2","layers":{"body":{"rows":"rest","dy":17},"eyes":{"dx":-1,"dy":22}}},{"name":"stretch","layers":{"body":{"rows":"stretch","dy":15},"eyes":{"dx":-1,"dy":20}}}],
+    "duration_ms":[180,120,140,160]
+  },
+  "walker": {
+    "canvas":[16,24],"anchor_px":[8,23],
+    "palette":{"k":"#22182c","s":"#f2c69a","S":"#c98f6b","h":"#6e4a33","H":"#9a6a44","t":"#3f8f68","T":"#2b5f47","b":"#e3b04b","p":"#4b3f5e","P":"#352b45","o":"#5a3a2a"},
+    "poses":{
+      "head_side":["..hhhhh...",".hHHHHHh..","hHHHHHHHh.","hHHHhhhhhh","hHHhhsssss","hHhhsssks.","hhhssssks.",".hhsssssss",".hSssssss.","..SSSSS..."],
+      "body_side":["...tttt...","..tttttt..","..ttTTtt..","..bbTTbb..","...pssp...","...pppp..."],
+      "body_side_back":["...tttt...","..tttttt..","..tTTttt..","..TTbbbb..","..sspp....","...pppp..."],
+      "body_side_fore":["...tttt...","..tttttt..","..tttTTt..","..bbbbTT..","...pppss..","...pppp..."],
+      "legs_side":["...pppp...","...pppp...","...pPPp...","...ooo....","...ooooo.."],
+      "legs_side_near_fore":["...pppp...","..PP..ppp.",".PP....pp.",".oo....ooo","oo.....ooo"],
+      "legs_side_near_back":["...pppp...","..pp..PPP.",".pp....PP.",".oo....ooo","oo.....ooo"]
+    },
+    "layers":[{"name":"legs","z":0,"origin":[3,17],"rows":"legs_side"},{"name":"body","z":1,"origin":[3,11],"rows":"body_side"},{"name":"head","z":2,"origin":[3,1],"rows":"head_side"}],
+    "frames":[{"name":"right-stand"},{"name":"right-step-a","layers":{"head":{"dy":1},"body":{"rows":"body_side_back","dy":1},"legs":{"rows":"legs_side_near_fore"}}},{"name":"right-stand-2"},{"name":"right-step-b","layers":{"head":{"dy":1},"body":{"rows":"body_side_fore","dy":1},"legs":{"rows":"legs_side_near_back"}}}],"duration_ms":[150,150,150,150]
+  }
+}

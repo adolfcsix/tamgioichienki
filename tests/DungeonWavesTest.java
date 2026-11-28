@@ -1,0 +1,12 @@
+public final class DungeonWavesTest {
+ static void check(boolean ok,String msg){if(!ok)throw new AssertionError(msg);}
+ static void kill(Main.Player p,Main.Mob m,long now){check(Main.hit(p,m,0,m.hp+100,0,now,0),"hit");}
+ public static void main(String[] args){
+  Main.initializeRooms();var a=DungeonTest.p(1,0);var b=DungeonTest.p(2,1);var c=DungeonTest.p(3,2);DungeonTest.team(a,b);Party.invite(a,c.id,1000);String t=Party.json(c,1000).split("\"ticket\":\"")[1].split("\"")[0];check(Party.respond(c,t,true,1000).equals("PARTY_JOINED"),"join");
+  check(Dungeon.start(a,1000)==null,"start");var initial=Main.mobs(a);kill(a,initial.get(0),1100);kill(b,initial.get(1),1100);kill(a,initial.get(2),1100);check(a.power==160&&b.gold==0,"no early rewards");Dungeon.prune(1200);check(Main.mobs(a).size()==2&&Main.mobs(a).get(0).maxHp==75&&Main.mobs(a).get(1).maxHp==120,"wave2");check(!Main.hit(a,initial.getFirst(),0,20,0,1200,0),"old target");
+  kill(a,Main.mobs(a).get(0),1300);kill(b,Main.mobs(a).get(1),1300);Dungeon.prune(1400);var boss=Main.mobs(a).getFirst();check(boss.boss&&boss.maxHp==300&&!BossEncounter.expedition(boss)&&BossEncounter.phase(boss)==1,"instance boss");check(Main.hit(a,boss,0,120,0,1500,0)&&BossEncounter.phase(boss)==2,"phase2");check(Main.hit(b,boss,0,100,0,1600,0)&&BossEncounter.phase(boss)==3,"phase3");kill(a,boss,1700);check(a.power==160,"no early boss pool");Dungeon.prune(1800);check(a.power+b.power==390&&a.potential+b.potential==35&&a.gold+b.gold==30&&a.stones==1&&b.stones==1,"fixed pool");check(c.power==160&&c.gold==0&&c.stones==0,"idle excluded");check(a.power>b.power&&Dungeon.json(a,1800).contains("\"cleared\":true"),"proportional completion");
+  System.out.println("PASS three waves, unique instance boss phases, contribution capped at effective HP, fixed pool and idle exclusion");
+  int gold=a.gold;Dungeon.prune(1900);check(a.gold==gold&&!Main.hit(a,boss,0,200,0,1900,0),"no duplicate");check(Main.mobs(a).getFirst().respawn==Long.MAX_VALUE,"no respawn");check(a.quest==5&&a.kills==0&&Main.roomDrops(a).isEmpty(),"no public reward");Dungeon.leave(a);Dungeon.leave(b);Dungeon.leave(c);Dungeon.prune(2000);check(Dungeon.start(a,2000)==null,"fresh instance");check(!Main.hit(a,Main.mobs(a).getFirst(),0,100,0,2000+Dungeon.DURATION,0),"deadline");Dungeon.prune(2000+Dungeon.DURATION);check(!Dungeon.inside(a)&&a.gold==gold,"timeout no reward");
+  System.out.println("PASS payout once, no public credit, new run, deadline rejection and timeout without reward");
+ }
+}

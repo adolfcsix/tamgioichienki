@@ -1,0 +1,7 @@
+# ART-09G.2T — Điều hướng cổ điển
+
+- Thay năm nút chữ bằng cụm hướng 90×90 tại (8,260), nút nhảy 44×44 tại (102,260). Dùng bảng màu từ khung chiêu ART-09G.2R, glyph nguyên bản; không lấy sprite độc quyền NRO. Hình chữ nhật vùng điều hướng khai báo giảm từ 11.004 xuống 10.036 px² (8,8%); không phải đo độ che phủ pixel.
+- Kéo trong hoặc ra ngoài cụm sau khi bắt đầu tại cụm: dead zone 9 px, tám hướng rời rạc; đường chéo cho phép INPUT x/y đồng thời. Thả hoặc cancel trả về zero. Giữ nút trên để bay theo cơ chế hiện có; nút nhảy gửi JUMP một lần khi nhấn, server vẫn quyết định điều kiện đứng đất/KI.
+- Chủ sở hữu hướng, nhảy và từng nút kỹ năng độc lập. Nhấn/thả cùng ô chiêu thực hiện thao tác sẵn có; kéo ra ngoài hoặc touch cancel không kích hoạt. Chặn sự kiện chuột giả lập tương ứng để tránh gửi hai lần. Chuột thật dùng pad và các nút hiện hữu; bàn phím không đổi.
+- Ẩn bảng điều khiển, mất focus, đổi map/khu và ngắt kết nối dọn trạng thái cảm ứng; không thay đổi server/SQL, ID chiêu hoặc bố cục thanh chiêu.
+- Offline: 20 suite exit 0, 128 nhóm PASS, trong đó 40.401 offset mô hình hóa, không phải test touch thật. Smoke Godot mới gọi trực tiếp các phương thức capture và kiểm tra modal/focus, không mô phỏng phần cứng. Godot thiếu trong môi trường; chưa kiểm chứng parse/import, thứ tự sự kiện chuột giả lập trên thiết bị, hiển thị, cảm ứng đa điểm hoặc độ mượt. Java/TCP/PostgreSQL chưa chạy lại vì không đổi server.
