@@ -35,15 +35,15 @@ jobs:
                   if p.is_absolute() or ".." in p.parts or ".git" in p.parts or info.filename == ".github/workflows/import-source.yml":
                       raise SystemExit("Unexpected archive path")
               workflow_files = {
-              ".github/workflows/boss-runtime-acceptance.yml",
-              ".github/workflows/progression-acceptance.yml",
-          }
-          assert {n for n in z.namelist() if n.startswith(".github/workflows/")} == workflow_files
-          z.extractall(".", members=[info for info in z.infolist() if info.filename != "README.md" and info.filename not in workflow_files])
-          templates = pathlib.Path(".github/workflow-templates")
-          templates.mkdir(parents=True, exist_ok=True)
-          for name in sorted(workflow_files):
-              (templates / pathlib.PurePosixPath(name).name).write_bytes(z.read(name))
+                  ".github/workflows/boss-runtime-acceptance.yml",
+                  ".github/workflows/progression-acceptance.yml",
+              }
+              assert {n for n in z.namelist() if n.startswith(".github/workflows/")} == workflow_files
+              z.extractall(".", members=[info for info in z.infolist() if info.filename != "README.md" and info.filename not in workflow_files])
+              templates = pathlib.Path(".github/workflow-templates")
+              templates.mkdir(parents=True, exist_ok=True)
+              for name in sorted(workflow_files):
+                  (templates / pathlib.PurePosixPath(name).name).write_bytes(z.read(name))
           for name in ("client/project.godot","server/src/Main.java","README.md","compose.yaml"):
               assert pathlib.Path(name).is_file(), name
           archive.unlink()
