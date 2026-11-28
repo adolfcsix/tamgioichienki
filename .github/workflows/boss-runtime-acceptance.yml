@@ -72,7 +72,6 @@ jobs:
           --health-timeout 5s
           --health-retries 12
     env:
-      MMORPG_DB_URL: jdbc:postgresql://127.0.0.1:${{ job.services.postgres.ports[5432] }}/mmorpg_test
       MMORPG_DB_USER: mmorpg_test
       MMORPG_DB_PASSWORD: ci-disposable-only
       MMORPG_JDBC_JAR: /usr/share/java/postgresql.jar
@@ -82,6 +81,13 @@ jobs:
         with:
           distribution: temurin
           java-version: '21'
+      - name: Configure isolated database connection
+        env:
+          POSTGRES_HOST_PORT: ${{ job.services.postgres.ports[5432] }}
+        run: |
+          set -euo pipefail
+          [[ "$POSTGRES_HOST_PORT" =~ ^[0-9]+$ ]]
+          echo "MMORPG_DB_URL=jdbc:postgresql://127.0.0.1:${POSTGRES_HOST_PORT}/mmorpg_test" >> "$GITHUB_ENV"
       - name: Install JDBC driver
         run: |
           sudo apt-get update -qq
